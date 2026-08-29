@@ -19,6 +19,8 @@ This is an **unofficial, fan-made community port** created independently. All cr
 - [ ] Custom quest & loot table adaptations
 - [ ] Server / LAN connection stabilization
 - [ ] Fix broken mod interactions & visual quirks
+- [ ] Fix To spawn citys 
+  
 
 ---
 
