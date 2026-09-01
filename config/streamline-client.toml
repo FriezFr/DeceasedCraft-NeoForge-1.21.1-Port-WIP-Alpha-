@@ -1,0 +1,90 @@
+#FPS governor: cap the frame rate while the window is unfocused, minimized, or the player
+#is idle (no mouse/keyboard input and no held movement keys). Rendering frames nobody is
+#looking at is pure GPU heat. Caps never apply while resources are (re)loading, and any
+#input lifts the idle cap on the very next frame. 0 disables a cap.
+[fps]
+	#FPS while the window is open but not focused (alt-tabbed to another window).
+	# Default: 15
+	# Range: 0 ~ 120
+	unfocused = 15
+	#FPS while the window is minimized/hidden. Kept above 1 so the client still ticks
+	#comfortably (packets keep draining; multiplayer stays in sync).
+	# Default: 3
+	# Range: 0 ~ 30
+	minimized = 3
+	#FPS after the idle delay passes with no input while focused. Any key, click, scroll,
+	#mouse move or held movement key resets it instantly.
+	# Default: 30
+	# Range: 0 ~ 120
+	idle = 30
+	#Seconds without input before the idle FPS cap engages.
+	# Default: 300
+	# Range: 60 ~ 900
+	idleDelaySeconds = 300
+	#Replace vanilla's coarse FPS limiter with a wait-then-spin pacer for visibly steadier
+	#frame times whenever a cap is active (vanilla's, or this governor's). Costs a sliver
+	#of one CPU core right before each frame.
+	preciseLimiter = false
+	#With VSync on, allow tearing instead of stalling when a frame misses the refresh
+	#window (GLFW swap interval -1). Needs driver support (WGL/GLX_EXT_swap_control_tear);
+	#falls back to normal VSync when unsupported.
+	adaptiveVsync = false
+
+#Texture animation control: stop ticking + re-uploading animated atlas sprites by category.
+#Every animated sprite uploads new pixels to the GPU each animation frame; Sodium's
+#'animate only visible textures' already skips off-screen ones - these switches also stop
+#the ones you CAN see, freezing them at their current frame (pure look tradeoff).
+[animations]
+	#Master switch: OFF freezes every animated texture regardless of the categories below.
+	master = true
+	water = true
+	lava = true
+	fire = true
+	portal = true
+	#Everything else that animates: magma, sea lanterns, prismarine, kelp, stonecutter
+	#saws, command blocks, modded sprites...
+	other = true
+
+#World detail costs that are per-frame or per-tick busywork.
+[details]
+	#Density of ambient block effects (torch flames, water drips, fire crackle sounds...).
+	#Vanilla samples 667 random positions around you every tick, twice, and asks each block
+	#to emit its ambience; this scales that sample count. 100 = vanilla.
+	# Default: 100
+	# Range: 10 ~ 100
+	ambienceDensity = 100
+	#Suppress the random block-light flicker and skip rebuilding + re-uploading the 16x16
+	#lightmap texture when nothing about it changed (vanilla rebuilds it every tick just
+	#for the flicker). Night vision, darkness, gamma, storms, dimension effects all still
+	#update it the moment they change; dimensions with custom lightmap hooks are left on
+	#the vanilla path. Torchlight simply stops wavering.
+	steadyLightmap = true
+	#Render the vignette (the subtle darkened screen border) - one fullscreen translucent
+	#quad per frame. OFF skips it.
+	vignette = true
+	#Render the enchantment glint. Every enchanted item/armor piece draws its geometry a
+	#second time for the shimmer - OFF skips that pass everywhere (world, hands, GUIs).
+	enchantmentGlint = true
+	#Skip the expensive block-collision scan for particles surrounded by air (rain, splashes,
+	#smoke - thousands per tick in storms). The fast pre-scan mirrors vanilla's collision
+	#rules exactly, so outcomes are bit-identical; any particle near solid blocks takes the
+	#full vanilla path.
+	particleFastPath = true
+	#Batch the draw calls of VANILLA HUD layers (hearts, hunger, hotbar text, chat,
+	#scoreboard...). Vanilla flushes the GUI buffer after every single element; batching per
+	#layer collapses dozens of flushes into a few. Modded HUD layers render exactly as
+	#before (only minecraft-namespaced layers are batched).
+	hudBatching = true
+	#Rebuild the F3 debug text at most every 100 ms instead of every frame. The two info
+	#columns are rebuilt with heavy string formatting per frame in vanilla - at high FPS
+	#that is real time and constant allocation churn. Values on screen refresh 10x/second.
+	fastDebugHud = true
+
+#Diagnostics.
+[debug]
+	#Small top-right readout: FPS, average frame time, 1% low, and the governor cap
+	#currently applied (if any).
+	fpsMeter = false
+	#Top-left diagnostic block (below Fovea's and Sightline's slots): governor state,
+	#pacer/vsync status, per-tick skip counters, and any hooks that failed to arm.
+	overlay = false

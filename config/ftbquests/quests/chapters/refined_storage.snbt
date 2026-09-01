@@ -1,0 +1,329 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "refined_storage"
+	group: "06797646CDBF2AAC"
+	id: "3DE956E7C8A7DF53"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"3EF60B079BBD3420"
+				"663F855AAFBC2D4B"
+			]
+			id: "71E3E93D96BA748B"
+			rewards: [{
+				count: 4
+				id: "3A7B44545F3CC3A5"
+				item: {
+					count: 1
+					id: "refinedstorage:cable"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "52B623D5736BBFDC"
+				item: { count: 1, id: "refinedstorage:controller" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"71E3E93D96BA748B"
+				"435036A99A6440CE"
+			]
+			id: "21B713CCAF31FC87"
+			rewards: [{
+				count: 4
+				id: "43D341D0D1D57526"
+				item: {
+					count: 1
+					id: "refinedstorage:cable"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "61D2683148D9F345"
+				item: { count: 1, id: "refinedstorage:disk_drive" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["777B0EBC0AE49733"]
+			id: "435036A99A6440CE"
+			rewards: [{
+				count: 3
+				id: "57483378FAB43568"
+				item: {
+					count: 1
+					id: "refinedstorage:1k_storage_part"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "28487F9A42BA7102"
+				item: { count: 1, id: "refinedstorage:1k_storage_disk" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21B713CCAF31FC87"]
+			id: "057C6EDDEAC1A2CE"
+			rewards: [{
+				count: 4
+				id: "4A37F66B280DF19A"
+				item: {
+					count: 1
+					id: "refinedstorage:cable"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "13DA075958C45D8D"
+				item: { count: 1, id: "refinedstorage:grid" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["057C6EDDEAC1A2CE"]
+			id: "2E075F4DBFD8FBFF"
+			rewards: [{
+				id: "1E1473503FD5AA23"
+				item: {
+					count: 1
+					id: "refinedstorage:4k_storage_disk"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5655987DD8DCD52E"
+				item: { count: 1, id: "refinedstorage:crafting_grid" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2C5CBDD5BD3EE3A6"]
+			id: "3EF60B079BBD3420"
+			rewards: [{
+				id: "5B356A50F902405B"
+				item: {
+					count: 1
+					id: "refinedstorage:advanced_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6EB17823D09DD056"
+				item: { count: 1, id: "refinedstorage:advanced_processor" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0195852FCFF47B4A"]
+			id: "2C5CBDD5BD3EE3A6"
+			rewards: [{
+				count: 15
+				id: "1C2E9D40D7DBE33D"
+				item: {
+					count: 1
+					id: "refinedstorage:silicon"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "12D0567415D1CB0D"
+				item: { count: 1, id: "refinedstorage:silicon" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			id: "663F855AAFBC2D4B"
+			rewards: [{
+				id: "0AFE28F885F2D58D"
+				item: {
+					count: 1
+					id: "refinedstorage:machine_casing"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "49518175B486D6FB"
+				item: { count: 1, id: "refinedstorage:machine_casing" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			id: "777B0EBC0AE49733"
+			rewards: [{
+				count: 4
+				id: "097D63CBB9A46CB1"
+				item: {
+					count: 1
+					id: "immersiveengineering:circuit_board"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5038B5E112108590"
+				item: { count: 1, id: "refinedstorage:1k_storage_part" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2C5CBDD5BD3EE3A6"]
+			id: "6F40A9147C893E3C"
+			rewards: [{
+				id: "02FC5C4D1B60107C"
+				item: {
+					count: 1
+					id: "refinedstorage:basic_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E5319669C573014"
+				item: { count: 1, id: "refinedstorage:basic_processor" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2C5CBDD5BD3EE3A6"]
+			id: "40FE8E251C2ADB7A"
+			rewards: [{
+				id: "32C8203DC8D191A3"
+				item: {
+					count: 1
+					id: "refinedstorage:improved_processor"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "070796B50FDA981A"
+				item: { count: 1, id: "refinedstorage:improved_processor" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6F40A9147C893E3C"]
+			id: "46B5C32860110905"
+			rewards: [
+				{
+					id: "3DF8ABD8F500E1E7"
+					item: {
+						count: 1
+						id: "refinedstorage:construction_core"
+					}
+					type: "item"
+				}
+				{
+					id: "1A500808DDB5A440"
+					item: {
+						count: 1
+						id: "refinedstorage:destruction_core"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "4CA3850409369870"
+					item: { count: 1, id: "refinedstorage:construction_core" }
+					type: "item"
+				}
+				{
+					id: "3D2038653E0FACB9"
+					item: { count: 1, id: "refinedstorage:destruction_core" }
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["40FE8E251C2ADB7A"]
+			id: "2B4AF9F79924CD38"
+			rewards: [{
+				count: 4
+				id: "0F87F5E2B6A556CD"
+				item: {
+					count: 1
+					id: "refinedstorage:cable"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5F56690FC177A013"
+				item: { count: 1, id: "refinedstorage:importer" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["40FE8E251C2ADB7A"]
+			id: "6748BEB9C3A49A69"
+			rewards: [{
+				count: 4
+				id: "4321E00D5AF44AAF"
+				item: {
+					count: 1
+					id: "refinedstorage:cable"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "033363E3322AD54D"
+				item: { count: 1, id: "refinedstorage:exporter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			id: "0195852FCFF47B4A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4018273CD2FFE2B0"
+				type: "choice"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "3CEE351165E6BEFE"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -4.5d
+		}
+	]
+}

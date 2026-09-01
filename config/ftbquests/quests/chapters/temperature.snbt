@@ -1,0 +1,438 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "temperature"
+	group: "4DDD3BC5FBA9AF8E"
+	icon: {
+		id: "legendarysurvivaloverhaul:thermometer"
+	}
+	id: "60EB6FF9A37336F1"
+	images: [
+		{
+			height: 5.0d
+			id: "18C4426A72A96E34"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: -10.0d
+			y: 1.5d
+		}
+		{
+			height: 5.0d
+			id: "3642B86990B52A7C"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: 90.0d
+			width: 5.0d
+			x: -10.0d
+			y: -6.5d
+		}
+		{
+			height: 5.0d
+			id: "189EC000E6849ED9"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			height: 5.0d
+			id: "11AC60F5083A8453"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 180.0d
+			width: 5.0d
+			x: -6.0d
+			y: -6.5d
+		}
+		{
+			height: 5.0d
+			id: "404946AD9BD54060"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: -90.0d
+			width: 5.0d
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			height: 5.0d
+			id: "6331CE467C93EB1E"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: 180.0d
+			width: 5.0d
+			x: -2.0d
+			y: -6.5d
+		}
+		{
+			height: 5.0d
+			id: "56E105DF3CB771CE"
+			image: "deceasedcraft:textures/custom/headers/header_tempreature.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: -5.5d
+			y: -10.5d
+		}
+		{
+			height: 5.0d
+			id: "4A00CAD056F30DBE"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 90.0d
+			width: 5.0d
+			x: -10.0d
+			y: -2.5d
+		}
+		{
+			height: 5.0d
+			id: "2830852B466DA8E0"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: -90.0d
+			width: 5.0d
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			height: 5.0d
+			id: "074BE3F11DA70E94"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_center.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: -6.0d
+			y: -2.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependency_requirement: "one_started"
+			id: "310B9E0BA3951DD1"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "5B0871417751A58D"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "6F0F843A1E33B3FA"
+				item: { count: 1, id: "legendarysurvivaloverhaul:thermometer" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -7.5d
+		}
+		{
+			id: "5D153C60A43C563C"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					count: 4
+					id: "64F5FE01C336B0EB"
+					item: {
+						count: 1
+						id: "minecraft:ice"
+					}
+					type: "item"
+				}
+				{
+					id: "4D626127A10CF980"
+					item: {
+						count: 1
+						id: "minecraft:lever"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "77848807007F68AD"
+				item: { count: 1, id: "legendarysurvivaloverhaul:cooler" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -7.5d
+		}
+		{
+			dependency_requirement: "one_started"
+			hide_dependency_lines: false
+			id: "1C98F7FA473D46E9"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					count: 4
+					id: "10B50765B85C9B01"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "27E6CED884B46413"
+					item: {
+						count: 1
+						id: "minecraft:lever"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "54F54C00ECB5DA83"
+				item: { count: 1, id: "legendarysurvivaloverhaul:heater" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -7.5d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "2ED4C94026456CCA"
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "3337AED518C15410"
+					item: {
+						count: 1
+						id: "legendarysurvivaloverhaul:warm_string"
+					}
+					type: "item"
+				}
+				{
+					id: "0B82C3928EFB6DEC"
+					item: {
+						count: 1
+						id: "legendarysurvivaloverhaul:cold_string"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "2F107E3BC3FF0754"
+				item: { count: 1, id: "legendarysurvivaloverhaul:sewing_table" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2ED4C94026456CCA"]
+			dependency_requirement: "one_completed"
+			id: "327001B7DCC2B198"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "7C6BC29BF32A6FFA"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:heating_coat_1"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "06D1BF073808A480"
+				item: { count: 1, id: "legendarysurvivaloverhaul:heating_coat_1" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"757B167ADE8B315C"
+				"327001B7DCC2B198"
+			]
+			id: "1739FAC2E464132D"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "53E681389F856CCB"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:thermal_coat_1"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4BFD60E23FC48A96"
+				item: { count: 1, id: "legendarysurvivaloverhaul:thermal_coat_1" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2ED4C94026456CCA"]
+			id: "757B167ADE8B315C"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "4DF33E33A2CF8D82"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:cooling_coat_1"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "07BB5C86EFD7B392"
+				item: { count: 1, id: "legendarysurvivaloverhaul:cooling_coat_1" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["757B167ADE8B315C"]
+			id: "3BF381A61D7A1571"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "77E0455D4E73F782"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:cooling_coat_2"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1608EF08A36A94F6"
+				item: { count: 1, id: "legendarysurvivaloverhaul:cooling_coat_2" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["327001B7DCC2B198"]
+			id: "2AD93A7F14B73FCE"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "33785C8083C36A24"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:heating_coat_2"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3264634D3D9ECE1E"
+				item: { count: 1, id: "legendarysurvivaloverhaul:heating_coat_2" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0A91E388646FCC8E"
+				"380FF30CAA4EBFD0"
+			]
+			id: "6CEFD8CE72388FF2"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "04575ADAAD950491"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:thermal_coat_3"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "34B4D52A1B92E3B6"
+				item: { count: 1, id: "legendarysurvivaloverhaul:thermal_coat_3" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3BF381A61D7A1571"]
+			id: "0A91E388646FCC8E"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "50C7F03032E37A64"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:cooling_coat_3"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "523ACAFC811BB642"
+				item: { count: 1, id: "legendarysurvivaloverhaul:cooling_coat_3" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2AD93A7F14B73FCE"]
+			id: "380FF30CAA4EBFD0"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "5D83182E14FD328E"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:heating_coat_3"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1ECB653F7B8EA759"
+				item: { count: 1, id: "legendarysurvivaloverhaul:heating_coat_3" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3BF381A61D7A1571"
+				"2AD93A7F14B73FCE"
+			]
+			id: "2E8859952B83530D"
+			rewards: [{
+				id: "7B5CA320A6B473AB"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:thermal_coat_2"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F2700887E879205"
+				item: { count: 1, id: "legendarysurvivaloverhaul:thermal_coat_2" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			id: "233719B98C674932"
+			rewards: [
+				{
+					id: "1EE3C6F7B536C2A9"
+					item: {
+						count: 1
+						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+				{
+					id: "08565B57DB59B8B0"
+					item: {
+						count: 1
+						id: "minecraft:potion"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "15D45694B0C37B20"
+				item: { count: 1, id: "sereneseasons:calendar" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -6.0d
+		}
+	]
+}

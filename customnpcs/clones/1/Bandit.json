@@ -1,0 +1,484 @@
+{
+    "TransformHasDisplay": 0b,
+    "AttackInvisible": 0b,
+    "TransformHasAdvanced": 0b,
+    "AbsorptionAmount": 0.0f,
+    "IsStatue": 0b,
+    "SpawnCycle": 3,
+    "Accuracy": 80,
+    "MovingPatern": 0,
+    "HideBodyWhenKilled": 0b,
+    "Weapons": [
+        {
+            "Slot": 0b,
+            "id": "tacz:modern_kinetic_gun",
+            "tag": {
+                "GunCurrentAmmoCount": 17,
+                "HasBulletInBarrel": 1,
+                "Damage": 0,
+                "GunFireMode": "SEMI",
+                "GunId": "tacz:glock_17"
+            },
+            "Count": 1b
+        },
+        {
+            "Slot": 1b,
+            "id": "minecraft:stone_button",
+            "Count": 1b
+        }
+    ],
+    "ReturnToStart": 0b,
+    "NPCDialogOptions": [
+    ],
+    "FactionPoints": {
+        "DecreaseFaction2Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFaction1Points": 100,
+        "OptionFactions2": -1,
+        "OptionFactions1": -1,
+        "DecreaseFaction1Points": 0b
+    },
+    "ActiveRange": 32,
+    "Resistances": {
+        "Knockback": 1.0f,
+        "Explosion": 1.0f,
+        "Melee": 1.0f,
+        "Arrow": 1.0f
+    },
+    "MovingState": 1,
+    "ForgeCaps": {
+        "curios:inventory": {
+            "Curios": [
+            ]
+        },
+        "tacz:synced_entity_data": [
+        ],
+        "hordes:hordespawn": ""
+    },
+    "CloakTexture": "",
+    "OverlayGlowing": 1b,
+    "HandDropChances": [
+        0.085f,
+        0.085f
+    ],
+    "pSize": 5,
+    "BossColor": 0,
+    "BossBar": 0b,
+    "MovingPause": 1b,
+    "OnAttack": 0,
+    "FireRate": 2,
+    "BalmData": {
+    },
+    "pArea": 0,
+    "GroundSound": "minecraft:block.stone.break",
+    "pRender3D": 1b,
+    "ArmorItems": [
+        {
+        },
+        {
+        },
+        {
+        },
+        {
+        }
+    ],
+    "Scripts": [
+    ],
+    "FiringSound": "tacz:glock_17.shoot",
+    "ShowName": 0,
+    "LinkedNpcName": "",
+    "LootMode": 0,
+    "Armor": [
+    ],
+    "CanSprint": 0b,
+    "ForgeData": {
+        "enhancedai:follow_ranges_processed": 1b,
+        "cnpcmarkdata": {
+            "marks": [
+            ]
+        },
+        "insanelib": {
+            "tags": {
+                "spawn_type": 0b
+            }
+        },
+        "enhancedai:sprint": 0b
+    },
+    "ReactsToFire": 0b,
+    "NpcInteractNPCLines": {
+        "Lines": [
+        ]
+    },
+    "SkinUrl": "",
+    "PotionEffect": 0,
+    "cpadidTP": 0b,
+    "IgnoreCobweb": 0b,
+    "ModRev": 18,
+    "KilledTime": 0L,
+    "TransformHasRole": 0b,
+    "DropChance": [
+        {
+            "Integer": 80.0f,
+            "Slot": 0
+        },
+        {
+            "Integer": 45.0f,
+            "Slot": 1
+        },
+        {
+            "Integer": 80.0f,
+            "Slot": 2
+        },
+        {
+            "Integer": 30.0f,
+            "Slot": 3
+        },
+        {
+            "Integer": 15.0f,
+            "Slot": 4
+        }
+    ],
+    "MoveSpeed": 4,
+    "NpcAttackLines": {
+        "Lines": [
+        ]
+    },
+    "Fire": -1s,
+    "CombatRegen": 1,
+    "WalkingRange": 10,
+    "PositionOffsetZ": 5.0f,
+    "DeathTime": 0s,
+    "CanDrown": 1b,
+    "pStick": 0b,
+    "pDamage": 6,
+    "Orientation": 0,
+    "StandingState": 0,
+    "HitSound": "minecraft:entity.player.hurt",
+    "pEffect": 0,
+    "LeashingEntities": [
+    ],
+    "AggroRange": 28,
+    "OnGround": 1b,
+    "MaxFiringRange": 24,
+    "pPhysics": 0b,
+    "TransformHasJob": 0b,
+    "CanLeap": 0b,
+    "Attributes": [
+        {
+            "Name": "minecraft:generic.follow_range",
+            "Modifiers": [
+                {
+                    "Amount": 0.08d,
+                    "UUID": [I;-344418403,2063090719,-1853584323,-590494673],
+                    "Name": "Random spawn bonus",
+                    "Operation": 1
+                }
+            ],
+            "Base": 32.0d
+        },
+        {
+            "Name": "minecraft:generic.attack_knockback",
+            "Base": 0.0d
+        },
+        {
+            "Name": "minecraft:generic.max_health",
+            "Base": 32.0d
+        },
+        {
+            "Name": "minecraft:generic.attack_damage",
+            "Base": 5.0d
+        },
+        {
+            "Name": "minecraft:generic.movement_speed",
+            "Base": 0.22d
+        }
+    ],
+    "FactionID": 2,
+    "NpcScenes": {
+        "Scenes": [
+        ]
+    },
+    "Name": "Bandit",
+    "NpcAngrySound": "",
+    "VisibleAvailability": {
+        "AvailabilityScoreboardObjective": "",
+        "AvailabilityDialog3Id": -1,
+        "AvailabilityFaction2Stance": 0,
+        "AvailabilityDialog4": 0,
+        "AvailabilityQuest2": 0,
+        "AvailabilityFaction": 0,
+        "AvailabilityDialog2Id": -1,
+        "AvailabilityQuest3Id": -1,
+        "AvailabilityQuest": 0,
+        "AvailabilityMinPlayerLevel": 0,
+        "AvailabilityQuest4Id": -1,
+        "AvailabilityQuest2Id": -1,
+        "AvailabilityDialog3": 0,
+        "AvailabilityDayTime": 0,
+        "AvailabilityScoreboard2Type": 1,
+        "AvailabilityScoreboard2Objective": "",
+        "AvailabilityDialog": 0,
+        "AvailabilityDialog4Id": -1,
+        "AvailabilityQuestId": -1,
+        "AvailabilityDialogId": -1,
+        "AvailabilityScoreboardType": 1,
+        "AvailabilityDialog2": 0,
+        "AvailabilityQuest3": 0,
+        "AvailabilityQuest4": 0,
+        "AvailabilityFactionId": -1,
+        "AvailabilityFactionStance": 0,
+        "AvailabilityFaction2": 0,
+        "AvailabilityScoreboardValue": 1,
+        "AvailabilityFaction2Id": -1,
+        "AvailabilityScoreboard2Value": 1,
+        "ModRev": 18
+    },
+    "npcInteracting": 0b,
+    "FindShelter": 2,
+    "NpcStepSound": "",
+    "ScriptEnabled": 0b,
+    "HurtByTimestamp": 0,
+    "AttackStrenght": 5,
+    "LeashedByEntities": [
+    ],
+    "HealthRegen": 1,
+    "pXlr8": 0b,
+    "MovementType": 0,
+    "FireIndirect": 1,
+    "CitadelData": {
+    },
+    "Size": 5,
+    "Role": 0,
+    "DoorInteract": 1,
+    "DirectLOS": 1b,
+    "TransformIsActive": 0b,
+    "SkinColor": 16777215,
+    "PositionOffsetX": 5.0f,
+    "NoFallDamage": 0b,
+    "BurstCount": 1,
+    "TransformHasAI": 0b,
+    "AttackRange": 2,
+    "pSpeed": 35,
+    "pTrail": 0,
+    "id": "customnpcs:customnpc",
+    "GuardTargets": [
+        { "Line": "minecraft:player" },
+        { "Line": "minecraft:zombie" },
+        { "Line": "minecraft:husk" },
+        { "Line": "minecraft:drowned" },
+        { "Line": "minecraft:zombie_villager" },
+        { "Line": "minecraft:skeleton" },
+        { "Line": "minecraft:stray" },
+        { "Line": "undead_revamp2:thesmoker" },
+        { "Line": "undead_revamp2:theheavy" },
+        { "Line": "undead_revamp2:thehunter" },
+        { "Line": "undead_revamp2:theposessive" },
+        { "Line": "undead_revamp2:thespitter" },
+        { "Line": "undead_revamp2:theswarmer" },
+        { "Line": "undead_revamp2:thelurker" },
+        { "Line": "undead_revamp2:theimmortal" },
+        { "Line": "zombie_extreme:crawler" },
+        { "Line": "zombie_extreme:infected_police" },
+        { "Line": "zombie_extreme:infected_hazmat" },
+        { "Line": "zombie_extreme:infected_military" },
+        { "Line": "zombie_extreme:infected_juggernaut" },
+        { "Line": "zombie_extreme:runner" },
+        { "Line": "zombie_extreme:boomer" },
+        { "Line": "zombie_extreme:clicker" },
+        { "Line": "zombie_extreme:chainsaw" },
+        { "Line": "zombie_extreme:demolisher" },
+        { "Line": "spore:inf_human" },
+        { "Line": "spore:inf_player" }
+    ],
+    "Title": "Enforcer",
+    "pGlows": 0b,
+    "HurtTime": 0s,
+    "AttackSpeed": 20,
+    "FallFlying": 0b,
+    "NpcLines": {
+        "Lines": [
+        ]
+    },
+    "GlowTexture": "",
+    "MountControl": 0b,
+    "MaxExp": 0,
+    "forge:spawn_type": "NATURAL",
+    "CanUpdate": 1b,
+    "AimWhileShooting": 1b,
+    "pImpact": 0,
+    "DisablePitch": 0b,
+    "ImmuneToFire": 0b,
+    "ShowLayers": 1b,
+    "LeftHanded": 0b,
+    "minDelay": 4,
+    "MoveState": 0,
+    "NpcInteractLines": {
+        "Lines": [
+        ]
+    },
+    "DefendFaction": 1b,
+    "Invulnerable": 0b,
+    "NpcJob": 3,
+    "ArmorDropChances": [
+        0.085f,
+        0.085f,
+        0.085f,
+        0.085f
+    ],
+    "NpcIdleSound": "",
+    "NpcInv": [
+        {
+            "Slot": 0b,
+            "id": "tacz:ammo",
+            "tag": {
+                "AmmoId": "tacz:9mm"
+            },
+            "Count": 12b
+        },
+        {
+            "Slot": 1b,
+            "id": "chovys_apocalypse_mod:bandage",
+            "Count": 1b
+        },
+        {
+            "Slot": 2b,
+            "id": "chovys_apocalypse_mod:money",
+            "Count": 8b
+        },
+        {
+            "Slot": 3b,
+            "id": "deceasedcraft:basic_armor_component",
+            "Count": 1b
+        },
+        {
+            "Slot": 4b,
+            "id": "chovys_apocalypse_mod:antibiotics",
+            "Count": 1b
+        }
+    ],
+    "AttackOtherFactions": 1b,
+    "pSpin": 0b,
+    "TransformEditingModus": 0b,
+    "pDur": 5,
+    "NpcVisible": 0,
+    "NpcsTimers": [
+    ],
+    "stopAndInteract": 1b,
+    "MovingPos": 0,
+    "KnockBack": 0,
+    "RespawnTime": 20,
+    "OrderedLines": 0b,
+    "ShotCount": 1,
+    "PotionAmp": 0,
+    "maxDelay": 8,
+    "ScriptLanguage": "",
+    "MarkovGeneratorId": 0,
+    "Motion": [
+        0.0d,
+        -0.0784000015258789d,
+        0.0d
+    ],
+    "CanPickUpLoot": 0b,
+    "TrackedData": {
+    },
+    "PotionImmune": 0b,
+    "NpcDeathSound": "minecraft:entity.player.hurt",
+    "PersistenceRequired": 0b,
+    "NpcModelData": {
+        "ExtraData": {
+        },
+        "HeadConfig": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        },
+        "LastEdited": 0L,
+        "Legs2Config": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        },
+        "ArmsConfig": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        },
+        "MoveAnimation": 0,
+        "ModelType": 0,
+        "BodyConfig": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        },
+        "NewParts": [
+        ],
+        "EntityName": "",
+        "Animation": 0,
+        "WingMode": 0,
+        "LegsConfig": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        },
+        "SimpleRender": 0b,
+        "Parts": [
+        ],
+        "DisplayName": "",
+        "CustomSkinUrl": "",
+        "Arms2Config": {
+            "TransY": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleZ": 1.0f,
+            "TransX": 0.0f,
+            "ScaleX": 1.0f,
+            "NotShared": 0b,
+            "TransZ": 0.0f
+        }
+    },
+    "NoLivingAnimation": 0b,
+    "BurnInSun": 0b,
+    "TransformHasStats": 0b,
+    "CreatureType": 0,
+    "PotionDuration": 5,
+    "pEffAmp": 0,
+    "TotalTicksAlive": 0L,
+    "Brain": {
+        "memories": {
+        }
+    },
+    "TacticalVariant": 2,
+    "TacticalRadius": 10,
+    "Air": 300s,
+    "Texture": "customnpcs:textures/entity/humanmale/gangstersteve.png",
+    "PositionOffsetY": 5.0f,
+    "CanSwim": 1b,
+    "Health": 32,
+    "MaxHealth": 32,
+    "pRender": 0,
+    "AvoidWater": 0b,
+    "FallDistance": 0.0f,
+    "NpcKilledLines": {
+        "Lines": [
+        ]
+    }
+}

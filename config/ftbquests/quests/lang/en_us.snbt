@@ -1,0 +1,2039 @@
+{
+	chapter.00ECEBAD70E0D42C.chapter_subtitle: ["{quest.tech.bullet_automation.subtitle}"]
+	chapter.00ECEBAD70E0D42C.title: "{quest.tech.bullet_automation}"
+	chapter.094F32D04EFC8577.chapter_subtitle: ["{quest.guide.tutorial.subtitle}"]
+	chapter.094F32D04EFC8577.title: "{quest.guide.tutorial}"
+	chapter.0FFF810BED7FD7EB.title: "{quest.tech.treated}"
+	chapter.14175D010DAE3359.chapter_subtitle: ["{quest.guide.hordewave.subtitle}"]
+	chapter.14175D010DAE3359.title: "{quest.guide.hordewave}"
+	chapter.18CA27881FB0F378.title: "{quest.combat.armor}"
+	chapter.1B7E170768E21867.title: "WIP"
+	chapter.1C6FE12FF582E416.chapter_subtitle: ["{quest.guide.scrapping.subtitle_2}"]
+	chapter.1C6FE12FF582E416.title: "{quest.guide.scrapping}"
+	chapter.1E3B97CB0BB953E2.title: "{quest.collection.discs}"
+	chapter.2246728C6406A545.title: "{quest.main.district}"
+	chapter.2583DDB195B6CFEA.chapter_subtitle: ["{quest.guide.survival.subtitle}"]
+	chapter.2583DDB195B6CFEA.title: "{quest.guide.survival}"
+	chapter.28732170711FBD04.title: "{quest.tech.power}"
+	chapter.2A0EC9BA156653D3.title: "{quest.tech.cannons}"
+	chapter.2AB51EED6E71C05F.title: "{quest.transport.train}"
+	chapter.2D96787FBE47226A.title: "{quest.combat.melee}"
+	chapter.32201F8DA96FA9FF.title: "{quest.credits.credits}"
+	chapter.389BEBD3DE02E81E.title: "{quest.main.boss}"
+	chapter.38BC98DA531B9CA2.chapter_subtitle: ["{quest.guide.parkour.subtitle}"]
+	chapter.38BC98DA531B9CA2.title: "{quest.guide.parkour}"
+	chapter.3DE956E7C8A7DF53.title: "{quest.storage}"
+	chapter.46768BDCC2DA92F3.title: "{quest.main.cure.beginning.title}"
+	chapter.4DF47C61A19192C0.title: "{quest.combat.guns}"
+	chapter.577EDD60C6A404FD.title: "WIP"
+	chapter.578A6DEAC711B498.title: "{quest.collection.plushies}"
+	chapter.5CBF2633C552BF73.title: "quest.main.abyss"
+	chapter.5E2FC43BDE206404.title: "{quest.transport.planes}"
+	chapter.60EB6FF9A37336F1.chapter_subtitle: ["{quest.guide.temperature.subtitle}"]
+	chapter.60EB6FF9A37336F1.title: "{quest.guide.temperature}"
+	chapter.6C5923E49CA2C05C.title: "{quest.collection.badges}"
+	chapter.6DCED470C09501A0.chapter_subtitle: ["{quest.guide.hordebuilding.subtitle}"]
+	chapter.6DCED470C09501A0.title: "{quest.guide.hordebuilding}"
+	chapter.707E49588E0C1D27.chapter_subtitle: ["{quest.intro.subtitle}"]
+	chapter.707E49588E0C1D27.title: "{quest.intro}"
+	chapter.76DDC9447CB53FBF.title: "{quest.tech.steel}"
+	chapter.7CA77626171BE5D2.chapter_subtitle: ["{quest.transport.car.subtitle}"]
+	chapter.7CA77626171BE5D2.title: "{quest.transport.car}"
+	chapter_group.06797646CDBF2AAC.title: "{quest.technology}"
+	chapter_group.0CEF75605D0E77B3.title: "{quest.combat}"
+	chapter_group.0D77BDD69DA6720E.title: "{quest.transport}"
+	chapter_group.0D855F9E07C00598.title: "{quest.collection}"
+	chapter_group.410F2D717CE3690A.title: "{quest.main}"
+	chapter_group.4DDD3BC5FBA9AF8E.title: "{quest.guide}"
+	chapter_group.612BBFEAEFB1F328.title: "{quest.credits}"
+	image.00B2DAE0BC84CF04.title: "quest.guide.parkour.wall_slide"
+	image.0188D40E5244BDA0.title: "quest.guide.parkour.breakfall"
+	image.03F60D7A79FC297C.title: "quest.guide.hordebuilding.desc_3"
+	image.045586C34BD76FA9.title: "quest.guide.parkour.vault"
+	image.04E82B4B5E8A6A7A.title: "quest.guide.parkour.dodge"
+	image.079EEC3A69CCBD75.title: "quest.guide.parkour.cling"
+	image.08D26C3DE3F78B2E.title: "quest.guide.hordebuilding.desc_2.horde"
+	image.0E27D16FA4758F2A.title: "quest.guide.parkour.vertical_wall_run"
+	image.0F118ADDC4C5F6F7.title: "quest.guide.hordebuilding.desc_3.horde"
+	image.11079A00D9D0BE4D.title: "quest.guide.parkour.slide"
+	image.116269466A0AABFC.title: "quest.guide.parkour.crawl"
+	image.12E3C0EDABBF217D.title: "quest.guide.parkour.cat_leap"
+	image.130F8F74B6400CBF.title: "quest.guide.hordebuilding.desc_2"
+	image.1728425E55228BE0.title: "quest.guide.parkour.breakfall"
+	image.1B462CD3888A9282.title: "quest.guide.hordebuilding.desc_3.horde"
+	image.1BEC453A9F1D7592.title: "quest.guide.hordebuilding.desc_1"
+	image.1FBB2F8A4ACFBD7B.title: "quest.guide.hordebuilding.desc_1"
+	image.20C11F42F588C22A.title: "quest.guide.hordebuilding.desc_3"
+	image.2A1CA52AAB2C5AD0.title: "quest.guide.parkour.vertical_wall_run"
+	image.2C3FA0246A30DE68.title: "quest.guide.parkour.vault"
+	image.2D02EACED846A1C4.title: "quest.guide.parkour.cling"
+	image.2D14D16B5C458EA2.title: "quest.guide.parkour.slide"
+	image.353C9C923B196745.title: "quest.guide.hordebuilding.desc_2.horde"
+	image.372A6CFBA3511F76.title: "quest.guide.parkour.wall_slide"
+	image.3788CD474B03B9E5.title: "quest.guide.parkour.vault"
+	image.3B7B93D8FB0BF6D7.title: "quest.guide.hordebuilding.desc_1.horde"
+	image.3BAD955BC1C6AFAE.title: "quest.guide.parkour.dodge"
+	image.3E9188B9868ACD24.title: "quest.guide.parkour.breakfall"
+	image.4523E2B0B5D360C5.title: "quest.guide.parkour.cling"
+	image.45F9EAA98679A759.title: "quest.guide.hordebuilding.desc_2"
+	image.466BBE2E779828E7.title: "quest.guide.hordebuilding.desc_3.horde"
+	image.4C4C1B432962C971.title: "quest.guide.hordebuilding.desc_1.horde"
+	image.4C880463F772DB1E.title: "quest.guide.hordebuilding.desc_2"
+	image.54339A17B2FA6071.title: "quest.guide.parkour.vertical_wall_run"
+	image.558E73A5FAF4507C.title: "quest.guide.parkour.wall_slide"
+	image.55D13A8D3029C2ED.title: "quest.guide.hordebuilding.desc_3"
+	image.5AE28D25847A8C4E.title: "quest.guide.parkour.crawl"
+	image.611E245966FC00C9.title: "quest.guide.hordebuilding.desc_1.horde"
+	image.6367BBE25CDE830A.title: "quest.guide.parkour.slide"
+	image.66536BCF24CC828F.title: "quest.guide.parkour.cat_leap"
+	image.6FA993B4A183BF2A.title: "quest.guide.parkour.crawl"
+	image.707DC543F4F30158.title: "quest.guide.parkour.dodge"
+	image.7122244FB92DADD4.title: "quest.guide.hordebuilding.desc_1"
+	image.763096A2042E812F.title: "quest.guide.parkour.cat_leap"
+	image.7E35D9B1C691C512.title: "quest.guide.hordebuilding.desc_2.horde"
+	quest.00091A7BF2624E7A.quest_desc: ["{quest.combat.guns.workbench.description_1}"]
+	quest.00091A7BF2624E7A.quest_subtitle: "{quest.combat.guns.workbench.subtitle}"
+	quest.00091A7BF2624E7A.title: "{quest.combat.guns.workbench.title}"
+	quest.00142D8029E467FD.quest_desc: [
+		"{quest.main.district.radar.title.desc_1}"
+		""
+		"{quest.main.district.radar.title.desc_2}"
+		""
+		"{quest.main.district.radar.title.desc_3}"
+	]
+	quest.00142D8029E467FD.quest_subtitle: "{quest.main.district.radar.subtitle}"
+	quest.00142D8029E467FD.title: "{quest.main.district.radar.title}"
+	quest.0059B1B5D5101AEB.quest_desc: [""]
+	quest.0059B1B5D5101AEB.quest_subtitle: "{quest.tech.bullet_automation.blaze_powder.subtitle}"
+	quest.005FDC878BC2B316.quest_desc: ["{quest.guide.survival.slowness.description_1}"]
+	quest.005FDC878BC2B316.quest_subtitle: "{quest.guide.survival.slowness.subtitle}"
+	quest.005FDC878BC2B316.title: "{quest.guide.survival.slowness.title}"
+	quest.0076D5C4CA5D1715.quest_desc: ["{quest.combat.armor.t1_anarchy.desc_1}"]
+	quest.0076D5C4CA5D1715.quest_subtitle: "{quest.combat.armor.t1_anarchy.subtitle}"
+	quest.0076D5C4CA5D1715.title: "{quest.combat.armor.t1_anarchy.title}"
+	quest.0195852FCFF47B4A.quest_desc: [
+		"{quest.storage.intro.desc_1}"
+		""
+		"{quest.storage.intro.desc_2}"
+		""
+		"{quest.storage.intro.desc_3}"
+	]
+	quest.0195852FCFF47B4A.quest_subtitle: "{quest.storage.intro.subtitle}"
+	quest.0195852FCFF47B4A.title: "{quest.storage.intro.title}"
+	quest.02BB94E4FEABE00E.quest_desc: [
+		"{quest.main.district.wasteland.description_1}"
+		""
+		"{quest.main.district.wasteland.description_2}"
+	]
+	quest.02BB94E4FEABE00E.title: "{quest.main.district.wasteland.title}"
+	quest.02EAEB8FE19CBDDB.quest_desc: [
+		"{quest.transport.planes.supplycrate.desc_1}"
+		""
+		"{quest.transport.planes.supplycrate.desc_2}"
+	]
+	quest.02EAEB8FE19CBDDB.title: "{quest.transport.planes.supplycrate.title}"
+	quest.0327652F32B66116.quest_desc: [""]
+	quest.0327652F32B66116.quest_subtitle: "{quest.tech.bullet_automation.gravel.subtitle}"
+	quest.03E2CE50F420AEAA.quest_desc: ["{quest.transport.train.train_assembly.description_1}"]
+	quest.03E2CE50F420AEAA.quest_subtitle: "{quest.transport.train.train_assembly.subtitle}"
+	quest.03E2CE50F420AEAA.title: "{quest.transport.train.train_assembly.title}"
+	quest.041779D84BF70FBD.quest_desc: [
+		"{quest.combat.defense.gun_turret.description_1}"
+		"{quest.combat.defense.gun_turret.description_2}"
+		""
+		"{quest.combat.defense.gun_turret.description_3}"
+	]
+	quest.041779D84BF70FBD.title: "{quest.combat.defense.gun_turret.title}"
+	quest.0443748A6972D6DF.quest_desc: [
+		"{quest.tech.cannons.rod.description_1}"
+		""
+		"{quest.tech.cannons.rod.description_2}"
+	]
+	quest.0443748A6972D6DF.title: "{quest.tech.cannons.rod.title}"
+	quest.0477F7B73EA4DB2E.quest_desc: ["{quest.combat.melee.t4.description_1}"]
+	quest.0477F7B73EA4DB2E.title: "{quest.combat.melee.t4.title}"
+	quest.050A0CE913E4B6E9.quest_desc: [
+		"{quest.guide.tutorial.vehicles.description_1}"
+		""
+		"{quest.guide.tutorial.vehicles.description_2}"
+		""
+		"{quest.guide.tutorial.vehicles.description_3}"
+	]
+	quest.050A0CE913E4B6E9.quest_subtitle: "{quest.guide.tutorial.vehicles.subtitle}"
+	quest.050A0CE913E4B6E9.title: "{quest.guide.tutorial.vehicles.title}"
+	quest.0513AD80AA67C5F7.quest_desc: [
+		"{quest.tech.nuclear.turbine.description_1}"
+		""
+		"{quest.tech.nuclear.turbine.description_2}"
+		""
+		"{quest.tech.nuclear.turbine.description_3}"
+	]
+	quest.0513AD80AA67C5F7.quest_subtitle: "{quest.tech.nuclear.turbine.subtitle}"
+	quest.0513AD80AA67C5F7.title: "{quest.tech.nuclear.turbine.title}"
+	quest.057C6EDDEAC1A2CE.quest_desc: [
+		"{quest.storage.grid.desc_1}"
+		""
+		"{quest.storage.grid.desc_2}"
+		""
+		"{quest.storage.grid.desc_3}"
+	]
+	quest.057C6EDDEAC1A2CE.quest_subtitle: "{quest.storage.grid.subtitle}"
+	quest.057C6EDDEAC1A2CE.title: "{quest.storage.grid.title}"
+	quest.059421D1D09716EC.quest_desc: ["{quest.combat.armor.t4_biohazard.desc_1}"]
+	quest.059421D1D09716EC.quest_subtitle: "{quest.combat.armor.t4_biohazard.subtitle}"
+	quest.059421D1D09716EC.title: "{quest.combat.armor.t4_biohazard.title}"
+	quest.06226808D4E4E109.quest_desc: [
+		"{quest.combat.defense.bouncy_mine.description_1}"
+		""
+	]
+	quest.06226808D4E4E109.quest_subtitle: "{quest.combat.defense.bouncy_mine.subtitle}"
+	quest.06226808D4E4E109.title: "{quest.combat.defense.bouncy_mine.title}"
+	quest.06AC427458A7FDAD.quest_desc: ["{quest.tech.cannons.cartridge.sheet.description_1}"]
+	quest.06C9A5C4349B3C54.quest_desc: [
+		"{quest.guide.world.animal_pen.description_1}"
+		""
+		"{quest.guide.world.animal_pen.description_2}"
+	]
+	quest.06C9A5C4349B3C54.quest_subtitle: "{quest.guide.world.animal_pen.subtitle}"
+	quest.06C9A5C4349B3C54.title: "{quest.guide.world.animal_pen.title}"
+	quest.06EF7D03DE0768F5.quest_desc: [
+		"{quest.material.high_refinery.description_1}"
+		""
+		"{quest.material.high_refinery.description_2}"
+	]
+	quest.06EF7D03DE0768F5.title: "{quest.material.high_refinery.title}"
+	quest.06F354C4CF10B4DA.quest_desc: ["{quest.guide.survival.sink.description_1}"]
+	quest.06F354C4CF10B4DA.quest_subtitle: "{quest.guide.survival.sink.subtitle}"
+	quest.06F354C4CF10B4DA.title: "{quest.guide.survival.sink.title}"
+	quest.07576BB2EA8223A7.quest_desc: [
+		"{quest.tech.cannons.cannon_mount.description_1}"
+		""
+		"{quest.tech.cannons.cannon_mount.description_2}"
+	]
+	quest.07576BB2EA8223A7.quest_subtitle: "{quest.tech.cannons.cannon_mount.subtitle}"
+	quest.07576BB2EA8223A7.title: "{quest.tech.cannons.cannon_mount.title}"
+	quest.07843DD15A0C12C2.quest_desc: ["{quest.tech.power.create_large_waterwheel.description_1}"]
+	quest.07843DD15A0C12C2.quest_subtitle: "{quest.tech.power.create_large_waterwheel.subtitle}"
+	quest.07843DD15A0C12C2.title: "{quest.tech.power.create_large_waterwheel.title}"
+	quest.0799E4EB97D5E91F.quest_desc: ["{quest.tech.nuclear.guidebook.duroplast.description_1}"]
+	quest.07E35920A0E44390.quest_desc: [
+		"{quest.transport.planes.eco_engine.desc_1}"
+		""
+		"{quest.transport.planes.eco_engine.desc_2}"
+	]
+	quest.07E35920A0E44390.title: "{quest.transport.planes.eco_engine.title}"
+	quest.07EC69DFF4EBD8DC.quest_desc: ["{quest.tech.treated.sandstone.description_1}"]
+	quest.07EC69DFF4EBD8DC.quest_subtitle: "{quest.tech.bullet_automation.sandstone.subtitle}"
+	quest.07EC69DFF4EBD8DC.title: "{quest.tech.bullet_automation.sandstone.title}"
+	quest.0858B9CB97437ACF.quest_desc: [
+		"{quest.tech.treated.planks.description_1}"
+		""
+		"{quest.tech.treated.planks.description_2}"
+	]
+	quest.0858B9CB97437ACF.quest_subtitle: "{quest.tech.treated.planks.subtitle}"
+	quest.094634B25E908EDB.quest_desc: ["{quest.tech.power.immersive_windmill.description_1}"]
+	quest.094634B25E908EDB.quest_subtitle: "{quest.tech.power.immersive_windmill.subtitle}"
+	quest.094634B25E908EDB.title: "{quest.tech.power.immersive_windmill.title}"
+	quest.098A5B821B569511.quest_desc: [
+		"{quest.main.cure.x_factor.description_1}"
+		""
+		"{quest.main.cure.x_factor.description_2}"
+		""
+		"{quest.main.cure.x_factor.description_3}"
+	]
+	quest.098A5B821B569511.quest_subtitle: "{quest.main.cure.x_factor.subtitle}"
+	quest.098A5B821B569511.title: "{quest.main.cure.x_factor.title}"
+	quest.0A3178A3C30B2BDD.quest_desc: [
+		"{quest.tech.advancedmaterials.plantoil.description_1}"
+		""
+		"{quest.tech.advancedmaterials.plantoil.description_2}"
+	]
+	quest.0A3178A3C30B2BDD.title: "{quest.tech.advancedmaterials.plantoil.title}"
+	quest.0A91E388646FCC8E.quest_desc: ["{quest.guide.temperature.cold_3.description_1}"]
+	quest.0A91E388646FCC8E.title: "{quest.guide.temperature.cold_3.title}"
+	quest.0ADB273B086B45AE.quest_desc: [
+		"{quest.guide.parkour.description_1}"
+		""
+		"{quest.guide.parkour.description_2}"
+		""
+		"{quest.guide.parkour.description_3}"
+	]
+	quest.0ADB273B086B45AE.quest_subtitle: "{quest.guide.parkour.subtitle}"
+	quest.0ADB273B086B45AE.title: "{quest.guide.parkour.title}"
+	quest.0C32FC3CA332DD0C.quest_desc: ["{quest.material.naptha.description_1}"]
+	quest.0C3BABE6431EA92C.quest_desc: [
+		"{quest.melee.carbon_smelt.description_1}"
+		""
+		"{quest.melee.carbon_smelt.description_2}"
+	]
+	quest.0C3BABE6431EA92C.title: "{quest.melee.carbon_smelt.title}"
+	quest.0C3E338DD89AFFCB.quest_desc: [
+		"{quest.guide.tutorial.infection.description_1}"
+		""
+		"{quest.guide.tutorial.infection.description_2}"
+		""
+		"{quest.guide.tutorial.infection.description_3}"
+	]
+	quest.0C3E338DD89AFFCB.quest_subtitle: "{quest.guide.tutorial.infection.subtitle}"
+	quest.0C3E338DD89AFFCB.title: "{quest.guide.tutorial.infection.title}"
+	quest.0CCEA5882742A9C6.quest_desc: [
+		"{quest.guide.tutorial.power.description_1}"
+		""
+		"{quest.guide.tutorial.power.description_2}"
+		""
+		"{quest.guide.tutorial.power.description_3}"
+	]
+	quest.0CCEA5882742A9C6.quest_subtitle: "{quest.guide.tutorial.power.subtitle}"
+	quest.0CCEA5882742A9C6.title: "{quest.guide.tutorial.power.title}"
+	quest.0CE7CDD6A51D849C.quest_desc: ["{quest.tech.treated.brick.description_1}"]
+	quest.0DDB1DF4FFFB6236.quest_desc: ["{quest.combat.armor.t3_steel.desc_1}"]
+	quest.0DDB1DF4FFFB6236.quest_subtitle: "{quest.combat.armor.t3_steel.subtitle}"
+	quest.0DDB1DF4FFFB6236.title: "{quest.combat.armor.t3_steel.title}"
+	quest.0DE23F700E5900A2.quest_desc: ["{quest.tech.cannons.movement.description_1}"]
+	quest.0DE23F700E5900A2.quest_subtitle: "{quest.tech.cannons.movement.subtitle}"
+	quest.0DE23F700E5900A2.title: "{quest.tech.cannons.movement.title}"
+	quest.0E055A2041D2A050.quest_desc: [
+		"{quest.material.pumpjack.description_1}"
+		""
+		"{quest.material.pumpjack.description_2}"
+		""
+		"{quest.material.pumpjack.description_3}"
+	]
+	quest.0E055A2041D2A050.quest_subtitle: "{quest.material.pumpjack.subtitle}"
+	quest.0E055A2041D2A050.title: "{quest.material.pumpjack.title}"
+	quest.0E7353CB27E0D892.quest_desc: ["{quest.combat.armor.t3_manufacture.desc_1}"]
+	quest.0E7353CB27E0D892.quest_subtitle: "{quest.combat.armor.t3_manufacture.subtitle}"
+	quest.0E7353CB27E0D892.title: "{quest.combat.armor.t3_manufacture.title}"
+	quest.0E80A7E07344EC24.quest_desc: ["{quest.main.district.highrise_residential.description}"]
+	quest.0E80A7E07344EC24.title: "{quest.main.district.highrise_residential.title}"
+	quest.0EE82CB5B9E93044.quest_desc: ["{quest.tech.advancedmaterials.acetaldehyde.description_1}"]
+	quest.0EE82CB5B9E93044.title: "{quest.tech.advancedmaterials.acetaldehyde.title}"
+	quest.0F52E0D2FA2A5E76.quest_desc: ["{quest.transport.planes.immersiveaircraft.biplane.desc_1}"]
+	quest.0F52E0D2FA2A5E76.title: "{quest.transport.planes.immersiveaircraft.biplane.title}"
+	quest.0F5AF0C0223B7331.quest_desc: [""]
+	quest.0F5AF0C0223B7331.quest_subtitle: "{quest.tech.bullet_automation.sand.subtitle}"
+	quest.1006AFCD7219BB11.quest_desc: [
+		"{quest.transport.planes.armor.desc_1}"
+		""
+		"{quest.transport.planes.armor.desc_2}"
+	]
+	quest.1006AFCD7219BB11.title: "{quest.transport.planes.armor.title}"
+	quest.103C05E04D0AEB52.quest_desc: ["{quest.guide.survival.string.description_1}"]
+	quest.103C05E04D0AEB52.title: "{quest.guide.survival.string.title}"
+	quest.105D66E818989F4D.quest_desc: ["{quest.material.phenolic.description_1}"]
+	quest.10A67665617B85EE.quest_desc: [
+		"{quest.material.flarestack.description_1}"
+		""
+		"{quest.material.flarestack.description_2}"
+	]
+	quest.10A67665617B85EE.quest_subtitle: "{quest.material.flarestack.subtitle}"
+	quest.10D785793C2FA203.quest_desc: [
+		"{quest.guide.tutorial.districts.description_1}"
+		""
+		"{quest.guide.tutorial.districts.description_2}"
+		""
+		"{quest.guide.tutorial.districts.description_3}"
+		""
+		"{quest.guide.tutorial.districts.description_4}"
+	]
+	quest.10D785793C2FA203.quest_subtitle: "{quest.guide.tutorial.districts.subtitle}"
+	quest.10D785793C2FA203.title: "{quest.guide.tutorial.districts.title}"
+	quest.115EF03979324C42.quest_desc: ["{quest.tech.treated.shaft.description_1}"]
+	quest.115EF03979324C42.title: "{quest.tech.treated.shaft.title}"
+	quest.1191928136871CA9.quest_desc: ["{quest.guide.survival.bandages.description_1}"]
+	quest.1191928136871CA9.quest_subtitle: "{quest.guide.survival.bandages.subtitle}"
+	quest.1191928136871CA9.title: "{quest.guide.survival.bandages.title}"
+	quest.11EC53A5B88CB99F.quest_desc: [
+		"{quest.guide.survival.death.description_1}"
+		""
+		"{quest.guide.survival.death.description_2}"
+		""
+		"{quest.guide.survival.death.description_3}"
+		""
+		"{quest.guide.survival.death.description_4}"
+	]
+	quest.11EC53A5B88CB99F.quest_subtitle: "{quest.guide.survival.death.subtitle}"
+	quest.11EC53A5B88CB99F.title: "{quest.guide.survival.death.title}"
+	quest.120122188BBE6D80.quest_desc: ["{quest.tech.power.motor.description_1}"]
+	quest.120122188BBE6D80.quest_subtitle: "{quest.tech.power.motor.subtitle}"
+	quest.120122188BBE6D80.title: "{quest.tech.power.motor.title}"
+	quest.1212C21E55792C9B.quest_desc: ["{quest.combat.guns.special.description_1}"]
+	quest.1256A9DA47EE3A51.quest_desc: [
+		"{quest.tech.nuclear.guidebook.description_1}"
+		""
+		"{quest.tech.nuclear.guidebook.description_2}"
+		""
+		"{quest.tech.nuclear.guidebook.description_3}"
+		""
+		"{quest.tech.nuclear.guidebook.description_4}"
+	]
+	quest.1256A9DA47EE3A51.quest_subtitle: "{quest.tech.nuclear.guidebook.subtitle}"
+	quest.1256A9DA47EE3A51.title: "{quest.tech.nuclear.guidebook.title}"
+	quest.127BFFF817F6D610.quest_desc: ["{quest.material.polyethylene.description_1}"]
+	quest.1301A0C1396BE183.quest_desc: ["{quest.combat.defense.advance_bomb_defuse.description_1}"]
+	quest.1301A0C1396BE183.quest_subtitle: "{quest.combat.defense.advance_bomb_defuse.subtitle}"
+	quest.1301A0C1396BE183.title: "{quest.combat.defense.advance_bomb_defuse.title}"
+	quest.1352363934028012.quest_desc: ["{quest.tech.power.engineer_goggles.description_1}"]
+	quest.1352363934028012.quest_subtitle: "{quest.tech.power.engineer_goggles.subtitle}"
+	quest.1352363934028012.title: "{quest.tech.power.engineer_goggles.title}"
+	quest.136DFBE9D615F1E5.quest_desc: [
+		"{quest.tech.nuclear.reactor_passive_power_tap.description_1}"
+		""
+		"{quest.tech.nuclear.reactor_passive_power_tap.description_2}"
+	]
+	quest.136DFBE9D615F1E5.quest_subtitle: "{quest.tech.nuclear.reactor_passive_power_tap.subtitle}"
+	quest.13C980AC9ADE156A.quest_desc: [
+		"{quest.guide.tutorial.iron.description_1}"
+		""
+		"{quest.guide.tutorial.iron.description_2}"
+		""
+		"{quest.guide.tutorial.iron.description_3}"
+	]
+	quest.13C980AC9ADE156A.quest_subtitle: "{quest.guide.tutorial.iron.subtitle}"
+	quest.13C980AC9ADE156A.title: "{quest.guide.tutorial.iron.title}"
+	quest.13E07BBCEEF7F142.quest_desc: [""]
+	quest.13E07BBCEEF7F142.quest_subtitle: "{quest.tech.bullet_automation.lead_nugget.subtitle}"
+	quest.140B60F9922D36BA.quest_desc: [
+		"{quest.tech.treated.engineers_hammer.description_1}"
+		""
+		"{quest.tech.treated.engineers_hammer.description_2}"
+	]
+	quest.159C0628E7C00C0B.quest_desc: ["{quest.combat.armor.t4_swat.desc_1}"]
+	quest.159C0628E7C00C0B.quest_subtitle: "{quest.combat.armor.t4_swat.subtitle}"
+	quest.159C0628E7C00C0B.title: "{quest.combat.armor.t4_swat.title}"
+	quest.164DD663512EF330.quest_desc: ["{quest.tech.treated.coke_brick.description_1}"]
+	quest.16DCECA0DF3D4FAF.quest_desc: ["{quest.transport.planes.simpleaircraft.plane.desc_1}"]
+	quest.16DCECA0DF3D4FAF.title: "{quest.transport.planes.simpleaircraft.plane.title}"
+	quest.16E46F1ABE4B7B12.quest_desc: ["{quest.combat.armor.t3_urban.desc_1}"]
+	quest.16E46F1ABE4B7B12.quest_subtitle: "{quest.combat.armor.t3_urban.subtitle}"
+	quest.16E46F1ABE4B7B12.title: "{quest.combat.armor.t3_urban.title}"
+	quest.1739FAC2E464132D.quest_desc: ["{quest.guide.temperature.adapt_1.description_1}"]
+	quest.1739FAC2E464132D.title: "{quest.guide.temperature.adapt_1.title}"
+	quest.1742D05B4FF934AF.quest_desc: ["{quest.guide.survival.herbs.description_1}"]
+	quest.1742D05B4FF934AF.quest_subtitle: "{quest.guide.survival.herbs.subtitle}"
+	quest.1742D05B4FF934AF.title: "{quest.guide.survival.herbs.title}"
+	quest.17B7636F15417687.quest_desc: ["{quest.combat.guns.casing.description_1}"]
+	quest.17B7636F15417687.quest_subtitle: "{quest.combat.guns.casing.subtitle}"
+	quest.17B7636F15417687.title: "{quest.combat.guns.casing.title}"
+	quest.18003ECA3C6E8F66.quest_desc: ["{quest.transport.planes.floaty.desc_1}"]
+	quest.18003ECA3C6E8F66.title: "{quest.transport.planes.floaty.title}"
+	quest.180AC0ADAA7D1CDD.quest_desc: [
+		"{quest.tech.advancedmaterials.phenolic_resin.description_1}"
+		""
+		"{quest.tech.advancedmaterials.phenolic_resin.description_2}"
+	]
+	quest.180AC0ADAA7D1CDD.quest_subtitle: "{quest.tech.advancedmaterials.phenolic_resin.subtitle}"
+	quest.180AC0ADAA7D1CDD.title: "{quest.tech.advancedmaterials.phenolic_resin.title}"
+	quest.18255788A834E46E.quest_desc: ["{quest.combat.armor.t1_forestguard.desc_1}"]
+	quest.18255788A834E46E.quest_subtitle: "{quest.combat.armor.t1_forestguard.subtitle}"
+	quest.18255788A834E46E.title: "{quest.combat.armor.t1_forestguard.title}"
+	quest.182D4E74895027F5.quest_desc: [
+		"{quest.combat.armor.t3_part.desc_1}"
+		""
+		"{quest.combat.armor.t3_part.desc_2}"
+	]
+	quest.182D4E74895027F5.title: "{quest.combat.armor.t3_part.title}"
+	quest.184D2918A44AD9B5.quest_desc: ["{quest.tech.nuclear.guidebook.aluminium.description_1}"]
+	quest.185F4DEFB6687B32.quest_desc: [
+		"{quest.guide.survival.hearts.description_1}"
+		""
+		"{quest.guide.survival.hearts.description_2}"
+	]
+	quest.185F4DEFB6687B32.quest_subtitle: "{quest.guide.survival.hearts.subtitle}"
+	quest.185F4DEFB6687B32.title: "{quest.guide.survival.hearts.title}"
+	quest.1867FF1DA9DF52A0.quest_desc: ["{quest.combat.guns.attachment_table.description_1}"]
+	quest.1867FF1DA9DF52A0.quest_subtitle: "{quest.combat.guns.attachment_table.subtitle}"
+	quest.1867FF1DA9DF52A0.title: "{quest.combat.guns.attachment_table.title}"
+	quest.191EE42972C63371.quest_desc: ["{quest.tech.advancedmaterials.cast_iron_block.description_1}"]
+	quest.191EE42972C63371.title: "{quest.tech.advancedmaterials.cast_iron_block.title}"
+	quest.198151F9A4E9DF3C.quest_desc: ["{quest.combat.armor.t3_un.desc_1}"]
+	quest.198151F9A4E9DF3C.quest_subtitle: "{quest.combat.armor.t3_un.subtitle}"
+	quest.198151F9A4E9DF3C.title: "{quest.combat.armor.t3_un.title}"
+	quest.19C8272648FAB4FF.quest_desc: [
+		"{quest.tech.treated.create.description_1}"
+		""
+		"{quest.tech.treated.create.description_2}"
+	]
+	quest.19C8272648FAB4FF.quest_subtitle: "{quest.tech.treated.create.subtitle}"
+	quest.19C8272648FAB4FF.title: "{quest.tech.treated.create.title}"
+	quest.1A2A544C843B9643.quest_desc: [
+		"{quest.combat.defense.automated_defense.description_1}"
+		""
+		"{quest.combat.defense.automated_defense.description_2}"
+	]
+	quest.1A2A544C843B9643.quest_subtitle: "{quest.combat.defense.automated_defense.subtitle}"
+	quest.1A2A544C843B9643.title: "{quest.combat.defense.automated_defense.title}"
+	quest.1AB5AB45B9449D2C.quest_desc: [
+		"{quest.combat.melee.repairing.description_1}"
+		""
+		"{quest.combat.melee.repairing.description_2}"
+	]
+	quest.1AB5AB45B9449D2C.quest_subtitle: "{quest.combat.melee.repairing.subtitle}"
+	quest.1AB5AB45B9449D2C.title: "{quest.combat.melee.repairing.title}"
+	quest.1AFE4EDF1E6EAC55.quest_desc: [
+		"{quest.tech.bullet_automation.excavator.description_1}"
+		""
+		"{quest.tech.bullet_automation.excavator.description_2}"
+	]
+	quest.1AFE4EDF1E6EAC55.title: "{quest.tech.bullet_automation.excavator.title}"
+	quest.1B1EB334C4561997.quest_desc: ["{quest.combat.armor.t2_chainmail.desc_1}"]
+	quest.1B1EB334C4561997.quest_subtitle: "{quest.combat.armor.t2_chainmail.subtitle}"
+	quest.1B1EB334C4561997.title: "{quest.combat.armor.t2_chainmail.title}"
+	quest.1B552AB170A166EA.quest_desc: ["{quest.tech.bullet_automation.gunpowder.description_1}"]
+	quest.1B552AB170A166EA.title: "{quest.tech.bullet_automation.gunpowder.title}"
+	quest.1BC7BCAF9B652406.quest_desc: ["{quest.tech.bullet_automation.blaze_rod.description_1}"]
+	quest.1BDF13CCEB0D4DC2.quest_desc: [
+		"{quest.transport.car.car.desc_1}"
+		""
+		"{quest.transport.car.car.desc_2}"
+		""
+		"{quest.transport.car.car.desc_3}"
+	]
+	quest.1BDF13CCEB0D4DC2.quest_subtitle: "{quest.transport.car.car.subtitle}"
+	quest.1BDF13CCEB0D4DC2.title: "{quest.transport.car.car.title}"
+	quest.1C98F7FA473D46E9.quest_desc: ["{quest.guide.temperature.boiler.description_1}"]
+	quest.1C98F7FA473D46E9.quest_subtitle: "{quest.guide.temperature.boiler.subtitle}"
+	quest.1C98F7FA473D46E9.title: "{quest.guide.temperature.boiler.title}"
+	quest.1D3FE18BE324778F.quest_desc: ["{quest.tech.advancedmaterials.highcarbonsteelalloy.description_1}"]
+	quest.1D3FE18BE324778F.quest_subtitle: "{quest.tech.advancedmaterials.highcarbonsteelalloy.subtitle}"
+	quest.1D3FE18BE324778F.title: "{quest.tech.advancedmaterials.highcarbonsteelalloy.title}"
+	quest.1D87E5535012EEDF.quest_desc: [
+		"{quest.guns.rubber.description_1}"
+		""
+		"{quest.guns.rubber.description_2}"
+	]
+	quest.1D87E5535012EEDF.title: "{quest.guns.rubber.title}"
+	quest.1DE6001A10454C74.quest_subtitle: "{quest.transport.train.heat_engine.subtitle}"
+	quest.1E9ABEF2F2AA8B6E.quest_desc: ["{quest.combat.armor.t2_football.desc_1}"]
+	quest.1E9ABEF2F2AA8B6E.quest_subtitle: "{quest.combat.armor.t2_football.subtitle}"
+	quest.1E9ABEF2F2AA8B6E.title: "{quest.combat.armor.t2_football.title}"
+	quest.1EA94FBE435FD236.quest_desc: ["{quest.transport.planes.immersiveaircraft.cargoairship.desc_1}"]
+	quest.1EA94FBE435FD236.title: "{quest.transport.planes.immersiveaircraft.cargoairship.title}"
+	quest.1FCD911533D06BBF.quest_desc: [
+		"{quest.transport.car.fuels.desc_1}"
+		""
+		"{quest.transport.car.fuels.desc_2}"
+	]
+	quest.1FCD911533D06BBF.quest_subtitle: "{quest.transport.car.fuels.subtitle}"
+	quest.1FCD911533D06BBF.title: "{quest.transport.car.fuels.title}"
+	quest.20231D96FE957C84.quest_desc: ["{quest.transport.planes.furnace_engine.desc_1}"]
+	quest.20231D96FE957C84.title: "{quest.transport.planes.furnace_engine.title}"
+	quest.20CA7FE9A3EA3340.quest_desc: [
+		"{quest.tech.advancedmaterials.ethanol.description_1}"
+		""
+		"{quest.tech.advancedmaterials.ethanol.description_2}"
+	]
+	quest.20CA7FE9A3EA3340.title: "{quest.tech.advancedmaterials.ethanol.title}"
+	quest.2137CEBC56AAD97A.quest_desc: [
+		"{quest.guide.survival.life.description_1}"
+		""
+		"{quest.guide.survival.life.description_2}"
+		""
+		"{quest.guide.survival.life.description_3}"
+	]
+	quest.2137CEBC56AAD97A.quest_subtitle: "{quest.guide.survival.life.subtitle}"
+	quest.2137CEBC56AAD97A.title: "{quest.guide.survival.life.title}"
+	quest.214C3F711F81055E.quest_desc: ["{quest.material.oil.description_1}"]
+	quest.214C3F711F81055E.quest_subtitle: "{quest.material.oil.subtitle}"
+	quest.214C3F711F81055E.title: "{quest.material.oil.title}"
+	quest.216523AF1B4B35EF.quest_desc: ["{quest.tech.cannons.cannon_builder.description_1}"]
+	quest.216523AF1B4B35EF.quest_subtitle: "{quest.tech.cannons.cannon_builder.subtitle}"
+	quest.21B58322D7528706.quest_desc: ["{quest.combat.guns.rifle.description_1}"]
+	quest.21B713CCAF31FC87.quest_desc: [
+		"{quest.storage.discdrive.desc_1}"
+		""
+		"{quest.storage.discdrive.desc_2}"
+		""
+		"{quest.storage.discdrive.desc_3}"
+	]
+	quest.21B713CCAF31FC87.quest_subtitle: "{quest.storage.discdrive.subtitle}"
+	quest.21B713CCAF31FC87.title: "{quest.storage.discdrive.title}"
+	quest.22113D22B765DBDB.quest_desc: [
+		"{quest.main.cure.find_wasteland.description_1}"
+		""
+		"{quest.main.cure.find_wasteland.description_2}"
+	]
+	quest.22113D22B765DBDB.title: "{quest.main.cure.find_wasteland.title}"
+	quest.225306F21F39253A.quest_desc: [
+		"{quest.tech.treated.mechanical_crafter.description_1}"
+		""
+		"{quest.tech.treated.mechanical_crafter.description_2}"
+	]
+	quest.225306F21F39253A.quest_subtitle: "{quest.tech.treated.mechanical_crafter.subtitle}"
+	quest.225306F21F39253A.title: "{quest.tech.treated.mechanical_crafter.title}"
+	quest.225721B21DB52C3B.quest_desc: ["{quest.combat.armor.t2_firefighter.desc_1}"]
+	quest.225721B21DB52C3B.quest_subtitle: "{quest.combat.armor.t2_firefighter.subtitle}"
+	quest.225721B21DB52C3B.title: "{quest.combat.armor.t2_firefighter.title}"
+	quest.234FD0A856DE12A0.quest_desc: [
+		"{quest.main.cure.precursor.description_1}"
+		""
+		"{quest.main.cure.precursor.description_2}"
+	]
+	quest.234FD0A856DE12A0.quest_subtitle: "{quest.main.cure.precursor.subtitle}"
+	quest.234FD0A856DE12A0.title: "{quest.main.cure.precursor.title}"
+	quest.2356E8170835B4AB.quest_desc: [
+		"{quest.combat.defense.casing.description_1}"
+		""
+		"{quest.combat.defense.casing.description_2}"
+	]
+	quest.2356E8170835B4AB.title: "{quest.combat.defense.casing.title}"
+	quest.2374E68577D0CE1F.quest_desc: ["{quest.tech.cannons.pump.description_1}"]
+	quest.2393D68AEC3DB439.quest_desc: [
+		"{quest.tech.power.thermoelectric_generator.description_1}"
+		""
+		"{quest.tech.power.thermoelectric_generator.description_2}"
+	]
+	quest.2393D68AEC3DB439.quest_subtitle: "{quest.tech.power.thermoelectric_generator.subtitle}"
+	quest.2393D68AEC3DB439.title: "{quest.tech.power.thermoelectric_generator.title}"
+	quest.23B2629836000A35.quest_desc: ["{quest.tech.advancedmaterials.coal_coke_block.description_1}"]
+	quest.23B2629836000A35.title: "{quest.tech.advancedmaterials.coal_coke_block.title}"
+	quest.242AE3A8336F6175.quest_desc: [
+		"{quest.tech.treated.coal_coke.description_1}"
+		""
+		"{quest.tech.treated.coal_coke.description_2}"
+	]
+	quest.242AE3A8336F6175.quest_subtitle: "{quest.tech.treated.coal_coke.subtitle}"
+	quest.24DB91EFC9293F1E.quest_desc: [
+		"{quest.transport.car.gasstation.desc_1}"
+		""
+		"{quest.transport.car.gasstation.desc_2}"
+	]
+	quest.24DB91EFC9293F1E.title: "{quest.transport.car.gasstation.title}"
+	quest.24EAA9D696F709DF.quest_desc: [
+		"{quest.guide.tutorial.basic_armor.description_1}"
+		""
+		"{quest.guide.tutorial.basic_armor.description_2}"
+		""
+		"{quest.guide.tutorial.basic_armor.description_3}"
+	]
+	quest.24EAA9D696F709DF.quest_subtitle: "{quest.guide.tutorial.basic_armor.subtitle}"
+	quest.24EAA9D696F709DF.title: "{quest.guide.tutorial.basic_armor.title}"
+	quest.25046E4A3DD04E7E.quest_desc: ["{quest.combat.armor.t3_army.desc_1}"]
+	quest.25046E4A3DD04E7E.quest_subtitle: "{quest.combat.armor.t3_army.subtitle}"
+	quest.25046E4A3DD04E7E.title: "{quest.combat.armor.t3_army.title}"
+	quest.253FBDD2926C7474.quest_desc: ["{quest.transport.planes.electric_engine.desc_1}"]
+	quest.253FBDD2926C7474.title: "{quest.transport.planes.electric_engine.title}"
+	quest.257A2559BF92F7A7.quest_desc: ["{quest.material.acetaldehyde.description_1}"]
+	quest.25B3288777FD6E27.quest_desc: [
+		"{quest.transport.car.recharge.desc_1}"
+		""
+		"{quest.transport.car.recharge.desc_2}"
+	]
+	quest.25B3288777FD6E27.title: "{quest.transport.car.recharge.title}"
+	quest.25C6189E8ABA6FCA.quest_desc: [
+		"{quest.tech.bullet_automation.assemble.description_1}"
+		""
+		"{quest.tech.bullet_automation.assemble.description_2}"
+	]
+	quest.25C6189E8ABA6FCA.title: "{quest.tech.bullet_automation.assemble.title}"
+	quest.25C6295AC0F301F7.quest_desc: [
+		"{quest.combat.defense.tesla.description_1} "
+		""
+		"{quest.combat.defense.tesla.description_2}"
+	]
+	quest.25C6295AC0F301F7.title: "{quest.combat.defense.tesla.title}"
+	quest.25EBEF60FD4DF6C6.quest_desc: [
+		"{quest.combat.armor.set_info.desc_1}"
+		""
+		"{quest.combat.armor.set_info.desc_2}"
+	]
+	quest.25EBEF60FD4DF6C6.quest_subtitle: "{quest.combat.armor.set_info.subtitle}"
+	quest.25EBEF60FD4DF6C6.title: "{quest.combat.armor.set_info.title}"
+	quest.265B6058D2B8C516.quest_desc: [
+		"{quest.tech.nuclear.reactor_fuel_rod.description_1}"
+		""
+		"{quest.tech.nuclear.reactor_fuel_rod.description_2}"
+	]
+	quest.265B6058D2B8C516.quest_subtitle: "{quest.tech.nuclear.reactor_fuel_rod.subtitle}"
+	quest.26AA82BE4290A52B.quest_desc: ["{quest.tech.power.immersive_waterwheel.description_1}"]
+	quest.26AA82BE4290A52B.quest_subtitle: "{quest.tech.power.immersive_waterwheel.subtitle}"
+	quest.26AA82BE4290A52B.title: "{quest.tech.power.immersive_waterwheel.title}"
+	quest.26E1352BFE376C00.quest_desc: ["{quest.transport.planes.propeller.desc_1}"]
+	quest.26E1352BFE376C00.title: "{quest.transport.planes.propeller.title}"
+	quest.271585483FF42A70.quest_desc: ["{quest.combat.armor.t1_hunting.desc_1}"]
+	quest.271585483FF42A70.quest_subtitle: "{quest.combat.armor.t1_hunting.subtitle}"
+	quest.271585483FF42A70.title: "{quest.combat.armor.t1_hunting.title}"
+	quest.273C809871E090F6.quest_desc: ["{quest.guide.survival.medkit.description_1}"]
+	quest.273C809871E090F6.quest_subtitle: "{quest.guide.survival.medkit.subtitle}"
+	quest.273C809871E090F6.title: "{quest.guide.survival.medkit.title}"
+	quest.27C1BD1983456DB1.quest_desc: ["{quest.material.cracked_naptha.description_1}"]
+	quest.27DEFB91E5E56287.quest_desc: [
+		"{quest.combat.defense.powder.description_1}"
+		"{quest.combat.defense.powder.description_2}"
+	]
+	quest.27DEFB91E5E56287.quest_subtitle: "{quest.combat.defense.powder.subtitle}"
+	quest.27DEFB91E5E56287.title: "{quest.combat.defense.powder.title}"
+	quest.27F027AF952DCC96.quest_desc: ["{quest.tech.radar.reciever.description_1}"]
+	quest.2802721E3921A175.quest_desc: ["{quest.tech.cannons.cartridge.filled.description_1}"]
+	quest.2856B52810F7FC99.quest_desc: ["{quest.transport.planes.liquid_engine.desc_1}"]
+	quest.2856B52810F7FC99.title: "{quest.transport.planes.liquid_engine.title}"
+	quest.2956A4CD34013B68.quest_desc: [
+		"{quest.guide.tutorial.intermediate_armor.description_1}"
+		""
+		"{quest.guide.tutorial.intermediate_armor.description_2}"
+		""
+		"{quest.guide.tutorial.intermediate_armor.description_3}"
+	]
+	quest.2956A4CD34013B68.quest_subtitle: "{quest.guide.tutorial.intermediate_armor.subtitle}"
+	quest.2956A4CD34013B68.title: "{quest.guide.tutorial.intermediate_armor.title}"
+	quest.2979EB32CD7DC8C7.quest_desc: ["{quest.combat.armor.t1_vanilla.desc_1}"]
+	quest.2979EB32CD7DC8C7.quest_subtitle: "{quest.combat.armor.t1_vanilla.subtitle}"
+	quest.2979EB32CD7DC8C7.title: "{quest.combat.armor.t1_vanilla.title}"
+	quest.29A66C2C0ECDFFA3.quest_desc: ["{quest.tech.advancedmaterials.rubber.description_1}"]
+	quest.29A66C2C0ECDFFA3.quest_subtitle: "{quest.tech.advancedmaterials.rubber.subtitle}"
+	quest.29A66C2C0ECDFFA3.title: "{quest.tech.advancedmaterials.rubber.title}"
+	quest.29A707ADECBB9EEE.quest_desc: ["{quest.transport.planes.shulker_shell.desc_1}"]
+	quest.29A707ADECBB9EEE.title: "{quest.transport.planes.shulker_shell.title}"
+	quest.2A3F96302E68B66A.quest_desc: ["{quest.transport.train.train_station.description_1}"]
+	quest.2A3F96302E68B66A.quest_subtitle: "{quest.transport.train.train_station.subtitle}"
+	quest.2A5165F4D020F832.quest_desc: ["{quest.tech.bullet_automation.water.description_1}"]
+	quest.2A5165F4D020F832.title: "{quest.tech.bullet_automation.water.title}"
+	quest.2A9739B23DEDEA80.quest_desc: [
+		"{quest.tech.power.diesel_generator.description_1}"
+		""
+		"{quest.tech.power.diesel_generator.description_2}"
+	]
+	quest.2A9739B23DEDEA80.quest_subtitle: "{quest.tech.power.diesel_generator.subtitle}"
+	quest.2A9739B23DEDEA80.title: "{quest.tech.power.diesel_generator.title}"
+	quest.2AD93A7F14B73FCE.quest_desc: ["{quest.guide.temperature.hot_2.description_1}"]
+	quest.2AD93A7F14B73FCE.title: "{quest.guide.temperature.hot_2.title}"
+	quest.2AEF2B96BD74B502.quest_desc: ["{quest.tech.power.create_waterwheel.description_1}"]
+	quest.2AEF2B96BD74B502.quest_subtitle: "{quest.tech.power.create_waterwheel.subtitle}"
+	quest.2AEF2B96BD74B502.title: "{quest.tech.power.create_waterwheel.title}"
+	quest.2B210294E5EEA1D9.quest_desc: ["{quest.tech.steel.ingot.description_1}"]
+	quest.2B210294E5EEA1D9.quest_subtitle: "{quest.tech.steel.ingot.subtitle}"
+	quest.2B210294E5EEA1D9.title: "{quest.tech.steel.ingot.title}"
+	quest.2B3A82E868C4F4F9.quest_desc: ["{quest.combat.armor.t4_bomb_squad.desc_1}"]
+	quest.2B3A82E868C4F4F9.quest_subtitle: "{quest.combat.armor.t4_bomb_squad.subtitle}"
+	quest.2B3A82E868C4F4F9.title: "{quest.combat.armor.t4_bomb_squad.title}"
+	quest.2B4AF9F79924CD38.quest_desc: [
+		"{quest.storage.importer.desc_1}"
+		""
+		"{quest.storage.importer.desc_2}"
+	]
+	quest.2B4AF9F79924CD38.title: "{quest.storage.importer.title}"
+	quest.2B768F061791A736.quest_desc: ["{quest.tech.advancedmaterials.fermenter.description_1}"]
+	quest.2B768F061791A736.quest_subtitle: "{quest.tech.advancedmaterials.fermenter.subtitle}"
+	quest.2B768F061791A736.title: "{quest.tech.advancedmaterials.fermenter.title}"
+	quest.2BADC53801A616EB.quest_desc: [
+		"{quest.combat.guns.ammobox.description_1}"
+		""
+		"{quest.combat.guns.ammobox.description_2}"
+	]
+	quest.2BADC53801A616EB.quest_subtitle: "{quest.combat.guns.ammobox.subtitle}"
+	quest.2BADC53801A616EB.title: "{quest.combat.guns.ammobox.title}"
+	quest.2BCE14A85F1015E3.quest_desc: ["{quest.combat.guns.hmg.description_1}"]
+	quest.2BCF94B7693E4A8A.quest_desc: [
+		"{quest.intro.hotkeys.description_1}"
+		""
+		"{quest.intro.hotkeys.description_2}"
+		""
+		"{quest.intro.hotkeys.description_3}"
+	]
+	quest.2BCF94B7693E4A8A.quest_subtitle: "{quest.intro.hotkeys.subtitle}"
+	quest.2BCF94B7693E4A8A.title: "{quest.intro.hotkeys.title}"
+	quest.2BF9B1D726332ED2.quest_desc: [
+		"{quest.guide.tutorial.supplies.description_1}"
+		""
+		"{quest.guide.tutorial.supplies.description_2}"
+		""
+		"{quest.guide.tutorial.supplies.description_3}"
+	]
+	quest.2BF9B1D726332ED2.quest_subtitle: "{quest.guide.tutorial.supplies.subtitle}"
+	quest.2BF9B1D726332ED2.title: "{quest.guide.tutorial.supplies.title}"
+	quest.2C3681F3DD09F62E.quest_desc: ["{quest.combat.defense.barbed_wire.description_1}"]
+	quest.2C3681F3DD09F62E.quest_subtitle: "{quest.combat.defense.barbed_wire.subtitle}"
+	quest.2C3681F3DD09F62E.title: "{quest.combat.defense.barbed_wire.title}"
+	quest.2C5CBDD5BD3EE3A6.quest_desc: [
+		"{quest.storage.silicon.desc_1}"
+		""
+		"{quest.storage.silicon.desc_2}"
+	]
+	quest.2C5CBDD5BD3EE3A6.title: "{quest.storage.silicon.title}"
+	quest.2C6177EDC934F9DC.quest_desc: ["{quest.guide.survival.water.description_1}"]
+	quest.2C6177EDC934F9DC.quest_subtitle: "{quest.guide.survival.water.subtitle}"
+	quest.2C6177EDC934F9DC.title: "{quest.guide.survival.water.title}"
+	quest.2D757B418D037C3B.quest_desc: ["{quest.main.district.retail.description}"]
+	quest.2D757B418D037C3B.title: "{quest.main.district.retail.title}"
+	quest.2DB26CF35D8FD4D6.quest_desc: ["{quest.transport.planes.immersiveaircraft.warship.desc_1}"]
+	quest.2DB26CF35D8FD4D6.title: "{quest.transport.planes.immersiveaircraft.warship.title}"
+	quest.2E075F4DBFD8FBFF.quest_desc: [
+		"{quest.storage.craftinggrid.desc_1}"
+		""
+		"{quest.storage.craftinggrid.desc_2}"
+		""
+		"{quest.storage.craftinggrid.desc_3}"
+	]
+	quest.2E075F4DBFD8FBFF.quest_subtitle: "{quest.storage.craftinggrid.subtitle}"
+	quest.2E075F4DBFD8FBFF.title: "{quest.storage.craftinggrid.title}"
+	quest.2E8859952B83530D.quest_desc: ["{quest.guide.temperature.adapt_2.description_1}"]
+	quest.2E8859952B83530D.title: "{quest.guide.temperature.adapt_2.title}"
+	quest.2ED4C94026456CCA.quest_desc: [
+		"{quest.guide.temperature.insulation.description_1}"
+		"{quest.guide.temperature.insulation.description_2}"
+		""
+		"{quest.guide.temperature.insulation.description_3}"
+	]
+	quest.2ED4C94026456CCA.quest_subtitle: "{quest.guide.temperature.insulation.subtitle}"
+	quest.2ED4C94026456CCA.title: "{quest.guide.temperature.insulation.title}"
+	quest.2F125A5C7AE30B37.quest_desc: [
+		"{quest.combat.armor.t2_police.desc_1}"
+		""
+	]
+	quest.2F125A5C7AE30B37.quest_subtitle: "{quest.combat.armor.t2_police.subtitle}"
+	quest.2F125A5C7AE30B37.title: "{quest.combat.armor.t2_police.title}"
+	quest.2F977E2CA6E43B73.quest_desc: ["{quest.tech.cannons.ac_barrel.description}"]
+	quest.2FAC7CA3578CD6CA.quest_desc: [
+		"{quest.material.book.description_1}"
+		""
+		"{quest.material.book.description_2}"
+	]
+	quest.2FAC7CA3578CD6CA.quest_subtitle: "{quest.material.book.subtitle}"
+	quest.2FAC7CA3578CD6CA.title: "{quest.material.book.title}"
+	quest.2FC4D860C8175089.quest_desc: [
+		"{quest.tech.treated.creosote.description_1}"
+		""
+		"{quest.tech.treated.creosote.description_2}"
+	]
+	quest.2FC6350D01CD4306.quest_desc: [
+		"{quest.main.district.survivor_radar.desc_1}"
+		""
+		"{quest.main.district.survivor_radar.desc_2}"
+		""
+		"{quest.main.district.survivor_radar.desc_3}"
+		""
+		"{quest.main.district.survivor_radar.desc_4}"
+		""
+		"{quest.main.district.survivor_radar.desc_5}"
+	]
+	quest.2FC6350D01CD4306.quest_subtitle: "{quest.main.district.survivor_radar.subtitle}"
+	quest.2FC6350D01CD4306.title: "{quest.main.district.survivor_radar.title}"
+	quest.2FDB6EEC3F201C14.quest_desc: [
+		"{quest.tech.cannons.cannon_drill.description_1}"
+		""
+		"{quest.tech.cannons.cannon_drill.description_2}"
+	]
+	quest.2FDB6EEC3F201C14.quest_subtitle: "{quest.tech.cannons.cannon_drill.subtitle}"
+	quest.2FDB6EEC3F201C14.title: "{quest.tech.cannons.cannon_drill.title}"
+	quest.30DD32A41789F621.quest_desc: [
+		"{quest.material.derrick.description_1}"
+		""
+		"{quest.material.derrick.description_2}"
+		"{quest.material.derrick.description_3}"
+		""
+		"{quest.material.derrick.description_4}"
+	]
+	quest.30DD32A41789F621.quest_subtitle: "Black Gold"
+	quest.30DD32A41789F621.title: "Derrick"
+	quest.30EF2973167D51E3.quest_desc: ["{quest.guide.survival.cooking_pot.desc_1}"]
+	quest.30EF2973167D51E3.quest_subtitle: "{quest.guide.survival.cooking_pot.subtitle}"
+	quest.30EF2973167D51E3.title: "{quest.guide.survival.cooking_pot.title}"
+	quest.310B9E0BA3951DD1.quest_desc: [
+		"{quest.guide.temperature.thermometer.description_1}"
+		"{quest.guide.temperature.thermometer.description_2}"
+	]
+	quest.310B9E0BA3951DD1.quest_subtitle: "{quest.guide.temperature.thermometer.subtitle}"
+	quest.310B9E0BA3951DD1.title: "{quest.guide.temperature.thermometer.title}"
+	quest.31159324C15F49FF.quest_desc: ["{quest.guide.survival.mining_fatigue.description_1}"]
+	quest.31159324C15F49FF.quest_subtitle: "{quest.guide.survival.mining_fatigue.subtitle}"
+	quest.31159324C15F49FF.title: "{quest.guide.survival.mining_fatigue.title}"
+	quest.313201137C44FDB0.quest_desc: ["{quest.guide.survival.wool.description_1}"]
+	quest.313201137C44FDB0.title: "{quest.guide.survival.wool.title}"
+	quest.31708677D4E1D3A8.quest_desc: ["{quest.combat.guns.shotgun.description_1}"]
+	quest.319D1B3E8CE77B88.quest_desc: ["{quest.guide.survival.vulnerability.description_1}"]
+	quest.319D1B3E8CE77B88.quest_subtitle: "{quest.guide.survival.vulnerability.subtitle}"
+	quest.319D1B3E8CE77B88.title: "{quest.guide.survival.vulnerability.title}"
+	quest.31A945464BC2A672.quest_desc: ["{quest.transport.planes.workbench.desc_1}"]
+	quest.31A945464BC2A672.title: "{quest.transport.planes.workbench.title}"
+	quest.327001B7DCC2B198.quest_desc: ["{quest.guide.temperature.hot_1.description_1}"]
+	quest.327001B7DCC2B198.title: "{quest.guide.temperature.hot_1.title}"
+	quest.327DCCF990D79615.quest_desc: [
+		"{quest.guide.tutorial.storage.description_1}"
+		""
+		"{quest.guide.tutorial.storage.description_2}"
+		""
+		"{quest.guide.tutorial.storage.description_3}"
+	]
+	quest.327DCCF990D79615.quest_subtitle: "{quest.guide.tutorial.storage.subtitle}"
+	quest.327DCCF990D79615.title: "{quest.guide.tutorial.storage.title}"
+	quest.327F004A36CB8DE4.quest_desc: [
+		"{quest.guide.tutorial.canteen.description_1}"
+		""
+		"{quest.guide.tutorial.canteen.description_2}"
+		""
+		"{quest.guide.tutorial.canteen.description_3}"
+	]
+	quest.327F004A36CB8DE4.quest_subtitle: "{quest.guide.tutorial.canteen.subtitle}"
+	quest.327F004A36CB8DE4.title: "{quest.guide.tutorial.canteen.title}"
+	quest.328CD25E388AB306.quest_desc: ["{quest.tech.treated.engineers_wirecutter.description_1}"]
+	quest.3293380239D11BD4.quest_desc: [
+		"{quest.combat.armor.t4_part.desc_1}"
+		""
+		"{quest.combat.armor.t4_part.desc_2}"
+	]
+	quest.3293380239D11BD4.title: "{quest.combat.armor.t4_part.title}"
+	quest.32E8D0B9140EF0D4.quest_desc: ["{quest.combat.guns.pistol.description_1}"]
+	quest.332817B91B49DBAB.quest_desc: [
+		"{quest.main.abyss.keycard.description_1}"
+		""
+		"{quest.main.abyss.keycard.description_2}"
+		""
+		"{quest.main.abyss.keycard.description_3}"
+	]
+	quest.332817B91B49DBAB.quest_subtitle: "{quest.main.abyss.keycard.subtitle}"
+	quest.332817B91B49DBAB.title: "{quest.main.abyss.keycard.title}"
+	quest.333F351FB7BBA677.quest_desc: ["{quest.combat.melee.t1.description_1}"]
+	quest.333F351FB7BBA677.title: "{quest.combat.melee.t1.title}"
+	quest.3409377AA2BC9F24.quest_desc: ["{quest.guide.survival.tonic.description_1}"]
+	quest.3409377AA2BC9F24.title: "{quest.guide.survival.tonic.title}"
+	quest.342E245EB682A6A2.quest_desc: [
+		"{quest.tech.treated.engineer.description_1}"
+		""
+		"{quest.tech.treated.engineer.description_2}"
+	]
+	quest.342E245EB682A6A2.quest_subtitle: "{quest.tech.treated.engineer.subtitle}"
+	quest.342E245EB682A6A2.title: "{quest.tech.treated.engineer.title}"
+	quest.344093CB368CB60E.quest_desc: [
+		"{quest.combat.guns.gun_shots.description_1}"
+		""
+		"{quest.combat.guns.gun_shots.description_2}"
+	]
+	quest.344093CB368CB60E.title: "{quest.combat.guns.gun_shots.title}"
+	quest.345987BED0D56A21.quest_desc: ["{quest.combat.armor.t2_royal.desc_1}"]
+	quest.345987BED0D56A21.quest_subtitle: "{quest.combat.armor.t2_royal.subtitle}"
+	quest.345987BED0D56A21.title: "{quest.combat.armor.t2_royal.title}"
+	quest.3489C2D9EDEC651D.quest_desc: ["{quest.tech.bullet_automation.veins.description_1}"]
+	quest.3489C2D9EDEC651D.title: "{quest.tech.bullet_automation.veins.title}"
+	quest.3498BFDDB0438A27.quest_desc: [
+		"{quest.tech.radar.monitor.description_1}"
+		""
+		"{quest.tech.radar.monitor.description_2}"
+	]
+	quest.3498BFDDB0438A27.quest_subtitle: "{quest.tech.radar.monitor.subtitle}"
+	quest.34ACE92FD54670BC.quest_desc: [
+		"{quest.guide.hordewave.desc_1}"
+		""
+		"{quest.guide.hordewave.desc_2}"
+		""
+		"{quest.guide.hordewave.desc_3}"
+	]
+	quest.34ACE92FD54670BC.title: "{quest.guide.hordewave.title}"
+	quest.34C11B97D09A2E87.quest_desc: ["{quest.tech.cannons.cartridge.complete.description_1}"]
+	quest.34DB6302CCD2A826.quest_desc: ["{quest.combat.armor.t3_militaryriot.desc_1}"]
+	quest.34DB6302CCD2A826.quest_subtitle: "{quest.combat.armor.t3_militaryriot.subtitle}"
+	quest.34DB6302CCD2A826.title: "{quest.combat.armor.t3_militaryriot.title}"
+	quest.358DC7C7A1EF9AD4.quest_desc: ["{quest.transport.train.train_tracks.description_1}"]
+	quest.358DC7C7A1EF9AD4.quest_subtitle: "{quest.transport.train.train_tracks.subtitle}"
+	quest.35BAF2F5A59BAB7F.quest_desc: [
+		"{quest.tech.nuclear.reactor_active_power_tap.description_1}"
+		""
+		"{quest.tech.nuclear.reactor_active_power_tap.description_2}"
+	]
+	quest.35BAF2F5A59BAB7F.quest_subtitle: "{quest.tech.nuclear.reactor_active_power_tap.subtitle}"
+	quest.360EDE6C8763B90E.quest_desc: ["{quest.combat.guns.smg.description_1}"]
+	quest.366A8D6F395A9920.quest_desc: [
+		"{quest.tech.cannons.cn_loader_end.description_1}"
+		""
+		"{quest.tech.cannons.cn_loader_end.description_2}"
+	]
+	quest.368164897D8F8317.quest_desc: [
+		"{quest.guide.tutorial.npcs.description_1}"
+		""
+		"{quest.guide.tutorial.npcs.description_2}"
+		""
+		"{quest.guide.tutorial.npcs.description_3}"
+	]
+	quest.368164897D8F8317.quest_subtitle: "{quest.guide.tutorial.npcs.subtitle}"
+	quest.368164897D8F8317.title: "{quest.guide.tutorial.npcs.title}"
+	quest.371D1206E9B39514.quest_desc: [
+		"{quest.tech.treated.andesite.description_1}"
+		""
+		"{quest.tech.treated.andesite.description_2}"
+		""
+		"{quest.tech.treated.andesite.description_3}"
+	]
+	quest.371D1206E9B39514.quest_subtitle: "{quest.tech.treated.andesite.subtitle}"
+	quest.371D1206E9B39514.title: "{quest.tech.treated.andesite.title}"
+	quest.380FF30CAA4EBFD0.quest_desc: ["{quest.guide.temperature.hot_3.description_1}"]
+	quest.380FF30CAA4EBFD0.title: "{quest.guide.temperature.hot_3.title}"
+	quest.383BC8B7DAB18413.quest_desc: [
+		"{quest.guide.world.backpack.description_1}"
+		""
+		"{quest.guide.world.backpack.description_2}"
+		""
+		"{quest.guide.world.backpack.description_3}"
+	]
+	quest.383BC8B7DAB18413.quest_subtitle: "{quest.guide.world.backpack.subtitle}"
+	quest.383BC8B7DAB18413.title: "{quest.guide.world.backpack.title}"
+	quest.3868EB3CF99FB29F.quest_desc: [
+		"{quest.main.cure.cure.description_1}"
+		""
+		"{quest.main.cure.cure.description_2}"
+		""
+		"{quest.main.cure.cure.description_3}"
+		""
+		"{quest.main.cure.cure.description_4}"
+	]
+	quest.3868EB3CF99FB29F.quest_subtitle: "{quest.main.cure.cure.subtitle}"
+	quest.3868EB3CF99FB29F.title: "{quest.main.cure.cure.title}"
+	quest.38FFA4C29ED0DB83.quest_desc: ["{quest.combat.guns.steel_mechanical.description_1}"]
+	quest.39DF5CC117FDD940.quest_desc: ["{quest.transport.planes.simpleaircraft.helicopter.desc_1}"]
+	quest.39DF5CC117FDD940.title: "{quest.transport.planes.simpleaircraft.helicopter.title}"
+	quest.3A5F9BABF4AF9650.quest_desc: [
+		"{quest.combat.defense.bigcannon.description_1}"
+		""
+		"{quest.combat.defense.bigcannon.description_2}"
+	]
+	quest.3A5F9BABF4AF9650.quest_subtitle: "{quest.combat.defense.bigcannon.subtitle}"
+	quest.3A5F9BABF4AF9650.title: "{quest.combat.defense.bigcannon.title}"
+	quest.3AF45567FB66C54A.quest_desc: ["{quest.combat.armor.t4_soldier.desc_1}"]
+	quest.3AF45567FB66C54A.quest_subtitle: "{quest.combat.armor.t4_soldier.subtitle}"
+	quest.3AF45567FB66C54A.title: "{quest.combat.armor.t4_soldier.title}"
+	quest.3B4CFDA2DAD7E86A.quest_desc: [
+		"{quest.tech.power.diesel_engine.description_1}"
+		""
+		"{quest.tech.power.diesel_engine.description_2}"
+	]
+	quest.3B4CFDA2DAD7E86A.title: "{quest.tech.power.diesel_engine.title}"
+	quest.3BF381A61D7A1571.quest_desc: ["{quest.guide.temperature.cold_2.description_1}"]
+	quest.3BF381A61D7A1571.title: "{quest.guide.temperature.cold_2.title}"
+	quest.3C2174F8C94382A8.quest_desc: ["{quest.tech.cannons.shells.description_1}"]
+	quest.3C7414863779BB0E.quest_desc: [
+		"{quest.tech.cannons.cn_loader_screw.description_1}"
+		""
+		"{quest.tech.cannons.cn_loader_screw.description_2}"
+	]
+	quest.3E1518F914DE49E1.quest_desc: ["{quest.tech.treated.clay.description_1}"]
+	quest.3E1518F914DE49E1.title: "{quest.tech.treated.clay.title}"
+	quest.3E17345F91B986B2.quest_desc: ["{quest.transport.planes.simpleaircraft.largeplane.desc_1}"]
+	quest.3E17345F91B986B2.title: "{quest.transport.planes.simpleaircraft.largeplane.title}"
+	quest.3EC012E8A0650D03.quest_desc: [
+		"{quest.guide.tutorial.steel_early.description_1}"
+		""
+		"{quest.guide.tutorial.steel_early.description_2}"
+		""
+		"{quest.guide.tutorial.steel_early.description_3}"
+	]
+	quest.3EC012E8A0650D03.quest_subtitle: "{quest.guide.tutorial.steel_early.subtitle}"
+	quest.3EC012E8A0650D03.title: "{quest.guide.tutorial.steel_early.title}"
+	quest.3EF60B079BBD3420.quest_desc: [
+		"{quest.storage.processor_advanced.desc_1}"
+		""
+		"{quest.storage.processor_advanced.desc_2}"
+	]
+	quest.3EF60B079BBD3420.title: "{quest.storage.processor_advanced.title}"
+	quest.3F2D00951DA6BF51.quest_desc: ["{quest.tech.cannons.cartridge.empty.description_1}"]
+	quest.3F7AD27577AC047D.quest_desc: [
+		"{quest.main.abyss.portal.description_1}"
+		""
+		"{quest.main.abyss.portal.description_2}"
+		""
+		"{quest.main.abyss.portal.description_3}"
+	]
+	quest.3F7AD27577AC047D.quest_subtitle: "{quest.main.abyss.portal.subtitle}"
+	quest.3F7AD27577AC047D.title: "{quest.main.abyss.portal.title}"
+	quest.3FFC08D8C1E60DC4.quest_desc: [
+		"{quest.tech.intro.description_1}"
+		""
+		"{quest.tech.intro.description_2}"
+		""
+		"{quest.tech.intro.description_3}"
+	]
+	quest.3FFC08D8C1E60DC4.quest_subtitle: "{quest.tech.intro.subtitle}"
+	quest.3FFC08D8C1E60DC4.title: "{quest.tech.intro.title}"
+	quest.4011B3F40BE5AC43.quest_desc: ["{quest.material.concrete.description_1}"]
+	quest.4011B3F40BE5AC43.quest_subtitle: "Don't spill it now..."
+	quest.40A8DA280F2434B5.quest_desc: [
+		"{quest.main.cure.basic.description_1}"
+		""
+		"{quest.main.cure.basic.description_2}"
+		""
+		"{quest.main.cure.basic.description_3}"
+	]
+	quest.40A8DA280F2434B5.quest_subtitle: "{quest.main.cure.basic.subtitle}"
+	quest.40A8DA280F2434B5.title: "{quest.main.cure.basic.title}"
+	quest.40FE8E251C2ADB7A.quest_desc: [
+		"{quest.storage.processor_improved.desc_1}"
+		""
+		"{quest.storage.processor_improved.desc_2}"
+	]
+	quest.40FE8E251C2ADB7A.title: "{quest.storage.processor_improved.title}"
+	quest.41054C7E61253D9A.quest_desc: ["{quest.tech.cannons.cn_barrel.description_1}"]
+	quest.41054C7E61253D9A.quest_subtitle: "{quest.tech.cannons.cn_barrel.subtitle}"
+	quest.4182D3A471447D9A.quest_desc: [
+		"{quest.tech.treated.schematic.description_1}"
+		""
+		"{quest.tech.treated.schematic.description_2}"
+		""
+		"{quest.tech.treated.schematic.description_3}"
+	]
+	quest.4182D3A471447D9A.quest_subtitle: "{quest.tech.treated.schematic.subtitle}"
+	quest.4182D3A471447D9A.title: "{quest.tech.treated.schematic.title}"
+	quest.41C70D4A9DCC5970.quest_desc: [
+		"{quest.tech.cannons.loader.description_1}"
+		""
+		"{quest.tech.cannons.loader.description_2}"
+	]
+	quest.41C70D4A9DCC5970.title: "{quest.tech.cannons.loader.title}"
+	quest.41D1A738905E5E29.quest_desc: ["{quest.material.power.description_1}"]
+	quest.41D1A738905E5E29.quest_subtitle: "{quest.material.power.subtitle}"
+	quest.41D1A738905E5E29.title: "{quest.material.power.title}"
+	quest.41FBEC77574DF09D.quest_desc: ["{quest.tech.cannons.ac_recoil.description}"]
+	quest.421B91ABC3FC20E6.quest_desc: ["{quest.transport.planes.immersiveaircraft.hopper.desc_1}"]
+	quest.421B91ABC3FC20E6.title: "{quest.transport.planes.immersiveaircraft.hopper.title}"
+	quest.4343C95FCAF25ACD.quest_desc: ["{quest.tech.treated.cogwheel.description_1}"]
+	quest.4343C95FCAF25ACD.title: "{quest.tech.treated.cogwheel.title}"
+	quest.435036A99A6440CE.quest_desc: [
+		"{quest.storage.storage_disks.desc_1}"
+		""
+		"{quest.storage.storage_disks.desc_2}"
+		""
+		"{quest.storage.storage_disks.desc_3}"
+	]
+	quest.435036A99A6440CE.title: "{quest.storage.storage_disks.title}"
+	quest.439104536CFD56F4.quest_desc: [
+		"{quest.main.cure.catalog.description_1}"
+		""
+		"{quest.main.cure.catalog.description_2}"
+		""
+		"{quest.main.cure.catalog.description_3}"
+	]
+	quest.439104536CFD56F4.quest_subtitle: "{quest.main.cure.catalog.subtitle}"
+	quest.439104536CFD56F4.title: "{quest.main.cure.catalog.title}"
+	quest.44D12D40A853215A.quest_desc: [
+		"{quest.guide.parkour.ziplinerope.description_1}"
+		""
+		"{quest.guide.parkour.ziplinerope.description_2}"
+	]
+	quest.44D12D40A853215A.quest_subtitle: "{quest.guide.parkour.ziplinerope.subtitle}"
+	quest.44D12D40A853215A.title: "{quest.guide.parkour.ziplinerope.title}"
+	quest.44FC50E18E90F2C8.quest_desc: [
+		"{quest.guide.tutorial.readme.description_1}"
+		""
+		"{quest.guide.tutorial.readme.description_2}"
+		""
+		"{quest.guide.tutorial.readme.description_3}"
+	]
+	quest.44FC50E18E90F2C8.quest_subtitle: "{quest.guide.tutorial.readme.subtitle}"
+	quest.44FC50E18E90F2C8.title: "{quest.guide.tutorial.readme.title}"
+	quest.4523079E2318BD94.quest_desc: ["{quest.guide.survival.plaster.description_1}"]
+	quest.4523079E2318BD94.quest_subtitle: "{quest.guide.survival.plaster.subtitle}"
+	quest.4523079E2318BD94.title: "{quest.guide.survival.plaster.title}"
+	quest.454EC0800E7827FF.quest_desc: ["{quest.material.wrench.description_1}"]
+	quest.454EC0800E7827FF.quest_subtitle: "{quest.material.wrench.subtitle}"
+	quest.454EC0800E7827FF.title: "{quest.material.wrench.title}"
+	quest.458B2AF1765F9B3D.quest_desc: ["{quest.transport.planes.immersiveaircraft.quadrocopter.desc_1}"]
+	quest.458B2AF1765F9B3D.title: "{quest.transport.planes.immersiveaircraft.quadrocopter.title}"
+	quest.45B5ECAD1ACB5195.quest_desc: ["{quest.main.district.highrise_hotel.description}"]
+	quest.45B5ECAD1ACB5195.title: "{quest.main.district.highrise_hotel.title}"
+	quest.462F03EBB60A2A5A.quest_desc: [
+		"{quest.tech.power.introduction.description_1}"
+		""
+		"{quest.tech.power.introduction.description_2}"
+	]
+	quest.462F03EBB60A2A5A.quest_subtitle: "{quest.tech.power.introduction.subtitle}"
+	quest.462F03EBB60A2A5A.title: "{quest.tech.power.introduction.title}"
+	quest.46570C043F3FB3BE.quest_desc: ["{quest.material.resistance_fiber.description_1}"]
+	quest.468467F6C27F1961.quest_desc: [
+		"{quest.tech.nuclear.machine_casing.description_1}"
+		""
+		"{quest.tech.nuclear.machine_casing.description_2}"
+	]
+	quest.468467F6C27F1961.quest_subtitle: "{quest.tech.nuclear.machine_casing.subtitle}"
+	quest.46B5C32860110905.quest_desc: [
+		"{quest.storage.cores.desc_1}"
+		""
+		"{quest.storage.cores.desc_2}"
+	]
+	quest.46B5C32860110905.title: "{quest.storage.cores.title}"
+	quest.479E56D6A9A0ABFB.quest_desc: [
+		"{quest.transport.car.canisters.desc_1}"
+		""
+		"{quest.transport.car.canisters.desc_2}"
+	]
+	quest.479E56D6A9A0ABFB.title: "{quest.transport.car.canisters.title}"
+	quest.47B4790C995550DD.quest_desc: [
+		"{quest.combat.armor.t3_gasmask.desc_1}"
+		""
+		"{quest.combat.armor.t3_gasmask.desc_2}"
+	]
+	quest.47B4790C995550DD.quest_subtitle: "{quest.combat.armor.t3_gasmask.subtitle}"
+	quest.47B4790C995550DD.title: "{quest.combat.armor.t3_gasmask.title}"
+	quest.47DD1BF174295C0F.quest_desc: [
+		"{quest.tech.nuclear.guidebook.steel_plate.description_1}"
+		""
+		"{quest.tech.nuclear.guidebook.steel_plate.description_2}"
+	]
+	quest.4818F05CFA7C5FA2.quest_desc: [
+		"{quest.tech.treated.torch_production.description_1}"
+		""
+		"{quest.tech.treated.torch_production.description_2}"
+	]
+	quest.4818F05CFA7C5FA2.quest_subtitle: "{quest.tech.treated.torch_production.subtitle}"
+	quest.4818F05CFA7C5FA2.title: "{quest.tech.treated.torch_production.title}"
+	quest.48460A713B8A7F6B.quest_desc: [
+		"{quest.tech.advancedmaterials.refinery.description_1}"
+		""
+		"{quest.tech.advancedmaterials.refinery.description_2}"
+	]
+	quest.48460A713B8A7F6B.quest_subtitle: "{quest.tech.advancedmaterials.refinery.subtitle}"
+	quest.48460A713B8A7F6B.title: "{quest.tech.advancedmaterials.refinery.title}"
+	quest.488E8A6EF1580203.quest_desc: ["{quest.tech.advancedmaterials.molten_nethersteel.description_1}"]
+	quest.488E8A6EF1580203.title: "{quest.tech.advancedmaterials.molten_nethersteel.title}"
+	quest.48C6750F3C42F884.quest_desc: [""]
+	quest.48C6750F3C42F884.quest_subtitle: "{quest.tech.bullet_automation.galena.description_1}"
+	quest.48C6750F3C42F884.title: "{quest.tech.bullet_automation.galena.title}"
+	quest.4928D365299C4089.quest_desc: ["{quest.combat.guns.aluminum_plate.description_1}"]
+	quest.495CE9D070CBC0DE.quest_subtitle: "{quest.transport.train.precision_mechanism.subtitle}"
+	quest.498A69A82C40A1AC.quest_desc: [
+		"{quest.main.cure.info_casino.description_1}"
+		""
+		"{quest.main.cure.info_casino.description_2}"
+	]
+	quest.498A69A82C40A1AC.title: "{quest.main.cure.info_casino.title}"
+	quest.4A121FFE30494C6D.quest_desc: [
+		"{quest.tech.cannons.saw.description_1}"
+		""
+		"{quest.tech.cannons.saw.description_2}"
+	]
+	quest.4A121FFE30494C6D.quest_subtitle: "{quest.tech.cannons.saw.subtitle}"
+	quest.4A121FFE30494C6D.title: "{quest.tech.cannons.saw.title}"
+	quest.4A1A36DD335F7F72.quest_desc: ["{quest.material.metal_press.description_1}"]
+	quest.4A1A36DD335F7F72.quest_subtitle: "{quest.material.metal_press.subtitle}"
+	quest.4A1A36DD335F7F72.title: "{quest.material.metal_press.title}"
+	quest.4A24041088DE0548.quest_desc: [
+		"{quest.transport.planes.shooter_upgrade.desc_1}"
+		""
+		"{quest.transport.planes.shooter_upgrade.desc_2}"
+	]
+	quest.4A24041088DE0548.title: "{quest.transport.planes.shooter_upgrade.title}"
+	quest.4A3382D07A1402B0.quest_desc: ["{quest.tech.cannons.ramhead.description_1}"]
+	quest.4A3382D07A1402B0.title: "{quest.tech.cannons.ramhead.title}"
+	quest.4AB6C074F8B0FB9E.quest_desc: [
+		"{quest.guns.plastic.description_1}"
+		""
+		"{quest.guns.plastic.description_2}"
+	]
+	quest.4AE5D93FE7346281.quest_desc: ["{quest.combat.armor.t4_netherite.desc_1}"]
+	quest.4AE5D93FE7346281.quest_subtitle: "{quest.combat.armor.t4_netherite.subtitle}"
+	quest.4AE5D93FE7346281.title: "{quest.combat.armor.t4_netherite.title}"
+	quest.4B0AB2212F4EFC57.quest_desc: [
+		"{quest.main.cure.info_courtyard.description_1}"
+		""
+		"{quest.main.cure.info_courtyard.description_2}"
+	]
+	quest.4B0AB2212F4EFC57.title: "{quest.main.cure.info_courtyard.title}"
+	quest.4B23C6738F20A51A.quest_desc: [
+		"{quest.tech.nuclear.guidebook.lead_plate.description_1}"
+		""
+		"{quest.tech.nuclear.guidebook.lead_plate.description_2}"
+	]
+	quest.4B2AE0D4F169F58E.quest_desc: ["{quest.tech.advancedmaterials.squeezer.description_1}"]
+	quest.4B2AE0D4F169F58E.quest_subtitle: "{quest.tech.advancedmaterials.squeezer.subtitle}"
+	quest.4B2AE0D4F169F58E.title: "{quest.tech.advancedmaterials.squeezer.title}"
+	quest.4B96A3DF7F541D30.quest_desc: ["{quest.transport.train.train_casing.description_1}"]
+	quest.4B96A3DF7F541D30.quest_subtitle: "{quest.transport.train.train_casing.subtitle}"
+	quest.4BE44246E4027505.quest_desc: ["{quest.tech.treated.wrench.description_1}"]
+	quest.4BE44246E4027505.title: "{quest.tech.treated.wrench.title}"
+	quest.4C4CFED96074B324.quest_desc: ["{quest.tech.cannons.ac_breech.description}"]
+	quest.4CFBE9E443F377FE.quest_desc: ["{quest.combat.guns.steel_plate.description_1}"]
+	quest.4D4BC410243D3074.quest_desc: [
+		"{quest.combat.armor.upgrade_part.description_1}"
+		""
+		"{quest.combat.armor.upgrade_part.description_2}"
+		""
+		"{quest.combat.armor.upgrade_part.description_3}"
+	]
+	quest.4D4BC410243D3074.quest_subtitle: "{quest.combat.armor.upgrade_part.subtitle}"
+	quest.4D4BC410243D3074.title: "{quest.combat.armor.upgrade_part.title}"
+	quest.4DA856392C8F700A.quest_desc: [
+		"{quest.tech.power.diesel_engine_large.description_1}"
+		""
+		"{quest.tech.power.diesel_engine_large.description_2}"
+	]
+	quest.4DA856392C8F700A.quest_subtitle: "{quest.tech.power.diesel_engine_large.subtitle}"
+	quest.4DA856392C8F700A.title: "{quest.tech.power.diesel_engine_large.title}"
+	quest.4DC3618211020E71.quest_desc: ["{quest.guide.survival.weakness.description_1}"]
+	quest.4DC3618211020E71.quest_subtitle: "{quest.guide.survival.weakness.subtitle}"
+	quest.4DC3618211020E71.title: "{quest.guide.survival.weakness.title}"
+	quest.4DE398FDA6352B13.quest_desc: ["{quest.guide.survival.hard_falling.description_1}"]
+	quest.4DE398FDA6352B13.quest_subtitle: "{quest.guide.survival.hard_falling.subtitle}"
+	quest.4DE398FDA6352B13.title: "{quest.guide.survival.hard_falling.title}"
+	quest.4E2A040010062B5A.quest_desc: [
+		"{quest.tech.cannons.cn_loader_sliding.description_1}"
+		""
+		"{quest.tech.cannons.cn_loader_sliding.description_2}"
+	]
+	quest.4E85AA0234D340E3.quest_desc: [
+		"{quest.material.rail.description_1}"
+		""
+		"{quest.material.rail.description_2}"
+	]
+	quest.4E85AA0234D340E3.quest_subtitle: "{quest.material.rail.subtitle}"
+	quest.4E85AA0234D340E3.title: "{quest.material.rail.title}"
+	quest.4F204B23AAD4BA49.quest_desc: [""]
+	quest.4F204B23AAD4BA49.quest_subtitle: "{quest.tech.bullet_automation.casings.subtitle}"
+	quest.4F204B23AAD4BA49.title: "{quest.tech.bullet_automation.casings.title}"
+	quest.4F409A5069158D18.quest_desc: [""]
+	quest.4F409A5069158D18.quest_subtitle: "{quest.transport.train.steam_engine.subtitle}"
+	quest.4F5B6A50948691EE.quest_desc: [
+		"{quest.main.cure.beginning.description_1}"
+		""
+		"{quest.main.cure.beginning.description_2}"
+		""
+		"{quest.main.cure.beginning.description_3}"
+		""
+		"{quest.main.cure.beginning.description_4}"
+	]
+	quest.4F5B6A50948691EE.quest_subtitle: "{quest.main.cure.beginning.subtitle}"
+	quest.4F5B6A50948691EE.title: "{quest.main.cure.beginning.title}"
+	quest.4F6888B4DACE6A10.quest_desc: ["{quest.tech.steel.blast_brick.description_1}"]
+	quest.4F6888B4DACE6A10.title: "Blast Brick"
+	quest.4F92684663C4744D.quest_desc: ["{quest.material.propylene.description_1}"]
+	quest.4FB4A1A397687EAD.quest_desc: [
+		"{quest.transport.planes.nether_engine.desc_1}"
+		""
+		"{quest.transport.planes.nether_engine.desc_2}"
+	]
+	quest.4FB4A1A397687EAD.title: "{quest.transport.planes.nether_engine.title}"
+	quest.4FBB9038C8D5DF36.quest_desc: ["{quest.tech.power.alternator.description_1}"]
+	quest.4FBB9038C8D5DF36.quest_subtitle: "{quest.tech.power.alternator.subtitle}"
+	quest.4FBB9038C8D5DF36.title: "{quest.tech.power.alternator.title}"
+	quest.4FDDCD5355B35149.quest_desc: ["{quest.material.resistance_fabric.description_1}"]
+	quest.5018ED0C3CB31A9C.quest_desc: [
+		"{quest.tech.radar.dish.description_1}"
+		""
+		"{quest.tech.radar.dish.description_2}"
+	]
+	quest.5060505A128D7544.quest_desc: ["{quest.tech.advancedmaterials.duroplast.description_1}"]
+	quest.5060505A128D7544.quest_subtitle: "{quest.tech.advancedmaterials.duroplast.subtitle}"
+	quest.5060505A128D7544.title: "{quest.tech.advancedmaterials.duroplast.title}"
+	quest.50D3B74F76954D50.quest_desc: [
+		"{quest.tech.radar.dish.description_1}"
+		""
+		"{quest.tech.radar.dish.description_2}"
+	]
+	quest.50D898A9FBE071EA.quest_desc: ["{quest.tech.power.kinetic_dynamo.description_1}"]
+	quest.50D898A9FBE071EA.quest_subtitle: "{quest.tech.power.kinetic_dynamo.subtitle}"
+	quest.50D898A9FBE071EA.title: "{quest.tech.power.kinetic_dynamo.title}"
+	quest.5103CAFA5A4A478E.quest_desc: ["{quest.tech.advancedmaterials.rubber_base.description_1}"]
+	quest.5103CAFA5A4A478E.quest_subtitle: "{quest.tech.advancedmaterials.rubber_base.subtitle}"
+	quest.5103CAFA5A4A478E.title: "{quest.tech.advancedmaterials.rubber_base.title}"
+	quest.51AEA7B62735DC60.quest_desc: [
+		"{quest.tech.cannons.charges.description_1}"
+		""
+		"{quest.tech.cannons.charges.description_2}"
+	]
+	quest.5285CFF062ADCC60.quest_desc: [
+		"{quest.tech.bullet_automation.sulfur.description_1}"
+		""
+		"{quest.tech.bullet_automation.sulfur.description_2}"
+	]
+	quest.5285CFF062ADCC60.quest_subtitle: "{quest.tech.bullet_automation.sulfur.subtitle}"
+	quest.52A10DEFB049BDE2.quest_desc: [
+		"{quest.tech.power.steam_engine.description_1}"
+		""
+		"{quest.tech.power.steam_engine.description_2}"
+	]
+	quest.52A10DEFB049BDE2.quest_subtitle: "{quest.tech.power.steam_engine.subtitle}"
+	quest.52A10DEFB049BDE2.title: "{quest.tech.power.steam_engine.title}"
+	quest.531210392B89F597.quest_desc: ["{quest.combat.armor.t1_leather.desc_1}"]
+	quest.531210392B89F597.quest_subtitle: "{quest.combat.armor.t1_leather.subtitle}"
+	quest.531210392B89F597.title: "{quest.combat.armor.t1_leather.title}"
+	quest.543A7B198274CC4B.quest_desc: ["{quest.tech.advancedmaterials.redstone_acid.description_1}"]
+	quest.543A7B198274CC4B.title: "{quest.tech.advancedmaterials.redstone_acid.title}"
+	quest.55055E45DEEAC9D8.quest_desc: [""]
+	quest.55055E45DEEAC9D8.quest_subtitle: "{quest.tech.bullet_automation.nitrate.subtitle}"
+	quest.555A5F8ABCADB467.quest_desc: [
+		"{quest.guide.tutorial.insulation.description_1}"
+		""
+		"{quest.guide.tutorial.insulation.description_2}"
+	]
+	quest.555A5F8ABCADB467.quest_subtitle: "{quest.guide.tutorial.insulation.subtitle}"
+	quest.555A5F8ABCADB467.title: "{quest.guide.tutorial.insulation.title}"
+	quest.55C8C614C6ADE563.quest_desc: ["{quest.tech.treated.coke_oven.description_1}"]
+	quest.55C8C614C6ADE563.title: "{quest.tech.treated.coke_oven.title}"
+	quest.56CD0D26FEDC66ED.quest_desc: [
+		"{quest.tech.power.diesel_engine_modular.description_1}"
+		""
+		"{quest.tech.power.diesel_engine_modular.description_2}"
+	]
+	quest.56CD0D26FEDC66ED.title: "{quest.tech.power.diesel_engine_modular.title}"
+	quest.57661E0767AF889C.quest_desc: [""]
+	quest.57661E0767AF889C.quest_subtitle: "{quest.tech.bullet_automation.auricupride.description_1}"
+	quest.57661E0767AF889C.title: "{quest.tech.bullet_automation.auricupride.title}"
+	quest.57D2235F1B765DEF.quest_desc: [
+		"{quest.tech.nuclear.reactor_controller.description_1}"
+		""
+		"{quest.tech.nuclear.reactor_controller.description_2}"
+	]
+	quest.57D2235F1B765DEF.quest_subtitle: "{quest.tech.nuclear.reactor_controller.subtitle}"
+	quest.57E6B8957BE84A93.quest_desc: [
+		"{quest.combat.defense.empty_casing.description_1}"
+		"{quest.combat.defense.empty_casing.description_2}"
+	]
+	quest.5819420DDB15608B.quest_desc: [
+		"{quest.tech.radar.yawcontroller.description_1}"
+		""
+		"{quest.tech.radar.yawcontroller.description_2}"
+	]
+	quest.584A2B5D82519ED7.quest_desc: ["{quest.tech.power.create_windmill.description_1}"]
+	quest.584A2B5D82519ED7.quest_subtitle: "{quest.tech.power.create_windmill.subtitle}"
+	quest.584A2B5D82519ED7.title: "{quest.tech.power.create_windmill.title}"
+	quest.5854BB940F8A1E4E.quest_desc: [
+		"{quest.main.cure.info_plaza.description_1}"
+		""
+		"{quest.main.cure.info_plaza.description_2}"
+	]
+	quest.5854BB940F8A1E4E.title: "{quest.main.cure.info_plaza.title}"
+	quest.58A7E63A31D4D38B.quest_desc: ["{quest.combat.defense.bomb_defuse.description_1}"]
+	quest.58A7E63A31D4D38B.quest_subtitle: "{quest.combat.defense.bomb_defuse.subtitle}"
+	quest.58A7E63A31D4D38B.title: "{quest.combat.defense.bomb_defuse.title}"
+	quest.58ACC8B7E7ACFEB9.quest_desc: [
+		"{quest.combat.armor.t4_spec_ops.desc_1}"
+		""
+	]
+	quest.58ACC8B7E7ACFEB9.quest_subtitle: "{quest.combat.armor.t4_spec_ops.subtitle}"
+	quest.58ACC8B7E7ACFEB9.title: "{quest.combat.armor.t4_spec_ops.title}"
+	quest.58B8A668DEBFFF1A.quest_desc: ["{quest.tech.advancedmaterials.arc_furnace.description_1}"]
+	quest.58B8A668DEBFFF1A.quest_subtitle: "{quest.tech.advancedmaterials.arc_furnace.subtitle}"
+	quest.58B8A668DEBFFF1A.title: "{quest.tech.advancedmaterials.arc_furnace.title}"
+	quest.59119BBEBF749498.quest_desc: ["{quest.combat.melee.t3.description_1}"]
+	quest.59119BBEBF749498.title: "{quest.combat.melee.t3.title}"
+	quest.5969B7C6AEC247E8.quest_desc: [
+		"{quest.combat.guns.ammo_assembly.description_1}"
+		""
+		"{quest.combat.guns.ammo_assembly.description_2}"
+	]
+	quest.5969B7C6AEC247E8.quest_subtitle: "{quest.combat.guns.ammo_assembly.subtitle}"
+	quest.5969B7C6AEC247E8.title: "{quest.combat.guns.ammo_assembly.title}"
+	quest.5A6BB344DC912E24.quest_desc: [
+		"{quest.main.cure.info_school.description_1}"
+		""
+		"{quest.main.cure.info_school.description_2}"
+	]
+	quest.5A6BB344DC912E24.title: "{quest.main.cure.info_school.title}"
+	quest.5B3399DAD484B6EE.quest_desc: ["{quest.tech.cannons.artillery.description_1}"]
+	quest.5B3399DAD484B6EE.quest_subtitle: "{quest.tech.cannons.artillery.subtitle}"
+	quest.5B3399DAD484B6EE.title: "{quest.tech.cannons.artillery.title}"
+	quest.5CA0A7BB8088CC04.quest_desc: [
+		"{quest.tech.bullet_automation.brass.description_1}"
+		"{quest.tech.bullet_automation.brass.description_2}"
+		"{quest.tech.bullet_automation.brass.description_3}"
+		"{quest.tech.bullet_automation.brass.description_4}"
+	]
+	quest.5CA0A7BB8088CC04.quest_subtitle: "{quest.tech.bullet_automation.brass.subtitle}"
+	quest.5CBCE0D6CB9C9FB6.quest_desc: [
+		"{quest.tech.power.diesel.description_1}"
+		""
+		"{quest.tech.power.diesel.description_2}"
+		""
+		"{quest.tech.power.diesel.description_3}"
+	]
+	quest.5CBCE0D6CB9C9FB6.quest_subtitle: "{quest.tech.power.diesel.subtitle}"
+	quest.5CBCE0D6CB9C9FB6.title: "{quest.tech.power.diesel.title}"
+	quest.5CDBCEB99909EF30.quest_desc: ["{quest.combat.defense.land_mine.description_1}"]
+	quest.5CDBCEB99909EF30.quest_subtitle: "{quest.combat.defense.land_mine.subtitle}"
+	quest.5CDBCEB99909EF30.title: "{quest.combat.defense.land_mine.title}"
+	quest.5D153C60A43C563C.quest_desc: ["{quest.guide.temperature.icebox.description_1}"]
+	quest.5D153C60A43C563C.quest_subtitle: "{quest.guide.temperature.icebox.subtitle}"
+	quest.5D153C60A43C563C.title: "{quest.guide.temperature.icebox.title}"
+	quest.5D75064D0E8F0B6B.quest_desc: ["{quest.transport.planes.seat_upgrade.desc_1}"]
+	quest.5D75064D0E8F0B6B.title: "{quest.transport.planes.seat_upgrade.title}"
+	quest.5DAAB3F14DA316B6.quest_desc: [
+		"{quest.guide.tutorial.intro.description_1}"
+		""
+		"{quest.guide.tutorial.intro.description_2}"
+		""
+		"{quest.guide.tutorial.intro.description_3}"
+	]
+	quest.5DAAB3F14DA316B6.quest_subtitle: "{quest.guide.tutorial.intro.subtitle}"
+	quest.5DAAB3F14DA316B6.title: "{quest.guide.tutorial.intro.title}"
+	quest.5DBC7A88EDDA76EF.quest_desc: [
+		"{quest.transport.car.engine.desc_1}"
+		""
+		"{quest.transport.car.engine.desc_2}"
+	]
+	quest.5DBC7A88EDDA76EF.quest_subtitle: "{quest.transport.car.engine.subtitle}"
+	quest.5DBC7A88EDDA76EF.title: "{quest.transport.car.engine.title}"
+	quest.5E916EFB8A060563.quest_desc: ["{quest.tech.advancedmaterials.nethersteel.description}"]
+	quest.5E916EFB8A060563.title: "{quest.tech.advancedmaterials.nethersteel.title}"
+	quest.5ED9F0C2C843DA59.quest_desc: [
+		"{quest.transport.car.crafter.desc_1}"
+		""
+		"{quest.transport.car.crafter.desc_2}"
+	]
+	quest.5ED9F0C2C843DA59.quest_subtitle: "{quest.transport.car.crafter.subtitle}"
+	quest.5ED9F0C2C843DA59.title: "{quest.transport.car.crafter.title}"
+	quest.5F6794B1D9C9B0DF.quest_desc: ["{quest.transport.car.bodies.desc_1}"]
+	quest.5F6794B1D9C9B0DF.quest_subtitle: "{quest.transport.car.bodies.subtitle}"
+	quest.5F6794B1D9C9B0DF.title: "{quest.transport.car.bodies.title}"
+	quest.602F7AF8258CE4E3.quest_desc: ["{quest.combat.melee.t2.description_1}"]
+	quest.602F7AF8258CE4E3.title: "{quest.combat.melee.t2.title}"
+	quest.61C71BEC9A92518E.quest_desc: ["{quest.combat.armor.t2_construction.desc_1}"]
+	quest.61C71BEC9A92518E.quest_subtitle: "{quest.combat.armor.t2_construction.subtitle}"
+	quest.61C71BEC9A92518E.title: "{quest.combat.armor.t2_construction.title}"
+	quest.628A005A412EBAAB.quest_desc: ["{quest.combat.armor.t1_nurse.desc_1}"]
+	quest.628A005A412EBAAB.quest_subtitle: "{quest.combat.armor.t1_nurse.subtitle}"
+	quest.628A005A412EBAAB.title: "{quest.combat.armor.t1_nurse.title}"
+	quest.62BD0451AD46B2DC.quest_desc: ["{quest.tech.treated.sandstone.description_1}"]
+	quest.62BD0451AD46B2DC.title: "{quest.tech.treated.sandstone.title}"
+	quest.6358C1DED08C744A.quest_desc: ["{quest.tech.bullet_automation.recycle_rod.description_1}"]
+	quest.6358C1DED08C744A.quest_subtitle: "{quest.tech.bullet_automation.recycle_rod.subtitle}"
+	quest.6358C1DED08C744A.title: "{quest.tech.bullet_automation.recycle_rod.title}"
+	quest.63804E791ECC4DE3.quest_desc: [
+		"{quest.tech.radar.bearing.description_1}"
+		""
+		"{quest.tech.radar.bearing.description_2}"
+	]
+	quest.63804E791ECC4DE3.quest_subtitle: "{quest.tech.radar.bearing.subtitle}"
+	quest.63ECA9330555EEF4.quest_desc: [
+		"{quest.tech.nuclear.reactor_solid_access_port.description_1}"
+		""
+		"{quest.tech.nuclear.reactor_solid_access_port.description_2}"
+	]
+	quest.63ECA9330555EEF4.quest_subtitle: "{quest.tech.nuclear.reactor_solid_access_port.subtitle}"
+	quest.63EF016FCBCB93E8.quest_desc: [
+		"{quest.combat.armor.t2_part.desc_1}"
+		""
+		"{quest.combat.armor.t2_part.desc_2}"
+	]
+	quest.63EF016FCBCB93E8.title: "{quest.combat.armor.t2_part.title}"
+	quest.6533FA322D8B34D7.quest_desc: [
+		"{quest.credits.description_1}"
+		""
+		"{quest.credits.description_2}"
+		""
+		"{quest.credits.description_3}"
+		""
+		"{quest.credits.description_4}"
+	]
+	quest.6533FA322D8B34D7.quest_subtitle: "{quest.credits.subtitle}"
+	quest.6533FA322D8B34D7.title: "{quest.credits.title}"
+	quest.655E03A6D98DF879.quest_desc: ["{quest.guide.survival.fiber.description_1}"]
+	quest.655E03A6D98DF879.quest_subtitle: "{quest.guide.survival.fiber.subtitle}"
+	quest.655E03A6D98DF879.title: "{quest.guide.survival.fiber.title}"
+	quest.658E201139B88C53.quest_desc: ["{quest.material.cables.description_1}"]
+	quest.658E201139B88C53.quest_subtitle: "{quest.material.cables.subtitle}"
+	quest.658E201139B88C53.title: "{quest.material.cables.title}"
+	quest.65A783F254EA6F95.quest_desc: ["{quest.tech.bullet_automation.tree.description_1}"]
+	quest.65A783F254EA6F95.title: "{quest.tech.bullet_automation.tree.title}"
+	quest.65B08E5CDE72AD70.quest_desc: ["{quest.combat.guns.sniper.description_1}"]
+	quest.66347F4471AF0AD5.quest_desc: [
+		"{quest.material.mixer.description_1}"
+		""
+		"{quest.material.mixer.description_2}"
+	]
+	quest.66347F4471AF0AD5.title: "{quest.material.mixer.title}"
+	quest.663F855AAFBC2D4B.quest_desc: [
+		"{quest.storage.machine_casing.desc_1}"
+		""
+		"{quest.storage.machine_casing.desc_2}"
+	]
+	quest.663F855AAFBC2D4B.title: "{quest.storage.machine_casing.title}"
+	quest.66746F00D5B3B083.quest_desc: [
+		"{quest.guide.tutorial.tier_2_districts.description_1}"
+		""
+		"{quest.guide.tutorial.tier_2_districts.description_2}"
+		""
+		"{quest.guide.tutorial.tier_2_districts.description_3}"
+	]
+	quest.66746F00D5B3B083.quest_subtitle: "{quest.guide.tutorial.tier_2_districts.subtitle}"
+	quest.66746F00D5B3B083.title: "{quest.guide.tutorial.tier_2_districts.title}"
+	quest.66A37DDAB7447603.quest_desc: [
+		"{quest.guide.parkour.ziplinehook.description_1}"
+		""
+		"{quest.guide.parkour.ziplinehook.description_2}"
+	]
+	quest.66A37DDAB7447603.quest_subtitle: "{quest.guide.parkour.ziplinehook.subtitle}"
+	quest.66A37DDAB7447603.title: "{quest.guide.parkour.ziplinehook.title}"
+	quest.66D6AAD0AD3C3E4E.quest_desc: [
+		"{quest.guide.tutorial.goldenapple.description_1}"
+		""
+		"{quest.guide.tutorial.goldenapple.description_2}"
+		""
+		"{quest.guide.tutorial.goldenapple.description_3}"
+	]
+	quest.66D6AAD0AD3C3E4E.quest_subtitle: "{quest.guide.tutorial.goldenapple.subtitle}"
+	quest.66D6AAD0AD3C3E4E.title: "{quest.guide.tutorial.goldenapple.title}"
+	quest.66F1477D7C2F3313.quest_desc: ["{quest.tech.cannons.autocannon.description_1}"]
+	quest.66F1477D7C2F3313.quest_subtitle: "{quest.tech.cannons.autocannon.subtitle}"
+	quest.66F1477D7C2F3313.title: "{quest.tech.cannons.autocannon.title}"
+	quest.672FB4591DEB112F.quest_desc: ["{quest.tech.cannons.assembly.description_1}"]
+	quest.672FB4591DEB112F.quest_subtitle: "{quest.tech.cannons.assembly.subtitle}"
+	quest.672FB4591DEB112F.title: "{quest.tech.cannons.assembly.title}"
+	quest.6748BEB9C3A49A69.quest_desc: [
+		"{quest.storage.exporter.desc_1}"
+		""
+		"{quest.storage.exporter.desc_2}"
+	]
+	quest.6748BEB9C3A49A69.title: "{quest.storage.exporter.title}"
+	quest.678759AE1A814163.quest_desc: [
+		"{quest.tech.treated.crank.description_1}"
+		""
+		"{quest.tech.treated.crank.description_2}"
+		""
+		"{quest.tech.treated.crank.description_3}"
+	]
+	quest.678759AE1A814163.title: "{quest.tech.treated.crank.title}"
+	quest.67E7EAB22901F74A.quest_desc: [
+		"{quest.combat.defense.flame_turret.description_1}"
+		"{quest.combat.defense.flame_turret.description_2}"
+		""
+		"{quest.combat.defense.flame_turret.description_3}"
+	]
+	quest.67E7EAB22901F74A.title: "{quest.combat.defense.flame_turret.title}"
+	quest.67EC45976CBC4DE2.quest_desc: [
+		"{quest.guide.tutorial.guns.description_1}"
+		""
+		"{quest.guide.tutorial.guns.description_2}"
+	]
+	quest.67EC45976CBC4DE2.quest_subtitle: "{quest.guide.tutorial.guns.subtitle}"
+	quest.67EC45976CBC4DE2.title: "{quest.guide.tutorial.guns.title}"
+	quest.683448515C8B0700.quest_desc: [
+		"{quest.guide.scrapping.desc_1}"
+		""
+		"{quest.guide.scrapping.desc_2}"
+		""
+		"{quest.guide.scrapping.desc_3}"
+	]
+	quest.683448515C8B0700.quest_subtitle: "{quest.guide.scrapping.subtitle}"
+	quest.683448515C8B0700.title: "{quest.guide.scrapping.title}"
+	quest.6895B7261404F5C2.quest_desc: ["{quest.guide.survival.furnace.description_1}"]
+	quest.6895B7261404F5C2.quest_subtitle: "{quest.guide.survival.furnace.subtitle}"
+	quest.6895B7261404F5C2.title: "{quest.guide.survival.furnace.title}"
+	quest.68D6BA026B159FA8.quest_desc: ["{quest.tech.advancedmaterials.high_resistance_fiber.description_1}"]
+	quest.68D6BA026B159FA8.title: "{quest.tech.advancedmaterials.high_resistance_fiber.title}"
+	quest.691FB0F87421B8D7.quest_desc: ["{quest.transport.train.train_fuel.description_1}"]
+	quest.691FB0F87421B8D7.quest_subtitle: "{quest.transport.train.train_fuel.subtitle}"
+	quest.691FB0F87421B8D7.title: "{quest.transport.train.train_fuel.title}"
+	quest.69350E07C69B9485.quest_desc: ["{quest.combat.guns.duroplast.description_1}"]
+	quest.6A146865E67E25E5.quest_desc: [
+		"{quest.guide.tutorial.tier_3_districts.description_1}"
+		""
+		"{quest.guide.tutorial.tier_3_districts.description_2}"
+		""
+		"{quest.guide.tutorial.tier_3_districts.description_3}"
+	]
+	quest.6A146865E67E25E5.quest_subtitle: "{quest.guide.tutorial.tier_3_districts.subtitle}"
+	quest.6A146865E67E25E5.title: "{quest.guide.tutorial.tier_3_districts.title}"
+	quest.6A146B82EDD36480.quest_desc: [""]
+	quest.6A146B82EDD36480.quest_subtitle: "{quest.tech.bullet_automation.sphalerite.description_1}"
+	quest.6A146B82EDD36480.title: "{quest.tech.bullet_automation.sphalerite.title}"
+	quest.6A7AB01AE5275569.quest_desc: ["{quest.combat.armor.t1_ghillie.desc_1}"]
+	quest.6A7AB01AE5275569.quest_subtitle: "{quest.combat.armor.t1_ghillie.subtitle}"
+	quest.6A7AB01AE5275569.title: "{quest.combat.armor.t1_ghillie.title}"
+	quest.6AB224557AE83C52.quest_desc: ["{quest.tech.bullet_automation.bullets.description_1}"]
+	quest.6AB224557AE83C52.title: "{quest.tech.bullet_automation.bullets.title}"
+	quest.6B1A5E3AC216D89C.quest_desc: ["{quest.tech.bullet_automation.logs.description_1}"]
+	quest.6B1A5E3AC216D89C.quest_subtitle: "{quest.tech.bullet_automation.logs.subtitle}"
+	quest.6B1A5E3AC216D89C.title: "{quest.tech.bullet_automation.logs.title}"
+	quest.6B1DA4F03AA4E31B.quest_desc: [
+		"{quest.tech.radar.pitchcontroller.description_1}"
+		""
+		"{quest.tech.radar.pitchcontroller.description_2}"
+	]
+	quest.6B85E8592B0BB1D8.quest_desc: ["{quest.transport.train.train_control.description_1}"]
+	quest.6B85E8592B0BB1D8.quest_subtitle: "{quest.transport.train.train_control.subtitle}"
+	quest.6C072955211F6D7F.quest_desc: [
+		"{quest.transport.car.wheels.desc_1}"
+		""
+		"{quest.transport.car.wheels.desc_2}"
+	]
+	quest.6C072955211F6D7F.quest_subtitle: "{quest.transport.car.wheels.subtitle}"
+	quest.6C072955211F6D7F.title: "{quest.transport.car.wheels.title}"
+	quest.6C12CE43C341C8E9.quest_desc: ["{quest.transport.planes.rocket_booster.desc_1}"]
+	quest.6C12CE43C341C8E9.title: "{quest.transport.planes.rocket_booster.title}"
+	quest.6CABAD3E7E688037.quest_desc: [
+		"{quest.guide.tutorial.base.description_1}"
+		""
+		"{quest.guide.tutorial.base.description_2}"
+		""
+		"{quest.guide.tutorial.base.description_3}"
+	]
+	quest.6CABAD3E7E688037.quest_subtitle: "{quest.guide.tutorial.base.subtitle}"
+	quest.6CABAD3E7E688037.title: "{quest.guide.tutorial.base.title}"
+	quest.6CEFD8CE72388FF2.quest_desc: ["{quest.guide.temperature.adapt_3.description_1}"]
+	quest.6CEFD8CE72388FF2.title: "{quest.guide.temperature.adapt_3.title}"
+	quest.6CF961E0DB5E373B.quest_desc: ["{quest.combat.armor.t3_hazmat.desc_1}"]
+	quest.6CF961E0DB5E373B.quest_subtitle: "{quest.combat.armor.t3_hazmat.subtitle}"
+	quest.6CF961E0DB5E373B.title: "{quest.combat.armor.t3_hazmat.title}"
+	quest.6D0B3C66E9005D5B.quest_desc: ["{quest.combat.armor.t4_swat_riot.desc_1}"]
+	quest.6D0B3C66E9005D5B.quest_subtitle: "{quest.combat.armor.t4_swat_riot.subtitle}"
+	quest.6D0B3C66E9005D5B.title: "{quest.combat.armor.t4_swat_riot.title}"
+	quest.6D17A5DA605BA681.quest_desc: ["{quest.main.district.suburb_residential.description}"]
+	quest.6D17A5DA605BA681.title: "{quest.main.district.suburb_residential.title}"
+	quest.6D2819F9CA879AEB.quest_desc: ["{quest.transport.planes.ia_upgrades.desc_1}"]
+	quest.6D2819F9CA879AEB.title: "{quest.transport.planes.ia_upgrades.title}"
+	quest.6D57D381A4E4CFD1.quest_desc: [
+		"{quest.combat.guns.gun_durability.description_1}"
+		""
+		"{quest.combat.guns.gun_durability.description_2}"
+	]
+	quest.6D57D381A4E4CFD1.title: "{quest.combat.guns.gun_durability.title}"
+	quest.6DA86FEF3E584A7A.quest_desc: [
+		"{quest.transport.planes.sp_upgrades.desc_1}"
+		""
+		"{quest.transport.planes.sp_upgrades.desc_2}"
+		""
+		"{quest.transport.planes.sp_upgrades.desc_3}"
+	]
+	quest.6DA86FEF3E584A7A.title: "{quest.transport.planes.sp_upgrades.title}"
+	quest.6DE10A494F77644A.quest_desc: ["{quest.combat.defense.razor_wire.description_1}"]
+	quest.6DE10A494F77644A.quest_subtitle: "{quest.combat.defense.razor_wire.subtitle}"
+	quest.6DE10A494F77644A.title: "{quest.combat.defense.razor_wire.title}"
+	quest.6DE2FE55B3E9CBE5.quest_desc: ["{quest.combat.guns.attachment.description_1}"]
+	quest.6E0FF2891AB63C26.quest_desc: [
+		"{quest.guide.tutorial.steel.description_1}"
+		""
+		"{quest.guide.tutorial.steel.description_2}"
+		""
+		"{quest.guide.tutorial.steel.description_3}"
+	]
+	quest.6E0FF2891AB63C26.quest_subtitle: "{quest.guide.tutorial.steel.subtitle}"
+	quest.6E0FF2891AB63C26.title: "{quest.guide.tutorial.steel.title}"
+	quest.6ED7ABE9E5318365.quest_desc: [
+		"{quest.guide.hordebuilding.desc_1}"
+		""
+		"{quest.guide.hordebuilding.desc_2}"
+		""
+		"{quest.guide.hordebuilding.desc_3}"
+	]
+	quest.6ED7ABE9E5318365.quest_subtitle: "{quest.guide.hordebuilding.subtitle}"
+	quest.6ED7ABE9E5318365.title: "{quest.guide.hordebuilding.title}"
+	quest.6EE07F1F93C9C62F.quest_desc: ["{quest.tech.bullet_automation.cobblestone.description_1}"]
+	quest.6EE07F1F93C9C62F.quest_subtitle: "{quest.tech.bullet_automation.cobblestone.subtitle}"
+	quest.6F11CF9A0CE70DFD.quest_desc: [
+		"{quest.guide.tutorial.seek_cure.description_1}"
+		""
+		"{quest.guide.tutorial.seek_cure.description_2}"
+		""
+		"{quest.guide.tutorial.seek_cure.description_3}"
+	]
+	quest.6F11CF9A0CE70DFD.quest_subtitle: "{quest.guide.tutorial.seek_cure.subtitle}"
+	quest.6F11CF9A0CE70DFD.title: "{quest.guide.tutorial.seek_cure.title}"
+	quest.6F2FF6DCBF76DB64.quest_desc: ["{quest.tech.advancedmaterials.cast_iron_ingot.description_1}"]
+	quest.6F2FF6DCBF76DB64.quest_subtitle: "{quest.tech.advancedmaterials.cast_iron_ingot.subtitle}"
+	quest.6F2FF6DCBF76DB64.title: "{quest.tech.advancedmaterials.cast_iron_ingot.title}"
+	quest.6F40A9147C893E3C.quest_desc: [
+		"{quest.storage.processor_basic.desc_1}"
+		""
+		"{quest.storage.processor_basic.desc_2}"
+	]
+	quest.6F40A9147C893E3C.title: "{quest.storage.processor_basic.title}"
+	quest.6F42F5255BB2A5CA.quest_desc: ["{quest.guide.survival.thirst.description_1}"]
+	quest.6F42F5255BB2A5CA.quest_subtitle: "{quest.guide.survival.thirst.subtitle}"
+	quest.6F42F5255BB2A5CA.title: "{quest.guide.survival.thirst.title}"
+	quest.6F906F4BEEFAB985.quest_desc: ["{quest.tech.cannons.lava.description_1}"]
+	quest.7084728D1D0357D8.quest_desc: ["{quest.tech.nuclear.guidebook.uranium.description_1}"]
+	quest.708879AAC6C5127A.quest_desc: [
+		"{quest.tech.treated.learning.description_1}"
+		""
+		"{quest.tech.treated.learning.description_2}"
+		""
+		"{quest.tech.treated.learning.description_3}"
+	]
+	quest.708879AAC6C5127A.quest_subtitle: "{quest.tech.treated.learning.subtitle}"
+	quest.708879AAC6C5127A.title: "{quest.tech.treated.learning.title}"
+	quest.70A7261F8896F924.quest_desc: ["{quest.combat.armor.t1_fighter.desc_1}"]
+	quest.70A7261F8896F924.quest_subtitle: "{quest.combat.armor.t1_fighter.subtitle}"
+	quest.70A7261F8896F924.title: "{quest.combat.armor.t1_fighter.title}"
+	quest.70ECBEC1E46A747C.quest_desc: [
+		"{quest.tech.treated.gearbox.description_1}"
+		""
+		"{quest.tech.treated.gearbox.description_2}"
+	]
+	quest.70ECBEC1E46A747C.title: "{quest.tech.treated.gearbox.title}"
+	quest.715E3BA90079D5A8.quest_desc: ["{quest.tech.advancedmaterials.netherite_scrap.description_1}"]
+	quest.715E3BA90079D5A8.title: "{quest.tech.advancedmaterials.netherite_scrap.title}"
+	quest.71A1CD37518D6FA7.quest_desc: [
+		"{quest.transport.planes.engine.desc_1}"
+		""
+		"{quest.transport.planes.engine.desc_2}"
+		""
+		"{quest.transport.planes.engine.desc_3}"
+	]
+	quest.71A1CD37518D6FA7.quest_subtitle: "{quest.transport.planes.engine.subtitle}"
+	quest.71A1CD37518D6FA7.title: "{quest.transport.planes.engine.title}"
+	quest.71B16B68BEBC0A3C.quest_desc: [
+		"{quest.guide.world.compass.description_1}"
+		""
+		"{quest.guide.world.compass.description_2}"
+		""
+		"{quest.guide.world.compass.description_3}"
+	]
+	quest.71B16B68BEBC0A3C.quest_subtitle: "{quest.guide.world.compass.subtitle}"
+	quest.71B16B68BEBC0A3C.title: "{quest.guide.world.compass.title}"
+	quest.71D88B2FCDD60D8F.quest_desc: [
+		"{quest.tech.nuclear.guidebook.graphite_electrode.description_1}"
+		""
+		"{quest.tech.nuclear.guidebook.graphite_electrode.description_2}"
+	]
+	quest.71E3E93D96BA748B.quest_desc: [
+		"{quest.storage.controller.desc_1}"
+		""
+		"{quest.storage.controller.desc_2}"
+	]
+	quest.71E3E93D96BA748B.quest_subtitle: "{quest.storage.controller.subtitle}"
+	quest.71E3E93D96BA748B.title: "{quest.storage.controller.title}"
+	quest.725CC484F9A961CD.quest_desc: [
+		"{quest.tech.cannons.fan.description_1}"
+		""
+		"{quest.tech.cannons.fan.description_2}"
+	]
+	quest.725CC484F9A961CD.quest_subtitle: "{quest.tech.cannons.fan.subtitle}"
+	quest.725CC484F9A961CD.title: "{quest.tech.cannons.fan.title}"
+	quest.735FD75967EE7FF2.quest_desc: [
+		"{quest.material.arc_furnace.description_1}"
+		""
+		"{quest.material.arc_furnace.description_2}"
+		"{quest.material.arc_furnace.description_3}"
+		"{quest.material.arc_furnace.description_4}"
+	]
+	quest.735FD75967EE7FF2.title: "{quest.material.arc_furnace.title}"
+	quest.741526AA7D74D11C.quest_desc: ["{quest.tech.steel.blast_furnace.description_1}"]
+	quest.741526AA7D74D11C.title: "{quest.tech.steel.blast_furnace.title}"
+	quest.7428FBB9799DE116.quest_desc: ["{quest.combat.armor.t2_general.desc_1}"]
+	quest.7428FBB9799DE116.quest_subtitle: "{quest.combat.armor.t2_general.subtitle}"
+	quest.7428FBB9799DE116.title: "{quest.combat.armor.t2_general.title}"
+	quest.7494E1B1D3EF85C9.quest_desc: [
+		"{quest.tech.nuclear.reactor_control_rod.description_1}"
+		""
+		"{quest.tech.nuclear.reactor_control_rod.description_2}"
+	]
+	quest.7494E1B1D3EF85C9.quest_subtitle: "{quest.tech.nuclear.reactor_control_rod.subtitle}"
+	quest.7564531B450221A8.quest_desc: ["{quest.combat.defense.turret_ammunition.description_1}"]
+	quest.7564531B450221A8.title: "{quest.combat.defense.turret_ammunition.title}"
+	quest.757B167ADE8B315C.quest_desc: ["{quest.guide.temperature.cold_1.description_1}"]
+	quest.757B167ADE8B315C.title: "{quest.guide.temperature.cold_1.title}"
+	quest.76D2EF1A6D98F9BE.quest_desc: [
+		"{quest.material.oil_tank.description_1}"
+		""
+		"{quest.material.oil_tank.description_2}"
+	]
+	quest.76D2EF1A6D98F9BE.quest_subtitle: "{quest.material.oil_tank.subtitle}"
+	quest.76D2EF1A6D98F9BE.title: "{quest.material.oil_tank.title}"
+	quest.777B0EBC0AE49733.quest_desc: [
+		"{quest.storage.storage_parts.desc_1}"
+		""
+		"{quest.storage.storage_parts.desc_2}"
+		""
+		"{quest.storage.storage_parts.desc_3}"
+	]
+	quest.777B0EBC0AE49733.title: "{quest.storage.storage_parts.title}"
+	quest.77B326496E9BAF86.quest_desc: ["{quest.transport.planes.solar_panel.desc_1}"]
+	quest.77B326496E9BAF86.title: "{quest.transport.planes.solar_panel.title}"
+	quest.77E27E39B559DA3E.quest_desc: ["{quest.tech.power.immersive_windmill_sail.description_1}"]
+	quest.77E27E39B559DA3E.quest_subtitle: "{quest.tech.power.immersive_windmill_sail.subtitle}"
+	quest.77E27E39B559DA3E.title: "{quest.tech.power.immersive_windmill_sail.title}"
+	quest.77EC1AAFA634748C.quest_desc: [
+		"{quest.material.seismic.description_1}"
+		""
+		"{quest.material.seismic.description_2}"
+	]
+	quest.7815AE614B70A0CE.quest_desc: [
+		"{quest.combat.melee.throwing.description_1}"
+		""
+		"{quest.combat.melee.throwing.description_2}"
+	]
+	quest.7815AE614B70A0CE.quest_subtitle: "{quest.combat.melee.throwing.subtitle}"
+	quest.7815AE614B70A0CE.title: "{quest.combat.melee.throwing.title}"
+	quest.786F835291189409.quest_desc: [
+		"{quest.combat.armor.repairing.description_1}"
+		""
+		"{quest.combat.armor.repairing.description_2}"
+	]
+	quest.786F835291189409.quest_subtitle: "{quest.combat.armor.repairing.subtitle}"
+	quest.786F835291189409.title: "{quest.combat.armor.repairing.title}"
+	quest.788649D1405AB54D.quest_desc: ["{quest.tech.bullet_automation.lava.description_1}"]
+	quest.788649D1405AB54D.title: "{quest.tech.bullet_automation.lava.title}"
+	quest.788BF560EB725228.quest_desc: [
+		"{quest.tech.cannons.casting_sand.description_1}"
+		""
+		"{quest.tech.cannons.casting_sand.description_2}"
+		""
+		"{quest.tech.cannons.casting_sand.description_3}"
+	]
+	quest.788BF560EB725228.quest_subtitle: "{quest.tech.cannons.casting_sand.subtitle}"
+	quest.788BF560EB725228.title: "{quest.tech.cannons.casting_sand.title}"
+	quest.78DBE2A3FE1A592F.quest_desc: ["{quest.tech.advancedmaterials.high_resistance_fabric.description_1}"]
+	quest.78DBE2A3FE1A592F.quest_subtitle: "{quest.tech.advancedmaterials.high_resistance_fabric.subtitle}"
+	quest.78DBE2A3FE1A592F.title: "{quest.tech.advancedmaterials.high_resistance_fabric.title}"
+	quest.78E69160321C4561.quest_desc: ["{quest.transport.planes.immersiveaircraft.airship.desc_1}"]
+	quest.78E69160321C4561.title: "{quest.transport.planes.immersiveaircraft.airship.title}"
+	quest.78EDCBE29F6F6C23.quest_desc: ["{quest.guide.survival.headache.description_1}"]
+	quest.78EDCBE29F6F6C23.quest_subtitle: "{quest.guide.survival.headache.subtitle}"
+	quest.78EDCBE29F6F6C23.title: "{quest.guide.survival.headache.title}"
+	quest.79DB78FF202EFC39.quest_desc: ["{quest.material.ethylene.description_1}"]
+	quest.7A0D88FD05C79544.quest_desc: ["{quest.tech.bullet_automation.molds.description_1}"]
+	quest.7A0D88FD05C79544.quest_subtitle: "{quest.tech.bullet_automation.molds.subtitle}"
+	quest.7A0D88FD05C79544.title: "{quest.tech.bullet_automation.molds.title}"
+	quest.7AE195FFCA7345BE.quest_desc: [
+		"{quest.guide.world.specialization.description_1}"
+		""
+		"{quest.guide.world.specialization.description_2}"
+	]
+	quest.7AE195FFCA7345BE.quest_subtitle: "{quest.guide.world.specialization.subtitle}"
+	quest.7AE195FFCA7345BE.title: "{quest.guide.world.specialization.title}"
+	quest.7AFF562B41079294.quest_desc: ["{quest.guide.world.nether.description_1}"]
+	quest.7AFF562B41079294.quest_subtitle: "{quest.guide.world.nether.subtitle}"
+	quest.7AFF562B41079294.title: "{quest.guide.world.nether.title}"
+	quest.7B16A2768209D41F.quest_desc: [
+		"{quest.guide.tutorial.healing.description_1}"
+		""
+		"{quest.guide.tutorial.healing.description_2}"
+		""
+		"{quest.guide.tutorial.healing.description_3}"
+	]
+	quest.7B16A2768209D41F.quest_subtitle: "{quest.guide.tutorial.healing.subtitle}"
+	quest.7B16A2768209D41F.title: "{quest.guide.tutorial.healing.title}"
+	quest.7B255297B5E6E153.quest_desc: ["{quest.tech.treated.goldplate.description_1}"]
+	quest.7B255297B5E6E153.title: "{quest.tech.treated.goldplate.title}"
+	quest.7B4B719C21EE7453.quest_desc: ["{quest.combat.defense.wirecutter.description_1}"]
+	quest.7B4B719C21EE7453.quest_subtitle: "{quest.combat.defense.wirecutter.subtitle}"
+	quest.7B4B719C21EE7453.title: "{quest.combat.defense.wirecutter.title}"
+	quest.7BFFB4EF2D6D77DC.quest_desc: ["{quest.material.silver_plate.description_1}"]
+	quest.7C8D13E68A50DE51.quest_desc: [
+		"{quest.material.ethanol.description_1}"
+		""
+		"{quest.material.ethanol.description_2}"
+	]
+	quest.7D0717798B2201F8.quest_desc: ["{quest.combat.armor.t4_juggernaut.desc_1}"]
+	quest.7D0717798B2201F8.quest_subtitle: "{quest.combat.armor.t4_juggernaut.subtitle}"
+	quest.7D0717798B2201F8.title: "{quest.combat.armor.t4_juggernaut.title}"
+	quest.7D29A71120419FE4.quest_desc: [
+		"{quest.material.distill.description_1}"
+		""
+		"{quest.material.distill.description_2}"
+	]
+	quest.7D29A71120419FE4.title: "{quest.material.distill.title}"
+	quest.7D2C01E68CD4EFDA.quest_desc: [
+		"{quest.transport.car.repair.desc_1}"
+		""
+		"{quest.transport.car.repair.desc_2}"
+	]
+	quest.7D2C01E68CD4EFDA.title: "{quest.transport.car.repair.title}"
+	quest.7DE11DC0814007B7.quest_desc: [
+		"{quest.guide.world.foodhealth.description_1}"
+		"{quest.guide.world.foodhealth.description_2}"
+		""
+		"{quest.guide.world.foodhealth.description_3}"
+	]
+	quest.7DE11DC0814007B7.quest_subtitle: "{quest.guide.world.foodhealth.subtitle}"
+	quest.7DE11DC0814007B7.title: "{quest.guide.world.foodhealth.title}"
+	quest.7DE87BB444F53C03.quest_desc: [
+		"{quest.guide.tutorial.wasteland.description_1}"
+		""
+		"{quest.guide.tutorial.wasteland.description_2}"
+		""
+		"{quest.guide.tutorial.wasteland.description_3}"
+	]
+	quest.7DE87BB444F53C03.quest_subtitle: "{quest.guide.tutorial.wasteland.subtitle}"
+	quest.7DE87BB444F53C03.title: "{quest.guide.tutorial.wasteland.title}"
+	quest.7E0402EA7A14A5DB.quest_desc: ["{quest.combat.defense.smart_mine.description_1}"]
+	quest.7E0402EA7A14A5DB.quest_subtitle: "{quest.combat.defense.smart_mine.subtitle}"
+	quest.7E0402EA7A14A5DB.title: "{quest.combat.defense.smart_mine.title}"
+	quest.7E0E20220482A0AD.quest_desc: ["{quest.combat.armor.t1_part.desc_1}"]
+	quest.7E0E20220482A0AD.title: "{quest.combat.armor.t1_part.title}"
+	quest.7E3D9766C0095559.quest_desc: ["{quest.tech.bullet_automation.charcoal.description_1}"]
+	quest.7E3D9766C0095559.quest_subtitle: "{quest.tech.bullet_automation.charcoal.subtitle}"
+	quest.7E8370E800E8EA80.quest_desc: ["{quest.tech.power.create_windmill_sail.description_1}"]
+	quest.7E8370E800E8EA80.quest_subtitle: "{quest.tech.power.create_windmill_sail.subtitle}"
+	quest.7E8370E800E8EA80.title: "{quest.tech.power.create_windmill_sail.title}"
+	quest.7E8B7DFCD6AE6FC1.quest_desc: ["{quest.main.district.highrise_office.description}"]
+	quest.7E8B7DFCD6AE6FC1.title: "{quest.main.district.highrise_office.title}"
+	quest.7EE0809A9B220503.quest_desc: [
+		"{quest.material.refinery.description_1}"
+		""
+		"{quest.material.refinery.description_2}"
+	]
+	quest.7EE0809A9B220503.title: "{quest.material.refinery.title}"
+	quest.7F223A05A0D6A69D.quest_desc: ["{quest.transport.planes.simpleaircraft.cargoplane.desc_1}"]
+	quest.7F223A05A0D6A69D.title: "{quest.transport.planes.simpleaircraft.cargoplane.title}"
+	quest.7F2AD686E6A6A45A.quest_desc: ["{quest.tech.radar.datalink.description_1}"]
+	quest.7F2AD686E6A6A45A.quest_subtitle: "{quest.tech.radar.datalink.subtitle}"
+	quest.7F3B97A92A7071E4.quest_desc: [
+		"{quest.main.cure.gasmask.description_1}"
+		""
+		"{quest.main.cure.gasmask.description_2}"
+		""
+		"{quest.main.cure.gasmask.description_3}"
+	]
+	quest.7F3B97A92A7071E4.quest_subtitle: "{quest.main.cure.gasmask.subtitle}"
+	quest.7F3B97A92A7071E4.title: "{quest.main.cure.gasmask.title}"
+	quest.7F432CC747B372CA.quest_desc: ["{quest.tech.bullet_automation.mineral_survey.description_1}"]
+	quest.7FA681EBCAC25EF0.quest_desc: [
+		"{quest.tech.nuclear.reactor_casing.description_1}"
+		""
+		"{quest.tech.nuclear.reactor_casing.description_2}"
+	]
+	quest.7FA681EBCAC25EF0.quest_subtitle: "{quest.tech.nuclear.reactor_casing.subtitle}"
+	quest.7FD4332FA85977DA.quest_desc: [
+		"{quest.main.cure.info_lab.description_1}"
+		""
+		"{quest.main.cure.info_lab.description_2}"
+	]
+	quest.7FD4332FA85977DA.title: "{quest.main.cure.info_lab.title}"
+	task.0020C77F736E434B.title: "Any #armorset:army"
+	task.08CDF60AA1B2F574.title: "Any #armorset:military_urban"
+	task.0B7EE81E8F3C2F14.title: "Create: Big Cannons"
+	task.0B8547B4012E8E99.title: "Any #minecraft:coals"
+	task.11002A67AD6D96CD.title: "Any #armorset:fire_figther"
+	task.14A6FBD0C881237A.title: "Any #deceasedcraft:engines"
+	task.17791B63871278C6.title: "Hard Falling"
+	task.1A234A5E0CBB73DD.title: "Any #deceasedcraft:vehicle_fuels"
+	task.1A680203F04EF8BE.title: "Any #armorset:hunting"
+	task.22F6101BB709332C.title: "Power Generation"
+	task.2492299B471466C6.title: "Any #armorset:anarchy"
+	task.257735349E8955CC.title: "Any #forge:sandstone"
+	task.28B5E0EC062DB05C.title: "Protection"
+	task.29760A1BED2C8A07.title: "Any #minecraft:saplings"
+	task.2A54CED1C316653D.title: "Any #armorset:general"
+	task.2ACF75FCDFE1A9D3.title: "{quest.guide.survival.mining_fatigue.title}"
+	task.2E063455DB148CBF.title: "Headache"
+	task.2E3E3C7CA7EA3F1F.title: "Shipping and Handling"
+	task.2ED3E2DB0B4FB4BA.title: "Any #minecraft:logs"
+	task.2F2AF9F6A29052A8.title: "Any #armorset:football"
+	task.3041A03C318E1316.title: "Any #armorset:vanilla"
+	task.35EB930CD184866E.title: "Any #armorset:armor_steel"
+	task.369D1826261B6E7A.title: "Any #armorset:juggernaut"
+	task.374897A717CEBE1E.title: "Any #armorset:chainmail"
+	task.3A95D16496C4DCEF.title: "LIFE"
+	task.3B163847F8684C4C.title: "Any #deceasedcraft:car_bodies"
+	task.3CEE351165E6BEFE.title: "Refined Storage"
+	task.3E582D28E2DA2FF8.title: "Foods"
+	task.3FD0EC3F320DED9E.title: "Any #armorset:un_armor"
+	task.405BA43CCCF7597F.title: "Any #armorset:soldier"
+	task.41E0E72A82B5924B.title: "Any #forge:turret_cartridge"
+	task.44F8CE502F270F03.title: "Advanced Machines"
+	task.49A72B6A155C5A0B.title: "Any #armorset:fighting"
+	task.4A8DFAB8872740F9.title: "Any #armorset:spec_ops"
+	task.4C4779C9B6565126.title: "Any #armorset:leather"
+	task.4D2210D66D2F7E89.title: "{quest.guide.animal_pen}"
+	task.4D88271F35C5ED73.title: "Any #armorset:royal_canada_police_officer"
+	task.4E44C85E482EB98B.title: "Any #armorset:swatriotcontrol"
+	task.5223FB612D8C35A1.title: "Enter the Unknown Portal"
+	task.52DD0CC190BB7501.title: "The Mechanical Age"
+	task.55EA2D9585489D98.title: "PhD of Engineering"
+	task.5AA19AE3094DA1CA.title: "Any #armorset:construction"
+	task.5AB39A62D2D6AD40.title: "Mineral Veins"
+	task.5AFF6BB23CEF77C7.title: "Any #minecraft:wool"
+	task.5C07535669CE41DB.title: "Any #dragnvehicles:wheels"
+	task.5D6C7C5D83C5DCD1.title: "Any #forge:bullet_molds"
+	task.5EB6ECA291633776.title: "Any #armorset:bombsquad"
+	task.61C0D8A1544B0C53.title: "Any #armorset:ghillie"
+	task.6241DAC5FD46A357.title: "Any #armorset:forestguard"
+	task.63B2B0FF6F5DA766.title: "Any #armorset:netherite"
+	task.654419FBAC3AFF28.title: "Any #armorset:military_riot_armor"
+	task.6FD097D7536C149F.title: "{quest.nuclear.guidebook}"
+	task.72AB7E5E63EBAFEE.title: "Any #armorset:nurse"
+	task.757D9279515B9A07.title: "Vulnerability"
+	task.765BDC8B7624D4F1.title: "Any #armorset:police"
+	task.76FDE8A49ECA22EB.title: "Any #armorset:swat"
+	task.7930C9F38E3071B3.title: "Any #armorset:biohazard"
+	task.79A25FE6726BAFE1.title: "Checkmark"
+	task.7B4527480D3B5955.title: "Checkmark"
+	task.7B58CB4B4B7F15FA.title: "Any #forge:bullet_molds"
+	task.7D03A9616176D067.title: "Any #deceasedcraft:cars"
+	task.7FEE969F25D41D91.title: "Any #armorset:hazmat_suit"
+}

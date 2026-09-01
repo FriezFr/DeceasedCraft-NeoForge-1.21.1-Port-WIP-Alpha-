@@ -1,0 +1,902 @@
+﻿{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_defensive"
+	group: "0CEF75605D0E77B3"
+	icon: {
+		id: "minecraft:leather_chestplate"
+	}
+	id: "18CA27881FB0F378"
+	images: [
+		{
+			height: 8.5d
+			id: "0A5EA7A23BB77A4C"
+			image: "deceasedcraft:textures/custom/frames/wood_frame/wood_frame_full.png"
+			rotation: 0.0d
+			width: 8.5d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 8.5d
+			id: "6C9C41B01E50C909"
+			image: "deceasedcraft:textures/custom/frames/iron_frame/iron_frame_full.png"
+			rotation: 0.0d
+			width: 8.5d
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			height: 8.5d
+			id: "0ABA497FF41B0803"
+			image: "deceasedcraft:textures/custom/frames/steel_frame/steel_frame_full.png"
+			rotation: 0.0d
+			width: 8.5d
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			height: 8.5d
+			id: "0DE98140F59A400E"
+			image: "deceasedcraft:textures/custom/frames/netherite_frame/netherite_frame_full.png"
+			rotation: 0.0d
+			width: 8.5d
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			height: 3.0d
+			id: "124A01FBD70A4AA6"
+			image: "deceasedcraft:textures/custom/bosses/bosses_t1.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			height: 3.0d
+			id: "25C5A67DA63EA85F"
+			image: "deceasedcraft:textures/custom/bosses/bosses_t2.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			height: 3.0d
+			id: "63304E6FE4AE2480"
+			image: "deceasedcraft:textures/custom/bosses/bosses_t3.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 21.0d
+			y: 4.5d
+		}
+		{
+			height: 3.0d
+			id: "07DA9614730E6685"
+			image: "deceasedcraft:textures/custom/bosses/bosses_t4.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 30.0d
+			y: 4.5d
+		}
+		{
+			height: 10.0d
+			id: "44B8D440D98ED65F"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			order: -1
+			rotation: 90.0d
+			width: 10.0d
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			height: 10.0d
+			id: "104CF9C8348D1C81"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			height: 10.0d
+			id: "249D2FBD9E50384D"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			order: -1
+			rotation: 180.0d
+			width: 10.0d
+			x: 31.5d
+			y: -4.0d
+		}
+		{
+			height: 10.0d
+			id: "26EABCF3E9276439"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			order: -1
+			rotation: -90.0d
+			width: 10.0d
+			x: 31.5d
+			y: 4.5d
+		}
+		{
+			height: 10.0d
+			id: "1F77AF7B822E17DA"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			height: 10.0d
+			id: "26335F18CCF5BC87"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: 14.5d
+			y: 4.5d
+		}
+		{
+			height: 10.0d
+			id: "3BB747DC83F4B296"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: 23.0d
+			y: 4.5d
+		}
+		{
+			height: 10.0d
+			id: "66E2E5F14219B660"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			order: -1
+			rotation: 180.0d
+			width: 10.0d
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			height: 10.0d
+			id: "10957F00F4838654"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			order: -1
+			rotation: 180.0d
+			width: 10.0d
+			x: 14.5d
+			y: -4.0d
+		}
+		{
+			height: 10.0d
+			id: "353FF7396C391876"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			order: -1
+			rotation: 180.0d
+			width: 10.0d
+			x: 23.0d
+			y: -4.0d
+		}
+		{
+			height: 5.0d
+			id: "21DBBC82534D6DD5"
+			image: "deceasedcraft:textures/custom/headers/header_armorsets.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: 15.0d
+			y: -10.0d
+		}
+		{
+			alpha: 50
+			height: 3.0d
+			id: "4290BFC0C7EE2B81"
+			image: "deceasedcraft:textures/custom/equipment/equipment_arrow.png"
+			order: -1
+			rotation: 0.0d
+			width: 40.0d
+			x: 15.0d
+			y: 0.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependency_requirement: "one_started"
+			id: "7E0E20220482A0AD"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "32BD3BD21F70AAE9"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 3.0d
+			tasks: [{
+				id: "28B5E0EC062DB05C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7E0E20220482A0AD"]
+			dependency_requirement: "one_started"
+			id: "531210392B89F597"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "2FBB8B99977A3805"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "4C4779C9B6565126"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["63EF016FCBCB93E8"]
+			dependency_requirement: "one_started"
+			id: "1B1EB334C4561997"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "6F07DA58DA345AEC"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "374897A717CEBE1E"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["182D4E74895027F5"]
+			dependency_requirement: "one_started"
+			id: "0DDB1DF4FFFB6236"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "63502067F572F90F"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "35EB930CD184866E"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3293380239D11BD4"]
+			dependency_requirement: "one_started"
+			id: "4AE5D93FE7346281"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "1380C02474D0F882"
+				type: "xp"
+				xp: 400
+			}]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "63B2B0FF6F5DA766"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B1EB334C4561997"]
+			dependency_requirement: "one_started"
+			id: "2F125A5C7AE30B37"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "11952B8C74FB9193"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "765BDC8B7624D4F1"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1B1EB334C4561997"]
+			dependency_requirement: "one_started"
+			id: "225721B21DB52C3B"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "55B589A7BD25942A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "11002A67AD6D96CD"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["531210392B89F597"]
+			dependency_requirement: "one_started"
+			id: "628A005A412EBAAB"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "716A6B223E07C744"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "72AB7E5E63EBAFEE"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["531210392B89F597"]
+			dependency_requirement: "one_started"
+			hide_text_until_complete: false
+			id: "6A7AB01AE5275569"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "526DC396625F7CB7"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "61C0D8A1544B0C53"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["531210392B89F597"]
+			dependency_requirement: "one_started"
+			id: "0076D5C4CA5D1715"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "6DAC2108765B691C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2492299B471466C6"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["531210392B89F597"]
+			dependency_requirement: "one_started"
+			id: "18255788A834E46E"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "71F04838B140E672"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6241DAC5FD46A357"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["531210392B89F597"]
+			dependency_requirement: "one_started"
+			id: "271585483FF42A70"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "4CAE3C9F86C06FA1"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "1A680203F04EF8BE"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["531210392B89F597"]
+			dependency_requirement: "one_started"
+			id: "2979EB32CD7DC8C7"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "39D2EB98C181A689"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "3041A03C318E1316"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1B1EB334C4561997"]
+			dependency_requirement: "one_started"
+			id: "61C71BEC9A92518E"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "408BC8D4A9E6807B"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "5AA19AE3094DA1CA"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B1EB334C4561997"]
+			dependency_requirement: "one_started"
+			id: "1E9ABEF2F2AA8B6E"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "755E1112090F54A5"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "2F2AF9F6A29052A8"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0DDB1DF4FFFB6236"]
+			dependency_requirement: "one_started"
+			id: "6CF961E0DB5E373B"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "47AC703E1796FE3D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7FEE969F25D41D91"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1B1EB334C4561997"]
+			dependency_requirement: "one_started"
+			id: "7428FBB9799DE116"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "097C4A165E19AB0C"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "2A54CED1C316653D"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B1EB334C4561997"]
+			dependency_requirement: "one_started"
+			id: "345987BED0D56A21"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "381FCAC0979DA380"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4D88271F35C5ED73"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "47B4790C995550DD"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "2C731191E49E1E67"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "0A05E9E4429BB122"
+				item: { components: { "ftbquests:missing_item": "chovys_apocalypse_mod:gasmask_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0DDB1DF4FFFB6236"]
+			dependency_requirement: "one_started"
+			id: "25046E4A3DD04E7E"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "1C8F92C906D0E292"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0020C77F736E434B"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0DDB1DF4FFFB6236"]
+			dependency_requirement: "one_started"
+			id: "34DB6302CCD2A826"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "1D0325AFE6305293"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "654419FBAC3AFF28"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0DDB1DF4FFFB6236"]
+			dependency_requirement: "one_started"
+			id: "16E46F1ABE4B7B12"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "32E436B043C432F4"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "08CDF60AA1B2F574"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4AE5D93FE7346281"]
+			dependency_requirement: "one_started"
+			id: "059421D1D09716EC"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "3F44F80454BF05E8"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "7930C9F38E3071B3"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0DDB1DF4FFFB6236"]
+			dependency_requirement: "one_started"
+			id: "198151F9A4E9DF3C"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "61991EA4EEB2D23A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "3FD0EC3F320DED9E"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4AE5D93FE7346281"]
+			dependency_requirement: "one_started"
+			id: "159C0628E7C00C0B"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "19FA524E773C75D1"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "76FDE8A49ECA22EB"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AE5D93FE7346281"]
+			dependency_requirement: "one_started"
+			id: "6D0B3C66E9005D5B"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "2E64E5AD7B0EF557"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "4E44C85E482EB98B"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4AE5D93FE7346281"]
+			dependency_requirement: "one_started"
+			id: "7D0717798B2201F8"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "5D4D18D282954257"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "369D1826261B6E7A"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AE5D93FE7346281"]
+			dependency_requirement: "one_started"
+			id: "2B3A82E868C4F4F9"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "34C6C9CB72D06170"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "5EB6ECA291633776"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 31.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4AE5D93FE7346281"]
+			dependency_requirement: "one_started"
+			id: "58ACC8B7E7ACFEB9"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "313338BA7360118B"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "4A8DFAB8872740F9"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 31.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4AE5D93FE7346281"]
+			dependency_requirement: "one_started"
+			id: "3AF45567FB66C54A"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "39B6D570122C323B"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "405BA43CCCF7597F"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: 1.5d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "786F835291189409"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "6CD6E91E9BB33E07"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "0DBD3D21CEE91083"
+				type: "checkmark"
+			}]
+			x: 13.0d
+			y: -5.0d
+		}
+		{
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "4D4BC410243D3074"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07389C4AB689233D"
+				table_id: 3132227616718337425L
+				type: "random"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "336B8AAE1D3F8B49"
+				type: "checkmark"
+			}]
+			x: 17.0d
+			y: -5.0d
+		}
+		{
+			dependency_requirement: "one_started"
+			hide_until_deps_visible: false
+			id: "0E7353CB27E0D892"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E7ECD69CA422229"
+				table_id: 3132227616718337425L
+				type: "random"
+			}]
+			shape: "square"
+			size: 3.0d
+			tasks: [{
+				id: "52DD0CC190BB7501"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["531210392B89F597"]
+			dependency_requirement: "one_started"
+			id: "70A7261F8896F924"
+			rewards: [{
+				id: "25035DD95EC6BC02"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "49A72B6A155C5A0B"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			id: "63EF016FCBCB93E8"
+			rewards: [{
+				id: "5556FE35BDF64986"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "circle"
+			size: 3.0d
+			tasks: [{
+				id: "6296A49A118D1C91"
+				item: { count: 1, id: "deceasedcraft:basic_armor_component" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -4.5d
+		}
+		{
+			id: "182D4E74895027F5"
+			rewards: [{
+				id: "0E30FE7F4E29802A"
+				type: "xp"
+				xp: 200
+			}]
+			size: 3.0d
+			tasks: [{
+				id: "36D3739861391CDE"
+				item: { count: 1, id: "deceasedcraft:intermediate_armor_component" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -4.5d
+		}
+		{
+			id: "3293380239D11BD4"
+			rewards: [{
+				id: "07E537C0C006235B"
+				type: "xp"
+				xp: 400
+			}]
+			size: 3.0d
+			tasks: [{
+				id: "317D7178587700FD"
+				item: { count: 1, id: "deceasedcraft:advanced_armor_component" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: -4.5d
+		}
+		{
+			icon: {
+				id: "ftbquests:custom_icon"
+			}
+			id: "25EBEF60FD4DF6C6"
+			rewards: [{
+				id: "519B5512B62D45FA"
+				item: {
+					count: 1
+					id: "farmersdelight:honey_cookie"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "7F544E5A3A25A376"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: -5.0d
+		}
+	]
+}

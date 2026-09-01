@@ -13,13 +13,14 @@ This is an **unofficial, fan-made community port** created independently. All cr
 
 ---
 
-### 🛠️ What needs work:
+### 🛠️ Progress & Status:
+- [x] Camera and animation fine-tuning (Fovea distortion removed, ParCool FPV roll disabled, ShoulderSurfing lag fixed)
+- [x] Fix Lost Cities spawning (`selectedProfile = "default"` in lostcities-server.toml)
+- [x] Resolved duplicate and conflicting mod collisions (TacZ r6 selected, duplicate Sodium Extra removed, Spore removed)
+- [x] Griefing & explosion balancing (Undead Mobs bomber explosion balanced, hunter door break fixed)
 - [ ] Config balancing for apocalypse horde spawns
-- [ ] Camera and animation fine-tuning
 - [ ] Custom quest & loot table adaptations
-- [ ] Server / LAN connection stabilization
-- [ ] Fix broken mod interactions & visual quirks
-- [ ] Fix To spawn citys 
+- [ ] Server / LAN connection stabilization 
   
 
 ---

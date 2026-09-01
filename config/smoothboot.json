@@ -1,0 +1,14 @@
+{
+  "threadCount": {
+    "bootstrap": 1,
+    "main": 6
+  },
+  "threadPriority": {
+    "game": 8,
+    "bootstrap": 1,
+    "main": 3,
+    "io": 2,
+    "integratedServer": 7,
+    "modLoading": 2
+  }
+}

@@ -1,0 +1,992 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cannons"
+	group: "06797646CDBF2AAC"
+	icon: {
+		id: "createbigcannons:ap_shell"
+	}
+	id: "2A0EC9BA156653D3"
+	images: [
+		{
+			alpha: 128
+			height: 26.0d
+			id: "34736E1E52AC99AC"
+			image: "deceasedcraft:textures/custom/equipment/equipment_gap.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			height: 3.0d
+			id: "56DF8D5AA2C5C3E4"
+			image: "deceasedcraft:textures/custom/headers/header_cannons_bigcannons.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: -1.5d
+			y: -4.0d
+		}
+		{
+			height: 2.0d
+			id: "42E197EA1F236A97"
+			image: "deceasedcraft:textures/custom/headers/header_autocannons.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			height: 2.0d
+			id: "0ACB5F12EA1949B9"
+			image: "deceasedcraft:textures/custom/headers/header_artillery.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			height: 3.0d
+			id: "365C9E1BF7501BC0"
+			image: "deceasedcraft:textures/custom/headers/header_cannons_radars.png"
+			rotation: 0.0d
+			width: 12.0d
+			x: -1.5d
+			y: 15.0d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "788BF560EB725228"
+			rewards: [{
+				count: 7
+				id: "4608319343C363D2"
+				item: {
+					count: 1
+					id: "createbigcannons:casting_sand"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "24C19D82AFF81C1B"
+				item: { count: 1, id: "createbigcannons:casting_sand" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "2F977E2CA6E43B73"
+			rewards: [{
+				id: "17DA50252E878382"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "2378F125FF839531"
+				item: { count: 1, id: "createbigcannons:autocannon_barrel_cast_mould" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			id: "4A121FFE30494C6D"
+			rewards: [{
+				count: 32
+				id: "51AB043F29511FBF"
+				item: {
+					count: 1
+					id: "minecraft:oak_log"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "2E83EFA3B554D36C"
+				item: { count: 1, id: "create:mechanical_saw" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			id: "216523AF1B4B35EF"
+			rewards: [{
+				count: 4
+				id: "74BA945101AA2BE9"
+				item: {
+					count: 1
+					id: "create:piston_extension_pole"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "642F9C0BEE06EE92"
+				item: { count: 1, id: "createbigcannons:cannon_builder" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "366A8D6F395A9920"
+			rewards: [{
+				id: "07A9FF6E6B43BD3B"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5EEB8776A1C0D427"
+				item: { count: 1, id: "createbigcannons:cannon_end_cast_mould" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "4E2A040010062B5A"
+			rewards: [{
+				id: "1DF0935C7BB7E40F"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "26CF53A3DA45E69B"
+				item: { count: 1, id: "createbigcannons:sliding_breech_cast_mould" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "3C7414863779BB0E"
+			rewards: [{
+				id: "7BE206B89287C5D2"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5087B9B96C8DE9E1"
+				item: { count: 1, id: "createbigcannons:screw_breech_cast_mould" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "41FBEC77574DF09D"
+			rewards: [{
+				id: "6DDD4FD7B4242B10"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "237B1792364B3EB6"
+				item: { count: 1, id: "createbigcannons:autocannon_recoil_spring_cast_mould" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "4C4CFED96074B324"
+			rewards: [{
+				id: "0D1E162719C58A02"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1E17EDB16DD1B591"
+				item: { count: 1, id: "createbigcannons:autocannon_breech_cast_mould" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "41054C7E61253D9A"
+			rewards: [{
+				id: "6CDEC7162B66043D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "43A21E3FC5C7F33A"
+				item: { count: 1, id: "createbigcannons:very_small_cast_mould" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "37DA5F684FAD0FAE"
+			rewards: [{
+				id: "315C0B58FFA57493"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1D04AAC0187F4893"
+				item: { count: 1, id: "createbigcannons:small_cast_mould" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "6A7D5EE3D5C9D9A3"
+			rewards: [{
+				id: "31F2A36B2CA602B6"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "2BA47C5718AD9D72"
+				item: { count: 1, id: "createbigcannons:medium_cast_mould" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "5D1B89A316C46029"
+			rewards: [{
+				id: "350A49C708F00EA4"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "789C6AB519F87D20"
+				item: { count: 1, id: "createbigcannons:large_cast_mould" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A121FFE30494C6D"]
+			id: "6552E9CE644036AD"
+			rewards: [{
+				id: "10AE6707349726FB"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "5DACB9BB8FE3A6ED"
+				item: { count: 1, id: "createbigcannons:very_large_cast_mould" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			id: "36E9FDFDB0144213"
+			rewards: [{
+				count: 4
+				id: "16CE84C3613AD179"
+				item: {
+					count: 1
+					id: "createbigcannons:cast_iron_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1FEFC010FD3F6E78"
+				item: { count: 1, id: "createbigcannons:molten_cast_iron_bucket" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			id: "675E657C8C253A44"
+			rewards: [{
+				count: 4
+				id: "1AF048D56E2AC80F"
+				item: {
+					count: 1
+					id: "immersiveengineering:ingot_steel"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "40BEE59C10E68952"
+				item: { count: 1, id: "createbigcannons:molten_steel_bucket" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			id: "5C6EC09A4B92A2E4"
+			rewards: [{
+				count: 4
+				id: "64A9EF19F0F721B8"
+				item: {
+					count: 1
+					id: "createbigcannons:nethersteel_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1B9A44AFAF9A1DDD"
+				item: { count: 1, id: "createbigcannons:molten_nethersteel_bucket" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2374E68577D0CE1F"
+				"0DE23F700E5900A2"
+			]
+			id: "2FDB6EEC3F201C14"
+			rewards: [{
+				count: 4
+				id: "7C544BD198290D97"
+				item: {
+					count: 1
+					id: "create:piston_extension_pole"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "6B0F88FD5EB0B26D"
+				item: { count: 1, id: "createbigcannons:cannon_drill" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"672FB4591DEB112F"
+				"6F906F4BEEFAB985"
+			]
+			id: "725CC484F9A961CD"
+			rewards: [{
+				count: 3
+				id: "37AECD8DC167DC47"
+				item: {
+					count: 1
+					id: "minecraft:iron_bars"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "365F484AF313B70D"
+				item: { count: 1, id: "create:encased_fan" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["725CC484F9A961CD"]
+			id: "07576BB2EA8223A7"
+			rewards: [
+				{
+					id: "783304D8C8CA74F2"
+					item: {
+						count: 1
+						id: "minecraft:lever"
+					}
+					type: "item"
+				}
+				{
+					id: "068C34EBD725338F"
+					item: {
+						count: 1
+						id: "minecraft:oak_button"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5C235DBFF786A61A"
+				item: { count: 1, id: "createbigcannons:cannon_mount" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 10.5d
+		}
+		{
+			id: "4A3382D07A1402B0"
+			rewards: [{
+				count: 4
+				id: "2CF7F18B68A74234"
+				item: {
+					count: 1
+					id: "minecraft:stick"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "27A398E112C7FFDD"
+					item: { count: 1, id: "createbigcannons:ram_head" }
+					type: "item"
+				}
+				{
+					id: "43C3BD2D7E1D5C10"
+					item: { count: 1, id: "createbigcannons:worm_head" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4A3382D07A1402B0"]
+			id: "0443748A6972D6DF"
+			rewards: [{
+				id: "28EEE3AACDDDEBE0"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "63B12B1A57AE9BE3"
+					item: { count: 1, id: "createbigcannons:ram_rod" }
+					type: "item"
+				}
+				{
+					id: "7918C135873AF0DD"
+					item: { count: 1, id: "createbigcannons:worm" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 10.5d
+		}
+		{
+			id: "51AEA7B62735DC60"
+			rewards: [{
+				count: 3
+				id: "45C2A5E99C0F622D"
+				item: {
+					count: 1
+					id: "createbigcannons:powder_charge"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "580215AEB78F968D"
+				item: { count: 1, id: "createbigcannons:powder_charge" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 13.5d
+		}
+		{
+			id: "3C2174F8C94382A8"
+			rewards: [{
+				count: 3
+				id: "0365D113D67040B4"
+				item: {
+					count: 1
+					id: "createbigcannons:solid_shot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D6827B44F22DDD1"
+				item: { count: 1, id: "createbigcannons:solid_shot" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"07576BB2EA8223A7"
+				"51AEA7B62735DC60"
+				"3C2174F8C94382A8"
+				"0443748A6972D6DF"
+				"41C70D4A9DCC5970"
+			]
+			dependency_requirement: "one_completed"
+			id: "5B3399DAD484B6EE"
+			rewards: [{
+				id: "3D63E01C77350F3F"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "534838DAA7A12E16"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"07576BB2EA8223A7"
+				"34C11B97D09A2E87"
+			]
+			id: "66F1477D7C2F3313"
+			rewards: [
+				{
+					count: 16
+					id: "60FD0AE4AC5CC92F"
+					item: {
+						count: 1
+						id: "createbigcannons:ap_autocannon_round"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "45BCCD27A15661F8"
+					item: {
+						count: 1
+						id: "createbigcannons:flak_autocannon_round"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5044A17F9979C4B6"
+				item: { count: 1, id: "createbigcannons:autocannon_ammo_container" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 12.0d
+		}
+		{
+			id: "06AC427458A7FDAD"
+			rewards: [{
+				count: 3
+				id: "147E2EBB61227651"
+				item: {
+					count: 1
+					id: "createbigcannons:autocannon_cartridge_sheet"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3F00B1AD4537BA5A"
+				item: { count: 1, id: "createbigcannons:autocannon_cartridge_sheet" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["06AC427458A7FDAD"]
+			id: "3F2D00951DA6BF51"
+			rewards: [{
+				count: 3
+				id: "71653AB8BD12BA8A"
+				item: {
+					count: 1
+					id: "createbigcannons:empty_autocannon_cartridge"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "46C3CB9F7909812A"
+				item: { count: 1, id: "createbigcannons:empty_autocannon_cartridge" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3F2D00951DA6BF51"]
+			id: "2802721E3921A175"
+			rewards: [{
+				count: 3
+				id: "7F4E2285103FC5A0"
+				item: {
+					count: 1
+					id: "createbigcannons:filled_autocannon_cartridge"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2E23744DDB30293B"
+				item: { count: 1, id: "createbigcannons:filled_autocannon_cartridge" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 12.0d
+		}
+		{
+			id: "20CAAF3E68E865AA"
+			rewards: [{
+				count: 4
+				id: "54FD6253F06908F4"
+				item: {
+					count: 1
+					id: "createbigcannons:tracer_tip"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2EEF184F1BB19497"
+				item: { count: 1, id: "createbigcannons:ap_autocannon_round" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 11.0d
+		}
+		{
+			id: "5931974379664B3D"
+			rewards: [{
+				count: 4
+				id: "439FDD7AAD413967"
+				item: {
+					count: 1
+					id: "createbigcannons:tracer_tip"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4DB267243B5CA0A6"
+				item: { count: 1, id: "createbigcannons:flak_autocannon_round" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 13.0d
+		}
+		{
+			dependencies: [
+				"2802721E3921A175"
+				"20CAAF3E68E865AA"
+				"5931974379664B3D"
+			]
+			dependency_requirement: "one_completed"
+			id: "34C11B97D09A2E87"
+			rewards: [{
+				id: "6D3FA98EBD1ED185"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "608C4632DAE37174"
+				item: { count: 1, id: "createbigcannons:autocannon_cartridge" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4A3382D07A1402B0"]
+			id: "41C70D4A9DCC5970"
+			rewards: [{
+				count: 4
+				id: "6280468BC540E152"
+				item: {
+					count: 1
+					id: "create:piston_extension_pole"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "18F159223E94C41F"
+				item: { count: 1, id: "createbigcannons:cannon_loader" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["2FDB6EEC3F201C14"]
+			id: "672FB4591DEB112F"
+			rewards: [{
+				id: "22B20F50B2BC6F59"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "598FE98C1A282A3C"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			id: "2374E68577D0CE1F"
+			rewards: [{
+				count: 4
+				id: "62E8CAF8F7E73052"
+				item: {
+					count: 1
+					id: "create:fluid_pipe"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2F57A28B564433DA"
+				item: { count: 1, id: "create:mechanical_pump" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "6F906F4BEEFAB985"
+			rewards: [{
+				id: "1D1A50D29B373263"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3D101B3EEEFB6D00"
+				item: { count: 1, id: "minecraft:lava_bucket" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "63804E791ECC4DE3"
+			rewards: [{
+				count: 8
+				id: "6059C5734FCBC673"
+				item: {
+					count: 1
+					id: "create:shaft"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "7D181AEE05486D4E"
+				item: { count: 1, id: "create_radar:radar_bearing" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 17.25d
+		}
+		{
+			dependencies: ["63804E791ECC4DE3"]
+			id: "27F027AF952DCC96"
+			rewards: [{
+				id: "520069F537441092"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "036A1537DC10A77C"
+				item: { count: 1, id: "create_radar:radar_receiver_block" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 19.5d
+		}
+		{
+			dependencies: ["27F027AF952DCC96"]
+			id: "50D3B74F76954D50"
+			rewards: [{
+				count: 3
+				id: "59AB9397D41466A6"
+				item: {
+					count: 1
+					id: "create_radar:radar_plate_block"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "18D8488464379A45"
+				item: { count: 1, id: "create_radar:radar_plate_block" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 21.0d
+		}
+		{
+			dependencies: ["27F027AF952DCC96"]
+			id: "5018ED0C3CB31A9C"
+			rewards: [{
+				count: 3
+				id: "3EA8EBA0CB6D08FA"
+				item: {
+					count: 1
+					id: "create_radar:radar_dish_block"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "1B7C84A60F741F91"
+				item: { count: 1, id: "create_radar:radar_dish_block" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 21.0d
+		}
+		{
+			dependencies: ["27F027AF952DCC96"]
+			id: "7F2AD686E6A6A45A"
+			rewards: [{
+				id: "379863C109A52E0C"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "0EE7929D61A69B10"
+				item: { count: 1, id: "create_radar:data_link" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["7F2AD686E6A6A45A"]
+			id: "3498BFDDB0438A27"
+			rewards: [{
+				count: 3
+				id: "0727F592F16B3AD9"
+				item: {
+					count: 1
+					id: "create_radar:monitor"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "20B2D6716B60F603"
+				item: { count: 1, id: "create_radar:monitor" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 24.75d
+		}
+		{
+			dependencies: [
+				"7F2AD686E6A6A45A"
+				"3498BFDDB0438A27"
+			]
+			id: "5819420DDB15608B"
+			rewards: [{
+				id: "5A3F33B980EFE91A"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "7F908A5C8B4F1205"
+				item: { count: 1, id: "create_radar:auto_yaw_controller" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 25.5d
+		}
+		{
+			dependencies: [
+				"7F2AD686E6A6A45A"
+				"3498BFDDB0438A27"
+			]
+			id: "6B1DA4F03AA4E31B"
+			rewards: [{
+				id: "534CD47E9C737A9F"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "00773E592378A3E0"
+				item: { count: 1, id: "create_radar:auto_pitch_controller" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 25.5d
+		}
+		{
+			dependencies: ["788BF560EB725228"]
+			id: "0DE23F700E5900A2"
+			rewards: [
+				{
+					id: "72665E2CD6CADAB0"
+					item: {
+						count: 1
+						id: "create:gantry_carriage"
+					}
+					type: "item"
+				}
+				{
+					id: "4F0CDEBC591CF26B"
+					item: {
+						count: 1
+						id: "create:gantry_shaft"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "764238B088F1AA6D"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+	]
+}

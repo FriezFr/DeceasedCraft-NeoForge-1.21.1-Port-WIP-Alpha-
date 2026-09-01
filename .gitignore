@@ -1,0 +1,61 @@
+# Minecraft World Saves & Region Chunks
+saves/
+ESM/
+
+# Logs, Dumps & Crash Reports
+logs/
+crash-reports/
+hs_err_pid*.log
+*.log
+*.log.gz
+all_configs.txt
+all_mods.txt
+dc_configs.txt
+mod_sizes.txt
+
+# Caches & Temporary Files
+.cache/
+cache/
+.mixin.out/
+local/
+particular_cache/
+lightspeed-cache/
+dynamic-data-pack-cache/
+dynamic-resource-pack-cache/
+temp_jar_extract/
+extracted_palettes/
+downloads/
+controllable_natives/
+META-INF/
+.vscode/
+.curseclient
+*.tmp
+*.bak
+*.bak*
+*.disabled
+
+# Map & Waypoint Data
+xaero/
+XaeroWaypoints_BACKUP*
+screenshots/
+
+# Duplicate & Backup Folders
+DeceasedCraft/
+disabled_mods/
+config_backup*/
+
+# Client-specific Settings & History
+options.txt
+options.txt.*
+optionsof.txt
+servers.dat
+usercache.json
+usernamecache.json
+user-prefs.json
+command_history.txt
+fancymenu_data/cache/
+
+# Large mod JARs (>100MB strictly blocked by GitHub)
+# Launchers install mods automatically from minecraftinstance.json
+*.jar
+!mods/DeceasedCraft-*.jar

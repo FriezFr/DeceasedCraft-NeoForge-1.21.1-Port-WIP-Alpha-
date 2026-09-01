@@ -1,0 +1,938 @@
+﻿{
+	autofocus_id: "44FC50E18E90F2C8"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "guides"
+	group: "410F2D717CE3690A"
+	icon: {
+		id: "patchouli:guide_book"
+	}
+	id: "094F32D04EFC8577"
+	images: [
+		{
+			height: 20.0d
+			id: "4EA9C0AEFA44F04A"
+			image: "deceasedcraft:textures/custom/headers/header_worldinformation.png"
+			rotation: 0.0d
+			width: 40.0d
+			x: -3.5d
+			y: -16.0d
+		}
+		{
+			height: 8.0d
+			id: "20E5CB7B35C80C14"
+			image: "deceasedcraft:textures/custom/frames/wood_frame/wood_frame_full.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.0d
+			x: -16.5d
+			y: 0.0d
+		}
+		{
+			height: 8.0d
+			id: "565B190F62710BB0"
+			image: "deceasedcraft:textures/custom/frames/iron_frame/iron_frame_full.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.0d
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			height: 8.0d
+			id: "7383C7068705BE07"
+			image: "deceasedcraft:textures/custom/frames/steel_frame/steel_frame_full.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.0d
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			height: 8.0d
+			id: "1A7AC4BE54FB4F78"
+			image: "deceasedcraft:textures/custom/frames/netherite_frame/netherite_frame_full.png"
+			order: 1
+			rotation: 0.0d
+			width: 8.0d
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			height: 2.0d
+			id: "7D000FF773E7A1EB"
+			image: "deceasedcraft:textures/custom/bosses/bosses_t1.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: -16.5d
+			y: -4.0d
+		}
+		{
+			height: 2.0d
+			id: "35B2BBF40E764A8B"
+			image: "deceasedcraft:textures/custom/bosses/bosses_t2.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: -7.5d
+			y: -4.0d
+		}
+		{
+			height: 2.0d
+			id: "07EA24B3AB9A5703"
+			image: "deceasedcraft:textures/custom/bosses/bosses_t3.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			height: 2.0d
+			id: "7B44899BFB4D96F1"
+			image: "deceasedcraft:textures/custom/bosses/bosses_t4.png"
+			order: 1
+			rotation: 0.0d
+			width: 2.0d
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			height: 8.0d
+			id: "2452AC6EA14E0696"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: 90.0d
+			width: 8.0d
+			x: -23.0d
+			y: -3.0d
+		}
+		{
+			height: 8.0d
+			id: "36D2611ABD4F9DCF"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: -23.0d
+			y: 3.5d
+		}
+		{
+			height: 8.0d
+			id: "4AC1551F0E21F71F"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 180.0d
+			width: 8.0d
+			x: -16.5d
+			y: -3.0d
+		}
+		{
+			height: 8.0d
+			id: "0BBB903451B63C6D"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 180.0d
+			width: 8.0d
+			x: -10.0d
+			y: -3.0d
+		}
+		{
+			height: 8.0d
+			id: "49434281A7B47A90"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 180.0d
+			width: 8.0d
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			height: 8.0d
+			id: "22306A6DD07307FD"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 180.0d
+			width: 8.0d
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			height: 8.0d
+			id: "1D744C827B3D5B0D"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: 180.0d
+			width: 8.0d
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			height: 8.0d
+			id: "0DD8191C0966F419"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 180.0d
+			width: 8.0d
+			x: 9.0d
+			y: -3.0d
+		}
+		{
+			height: 8.0d
+			id: "1CF2F4825BD9C389"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: -16.5d
+			y: 3.5d
+		}
+		{
+			height: 8.0d
+			id: "5EA5241703B80550"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: -10.0d
+			y: 3.5d
+		}
+		{
+			height: 8.0d
+			id: "127F2BEA2C7BFD35"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			height: 8.0d
+			id: "3ADE13E538EA9F49"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			height: 8.0d
+			id: "46383604D9E9D645"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 9.5d
+			y: 3.5d
+		}
+		{
+			height: 8.0d
+			id: "39B7F4904252A3AD"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: -90.0d
+			width: 8.0d
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			height: 5.0d
+			id: "2B4E8917CF3154AD"
+			image: "deceasedcraft:textures/custom/headers/header_chapter0.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: -4.0d
+			y: -7.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["44FC50E18E90F2C8"]
+			dependency_requirement: "one_started"
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "7AE195FFCA7345BE"
+			rewards: [{
+				id: "69B8DD8F8109487A"
+				item: {
+					count: 1
+					id: "minecraft:leather_boots"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "37EF73974FAE0FC0"
+				type: "checkmark"
+			}]
+			x: -22.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["555A5F8ABCADB467"]
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
+			id: "71B16B68BEBC0A3C"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "0D59E3ACE6434330"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "68FEDDF8697BE545"
+					item: { count: 1, id: "naturescompass:naturescompass" }
+					type: "item"
+				}
+				{
+					id: "1AE5C14D6451B361"
+					type: "checkmark"
+				}
+			]
+			x: -12.0d
+			y: -1.5d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "44FC50E18E90F2C8"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "7C0D2E7F8E7389CC"
+				item: {
+					components: {
+						"ftbquests:missing_item": "chovys_apocalypse_mod:baseball_bat"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "7757AA674A7668AD"
+				type: "checkmark"
+			}]
+			x: -24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44FC50E18E90F2C8"]
+			id: "7AFF562B41079294"
+			rewards: [{
+				id: "2E9D83E3B66B17B0"
+				item: {
+					count: 1
+					id: "minecraft:leather_leggings"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "1297133D6B28CC36"
+				type: "checkmark"
+			}]
+			x: -24.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["10D785793C2FA203"]
+			id: "383BC8B7DAB18413"
+			rewards: [{
+				id: "63D9A9336FC73C3A"
+				item: {
+					count: 1
+					id: "minecraft:golden_apple"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "36CE9AE72663B13C"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
+			x: -16.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6CABAD3E7E688037"]
+			icon: {
+				id: "patchouli:guide_book"
+			}
+			id: "06C9A5C4349B3C54"
+			rewards: [{
+				id: "140B2949E942D465"
+				item: {
+					count: 1
+					id: "patchouli:guide_book"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4D2210D66D2F7E89"
+					type: "checkmark"
+				}
+				{
+					id: "5952D25A4B537231"
+					item: { count: 1, id: "animal_pen:animal_pen_oak" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["44FC50E18E90F2C8"]
+			icon: {
+				id: "ftbquests:custom_icon"
+			}
+			id: "0C3E338DD89AFFCB"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "4A4329C544B8C910"
+				item: {
+					count: 1
+					id: "minecraft:leather_chestplate"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "6D96B8A83F48C663"
+				type: "checkmark"
+			}]
+			x: -22.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["10D785793C2FA203"]
+			id: "66D6AAD0AD3C3E4E"
+			rewards: [{
+				id: "55C7A53F91284B76"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:apple_juice"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "4F0DFD45BBC3E3A0"
+				type: "checkmark"
+			}]
+			x: -15.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["44FC50E18E90F2C8"]
+			id: "5DAAB3F14DA316B6"
+			rewards: [{
+				id: "0F581F4C0740AD43"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:bandage"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "14079B29DE3B8F84"
+				type: "checkmark"
+			}]
+			x: -21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10D785793C2FA203"]
+			id: "327F004A36CB8DE4"
+			rewards: [{
+				id: "703E333AB6C6CD32"
+				item: {
+					components: {
+						"ftbquests:missing_item": "chovys_apocalypse_mod:porpsi"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1E7621A3640058A5"
+				item: { count: 1, id: "legendarysurvivaloverhaul:canteen" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5DAAB3F14DA316B6"]
+			id: "10D785793C2FA203"
+			rewards: [{
+				id: "39E4ABF0431CA489"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "1F39A03C90D31FFD"
+				type: "checkmark"
+			}]
+			x: -16.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10D785793C2FA203"]
+			id: "7B16A2768209D41F"
+			rewards: [{
+				id: "43001E49A68DE334"
+				item: {
+					count: 1
+					id: "legendarysurvivaloverhaul:bandage"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "78A821B21EA93142"
+				type: "checkmark"
+			}]
+			x: -18.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["10D785793C2FA203"]
+			id: "2BF9B1D726332ED2"
+			rewards: [{
+				id: "2162E5BCCE333C19"
+				item: {
+					components: {
+						"ftbquests:missing_item": "bakery:vegetable_sandwich"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "092A71DE985EB4F4"
+				type: "checkmark"
+			}]
+			x: -15.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["10D785793C2FA203"]
+			id: "555A5F8ABCADB467"
+			rewards: [
+				{
+					id: "08EBDA0DC6572F7D"
+					item: {
+						count: 1
+						id: "legendarysurvivaloverhaul:cold_string"
+					}
+					type: "item"
+				}
+				{
+					id: "403AF24243B36EE0"
+					item: {
+						count: 1
+						id: "legendarysurvivaloverhaul:warm_string"
+					}
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "3FEC59A13221BAD0"
+				type: "checkmark"
+			}]
+			x: -12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44FC50E18E90F2C8"]
+			id: "2FC6350D01CD4306"
+			rewards: [{
+				id: "5D5A314DB762DA61"
+				item: {
+					count: 1
+					id: "minecraft:leather_helmet"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "77118A63CCE0033C"
+				item: { count: 1, id: "deceasedcraft:survivor_radar" }
+				type: "item"
+			}]
+			x: -24.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["555A5F8ABCADB467"]
+			id: "66746F00D5B3B083"
+			rewards: [{
+				count: 16
+				id: "57DE466F73A9C704"
+				item: {
+					count: 1
+					id: "createdieselgenerators:asphalt_block"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "706F6A26E13E4013"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66746F00D5B3B083"]
+			id: "13C980AC9ADE156A"
+			rewards: [{
+				count: 2
+				id: "0562A38735970AA8"
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "748FEE22D46B9B5C"
+					type: "checkmark"
+				}
+				{
+					id: "3E21E8EEF5A49891"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			x: -8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["66746F00D5B3B083"]
+			icon: {
+				id: "tacz:modern_kinetic_gun"
+			}
+			id: "67EC45976CBC4DE2"
+			rewards: [{
+				id: "666186DE2075BABA"
+				item: {
+					count: 1
+					id: "deceasedcraft:attachment_assembly_parts"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "3ACDBC18FE7DADD8"
+					type: "checkmark"
+				}
+				{
+					id: "05874F26ACEA6486"
+					item: { count: 1, id: "deceasedcraft:attachment_assembly_parts" }
+					type: "item"
+				}
+			]
+			x: -8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["66746F00D5B3B083"]
+			id: "6CABAD3E7E688037"
+			rewards: [{
+				id: "0F6D16648675E316"
+				item: {
+					count: 1
+					id: "minecraft:iron_pickaxe"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "2804E9551B3D9535"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A146865E67E25E5"]
+			id: "6E0FF2891AB63C26"
+			rewards: [{
+				count: 2
+				id: "606AC33AB79BCD59"
+				item: {
+					count: 1
+					id: "immersiveengineering:ingot_steel"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "100269BBF0702F2B"
+					item: { count: 1, id: "immersiveengineering:ingot_steel" }
+					type: "item"
+				}
+				{
+					id: "27BD8ED704D72DF2"
+					type: "checkmark"
+				}
+			]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["66746F00D5B3B083"]
+			id: "24EAA9D696F709DF"
+			rewards: [{
+				id: "221B3DAFED2329FE"
+				item: {
+					count: 1
+					id: "deceasedcraft:basic_armor_component"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "4EDE4ABB3BF50B66"
+					item: { count: 1, id: "deceasedcraft:basic_armor_component" }
+					type: "item"
+				}
+				{
+					id: "7D4942D98FF7CE30"
+					type: "checkmark"
+				}
+			]
+			x: -6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6CABAD3E7E688037"]
+			id: "0CCEA5882742A9C6"
+			rewards: [{
+				id: "2ACB0C0E5291A7A3"
+				item: {
+					count: 1
+					id: "immersiveengineering:thermoelectric_generator"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5C34161F83E26BF8"
+					type: "checkmark"
+				}
+				{
+					id: "38AFF40F79F41E30"
+					item: { count: 1, id: "immersiveengineering:thermoelectric_generator" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6CABAD3E7E688037"]
+			id: "327DCCF990D79615"
+			rewards: [{
+				id: "464E11A531C31A5D"
+				item: {
+					count: 1
+					id: "refinedstorage:storage_housing"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "05AC70C87B8EF1AE"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["66746F00D5B3B083"]
+			id: "368164897D8F8317"
+			rewards: [{
+				id: "7DB0E57F4DB304E3"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4AF4E9EFFFF725F2"
+				type: "checkmark"
+			}]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6CABAD3E7E688037"]
+			id: "6A146865E67E25E5"
+			rewards: [{
+				id: "237ADFF39A9FF258"
+				type: "xp"
+				xp: 800
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "3072FDBC889C7176"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A146865E67E25E5"]
+			id: "2956A4CD34013B68"
+			rewards: [{
+				id: "66FD409BAD982B12"
+				item: {
+					count: 1
+					id: "deceasedcraft:intermediate_armor_component"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "38CAABF7D4C7E906"
+					item: { count: 1, id: "deceasedcraft:intermediate_armor_component" }
+					type: "item"
+				}
+				{
+					id: "73D18EEA71BE54D5"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6CABAD3E7E688037"]
+			id: "3EC012E8A0650D03"
+			rewards: [{
+				id: "435548805532A657"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "7774CB5B985924B0"
+					type: "checkmark"
+				}
+				{
+					id: "31098E70ACC52182"
+					item: { count: 1, id: "immersiveengineering:blastbrick" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6A146865E67E25E5"]
+			icon: {
+				id: "simpleplanes:cargo_plane"
+			}
+			id: "050A0CE913E4B6E9"
+			rewards: [
+				{
+					id: "492F37B8742DA24A"
+					item: {
+						count: 1
+						id: "immersive_aircraft:engine"
+					}
+					type: "item"
+				}
+				{
+					id: "1B81B9142028BB96"
+					item: {
+						count: 1
+						id: "createdieselgenerators:large_diesel_engine"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6CA57C8AFC8B5A33"
+					item: { count: 1, id: "immersive_aircraft:engine" }
+					type: "item"
+				}
+				{
+					id: "1D492CA2EA78FCB7"
+					item: { count: 1, id: "createdieselgenerators:diesel_engine" }
+					type: "item"
+				}
+				{
+					id: "7DDA0ADD778007E9"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6A146865E67E25E5"]
+			id: "7DE87BB444F53C03"
+			rewards: [{
+				id: "30BD99ACF0E5D34C"
+				item: {
+					count: 1
+					id: "minecraft:poisonous_potato"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "4A968881AA46B2C5"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7DE87BB444F53C03"]
+			id: "6F11CF9A0CE70DFD"
+			rewards: [{
+				id: "7A4ABFFC08BED106"
+				item: {
+					components: {
+						"ftbquests:missing_item": "bakery:apple_pie"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "0C56245E47AF6C8F"
+				type: "checkmark"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+}

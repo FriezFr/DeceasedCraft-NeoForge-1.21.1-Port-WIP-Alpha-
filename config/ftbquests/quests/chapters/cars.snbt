@@ -1,0 +1,256 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cars"
+	group: "0D77BDD69DA6720E"
+	id: "7CA77626171BE5D2"
+	images: [
+		{
+			height: 5.0d
+			id: "2BB6260C49834FC1"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			id: "0B1DCCD28C08C312"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: -90.0d
+			width: 5.0d
+			x: 6.0d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			id: "1E1B2C1363C13190"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: 180.0d
+			width: 5.0d
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			height: 5.0d
+			id: "0CEFFC2FC2900C49"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			rotation: 90.0d
+			width: 5.0d
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			height: 4.0d
+			id: "0AECC6D36B8C9749"
+			image: "deceasedcraft:textures/header_transportation_cars.png"
+			rotation: 0.0d
+			width: 16.0d
+			x: 4.0d
+			y: 1.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1FCD911533D06BBF"
+			tasks: [{
+				id: "1A234A5E0CBB73DD"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["5ED9F0C2C843DA59"]
+			id: "6C072955211F6D7F"
+			rewards: [{
+				count: 2
+				id: "11A340FFFF2E2C9F"
+				item: {
+					components: {
+						"ftbquests:missing_item": "dragnvehicles:wheel"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5C07535669CE41DB"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5ED9F0C2C843DA59"]
+			id: "5F6794B1D9C9B0DF"
+			rewards: [{
+				count: 8
+				id: "3F09E6039E1C8CAC"
+				item: {
+					count: 1
+					id: "immersiveengineering:plate_aluminum"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3B163847F8684C4C"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"6C072955211F6D7F"
+				"5F6794B1D9C9B0DF"
+				"5DBC7A88EDDA76EF"
+				"1FCD911533D06BBF"
+				"5ED9F0C2C843DA59"
+				"22D5795A66541116"
+			]
+			id: "1BDF13CCEB0D4DC2"
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "7D03A9616176D067"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			id: "22D5795A66541116"
+			tasks: [{
+				id: "0341CF79CE5E8F40"
+				item: { count: 1, id: "immersiveengineering:metal_barrel" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			id: "5DBC7A88EDDA76EF"
+			tasks: [{
+				id: "14A6FBD0C881237A"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 6.0d
+		}
+		{
+			id: "5ED9F0C2C843DA59"
+			rewards: [{
+				id: "3D5D3597AD7E53FC"
+				item: {
+					count: 1
+					id: "create:mechanical_crafter"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 2.0d
+			tasks: [{
+				id: "128945E3A1A9E1C5"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1FCD911533D06BBF"]
+			id: "24DB91EFC9293F1E"
+			rewards: [{
+				id: "21F0D51315C4FD4F"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "52E8189236ECCBA9"
+				item: { components: { "ftbquests:missing_item": "refueled:gas_station" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["1FCD911533D06BBF"]
+			id: "479E56D6A9A0ABFB"
+			rewards: [{
+				id: "16009CAD3BF39CDD"
+				item: {
+					components: {
+						"ftbquests:missing_item": "refueled:canister"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "54EFCA29251D0F1D"
+				item: { components: { "ftbquests:missing_item": "refueled:canister" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 11.0d
+		}
+		{
+			id: "25B3288777FD6E27"
+			rewards: [{
+				id: "4051E72854F3877D"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0DFC234C3D1203B8"
+				item: { components: { "ftbquests:missing_item": "refueled:battery" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 9.0d
+		}
+		{
+			id: "7D2C01E68CD4EFDA"
+			rewards: [
+				{
+					id: "335A4104676D0DAE"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "1F1BCD03D436F3C4"
+					item: {
+						count: 1
+						id: "immersiveengineering:ingot_steel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0F15C3DCA1E17560"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+	]
+}

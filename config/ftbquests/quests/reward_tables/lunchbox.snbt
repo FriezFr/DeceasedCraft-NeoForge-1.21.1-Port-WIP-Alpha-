@@ -1,0 +1,99 @@
+﻿{
+	id: "2B77E86C122A3591"
+	loot_size: 2
+	order_index: 0
+	rewards: [
+		{
+			id: "394D147E55D896A2"
+			item: {
+				components: {
+					"ftbquests:missing_item": "chovys_apocalypse_mod:orange_juice"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			random_bonus: 3
+			weight: 20.0f
+		}
+		{
+			id: "69F45C9739C16056"
+			item: {
+				components: {
+					"ftbquests:missing_item": "chovys_apocalypse_mod:grape_juice"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			random_bonus: 3
+			weight: 20.0f
+		}
+		{
+			id: "7B4B8DDD1B1E3BF7"
+			item: {
+				components: {
+					"ftbquests:missing_item": "chovys_apocalypse_mod:apple_juice"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			random_bonus: 3
+			weight: 20.0f
+		}
+		{
+			id: "4771796E163FF30E"
+			item: {
+				components: {
+					"ftbquests:missing_item": "chovys_apocalypse_mod:peach_juice"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			weight: 20.0f
+		}
+		{
+			id: "3ECCBF78E254EB3C"
+			item: {
+				count: 1
+				id: "farmersdelight:sweet_berry_cookie"
+			}
+			random_bonus: 3
+			weight: 30.0f
+		}
+		{
+			id: "2453FCE1A4075242"
+			item: {
+				count: 1
+				id: "farmersdelight:honey_cookie"
+			}
+			random_bonus: 3
+			weight: 30.0f
+		}
+		{
+			id: "239207C3F8AB4095"
+			item: {
+				count: 1
+				id: "legendarysurvivaloverhaul:purified_water_bottle"
+			}
+			random_bonus: 5
+			weight: 60.0f
+		}
+		{
+			id: "6F0ACEB3F625FA59"
+			item: {
+				count: 1
+				id: "farmersdelight:chicken_sandwich"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "209E7C19FBE26DB0"
+			item: {
+				count: 1
+				id: "farmersdelight:bacon_sandwich"
+			}
+			weight: 10.0f
+		}
+		{ id: "0DA2573525C18629", item: { count: 1, id: "minecraft:golden_apple" } }
+	]
+	use_title: true
+}

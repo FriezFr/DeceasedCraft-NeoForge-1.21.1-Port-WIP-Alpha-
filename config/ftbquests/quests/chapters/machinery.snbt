@@ -1,0 +1,799 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "machinery"
+	group: "06797646CDBF2AAC"
+	id: "1B7E170768E21867"
+	images: [ ]
+	order_index: 6
+	quest_links: [
+		{
+			id: "00166D9D5D8A1E4D"
+			linked_quest: "2FC4D860C8175089"
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			id: "1197D90DA0F98E42"
+			linked_quest: "2B210294E5EEA1D9"
+			x: 25.5d
+			y: -12.0d
+		}
+	]
+	quests: [
+		{
+			dependencies: ["4A1A36DD335F7F72"]
+			id: "735FD75967EE7FF2"
+			progression_mode: "linear"
+			rewards: [{
+				id: "064A384E142D22FA"
+				type: "xp"
+				xp: 1000
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+				criterion: ""
+				id: "0F8125AA64D4FBE0"
+				type: "advancement"
+			}]
+			x: 7.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["2FAC7CA3578CD6CA"]
+			dependency_requirement: "one_started"
+			id: "4A1A36DD335F7F72"
+			progression_mode: "linear"
+			rewards: [{
+				id: "0EAA97934614BD04"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_metalpress"
+				criterion: ""
+				id: "0397BE13C8F6DAED"
+				type: "advancement"
+			}]
+			x: 2.25d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4A1A36DD335F7F72"]
+			dependency_requirement: "one_started"
+			id: "7EE0809A9B220503"
+			progression_mode: "linear"
+			rewards: [{
+				id: "15E25B69E08EBBFF"
+				type: "xp"
+				xp: 1000
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_refinery"
+				criterion: ""
+				id: "4F9E6D10339BF7D8"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4A1A36DD335F7F72"]
+			dependency_requirement: "one_started"
+			id: "66347F4471AF0AD5"
+			min_required_dependencies: 1
+			progression_mode: "linear"
+			rewards: [{
+				count: 32
+				id: "25FE7A3692DE28D5"
+				item: {
+					count: 1
+					id: "immersiveengineering:fluid_pipe"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_mixer"
+				criterion: ""
+				id: "3F5B990D01B934D4"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["105D66E818989F4D"]
+			dependency_requirement: "one_started"
+			id: "4AB6C074F8B0FB9E"
+			progression_mode: "linear"
+			rewards: [{
+				count: 4
+				id: "0CF34A6B8FE468A9"
+				item: {
+					count: 1
+					id: "immersiveengineering:plate_duroplast"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "490D77AB682AA5D9"
+				item: { count: 1, id: "immersiveengineering:plate_duroplast" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4A1A36DD335F7F72"]
+			dependency_requirement: "one_started"
+			id: "77EC1AAFA634748C"
+			progression_mode: "linear"
+			rewards: [{
+				count: 12
+				id: "3BC7DE0276280747"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersiveengineering:buckshot"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "69E99CEB96E8F942"
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:seismic_survey" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"214C3F711F81055E"
+				"4011B3F40BE5AC43"
+			]
+			id: "30DD32A41789F621"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "62C27C473E0ABFA3"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 32
+					id: "27D1B94F4E5F8828"
+					item: {
+						count: 1
+						id: "immersiveengineering:fluid_pipe"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_derrick"
+				criterion: ""
+				id: "2AA4E84EBE8135C8"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["30DD32A41789F621"]
+			dependency_requirement: "one_started"
+			id: "0E055A2041D2A050"
+			progression_mode: "linear"
+			rewards: [{
+				id: "108A02499C42A03C"
+				type: "xp"
+				xp: 2000
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_pumpjack"
+				criterion: ""
+				id: "57823BEBF3731104"
+				type: "advancement"
+			}]
+			x: 13.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"4A1A36DD335F7F72"
+				"214C3F711F81055E"
+			]
+			id: "76D2EF1A6D98F9BE"
+			progression_mode: "linear"
+			rewards: [{
+				id: "5577F4F42C53375A"
+				type: "xp"
+				xp: 1000
+			}]
+			size: 1.5d
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_oiltank"
+				criterion: ""
+				id: "2FEC5DAD8075C122"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["30DD32A41789F621"]
+			dependency_requirement: "one_started"
+			id: "7D29A71120419FE4"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "4D1908B9C164EE52"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 32
+					id: "3F22600A654A1CAE"
+					item: {
+						count: 1
+						id: "immersiveengineering:fluid_pipe"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_distillationtower"
+				criterion: ""
+				id: "05F51FDD963E004C"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: -6.75d
+		}
+		{
+			dependencies: [
+				"79DB78FF202EFC39"
+				"4F92684663C4744D"
+			]
+			id: "1D87E5535012EEDF"
+			progression_mode: "linear"
+			rewards: [{
+				count: 4
+				id: "14AA8B7EB7E4730C"
+				item: {
+					count: 1
+					id: "deceasedcraft:rubber"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5D1DDA9CA294D0EA"
+				item: { count: 1, id: "deceasedcraft:rubber" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["79DB78FF202EFC39"]
+			dependency_requirement: "one_started"
+			id: "127BFFF817F6D610"
+			progression_mode: "linear"
+			rewards: [{
+				count: 12
+				id: "5286ED240AD73D46"
+				item: {
+					components: {
+						"ftbquests:missing_item": "kubejs:polyethylene"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2A9165F6B1D75F76"
+				item: { components: { "ftbquests:missing_item": "kubejs:polyethylene" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"127BFFF817F6D610"
+				"735FD75967EE7FF2"
+			]
+			id: "46570C043F3FB3BE"
+			progression_mode: "linear"
+			rewards: [{
+				count: 5
+				id: "54D41F43DCDBF0F2"
+				item: {
+					components: {
+						"ftbquests:missing_item": "kubejs:resistant_fiber"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "3369991E84D16E5F"
+				item: { components: { "ftbquests:missing_item": "kubejs:resistant_fiber" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["46570C043F3FB3BE"]
+			dependency_requirement: "one_started"
+			id: "4FDDCD5355B35149"
+			progression_mode: "linear"
+			rewards: [{
+				count: 3
+				id: "7A6D84B26AB0BBE9"
+				item: {
+					components: {
+						"ftbquests:missing_item": "kubejs:resistant_fabric"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "5608C993770BD609"
+				item: { components: { "ftbquests:missing_item": "kubejs:resistant_fabric" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"127BFFF817F6D610"
+				"735FD75967EE7FF2"
+				"2B210294E5EEA1D9"
+			]
+			id: "0C3BABE6431EA92C"
+			progression_mode: "linear"
+			rewards: [{
+				id: "723BC8E269C500AA"
+				item: {
+					count: 1
+					id: "deceasedcraft:high_carbon_steel_alloy"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "68A103BFAB00D37A"
+				item: { count: 1, id: "deceasedcraft:high_carbon_steel_alloy" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["2FAC7CA3578CD6CA"]
+			dependency_requirement: "one_started"
+			id: "41D1A738905E5E29"
+			progression_mode: "linear"
+			rewards: [{
+				id: "3C75D76D88FD83FD"
+				item: {
+					count: 1
+					id: "minecraft:potato"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "22F6101BB709332C"
+				type: "checkmark"
+			}]
+			x: 0.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["30DD32A41789F621"]
+			dependency_requirement: "one_started"
+			id: "06EF7D03DE0768F5"
+			progression_mode: "linear"
+			rewards: [
+				{
+					id: "34BAB3FFD0A06850"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 32
+					id: "3C90EC2F09577314"
+					item: {
+						count: 1
+						id: "immersiveengineering:fluid_pipe"
+					}
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				advancement: "immersivepetroleum:main/mb_hydrotreater"
+				criterion: ""
+				id: "49CDCA8D0B083F0C"
+				type: "advancement"
+			}]
+			x: 16.5d
+			y: -5.25d
+		}
+		{
+			id: "2FAC7CA3578CD6CA"
+			rewards: [{
+				id: "60DC7E2DCDC6C06C"
+				item: {
+					count: 1
+					id: "create:builders_tea"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "44F8CE502F270F03"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["77EC1AAFA634748C"]
+			id: "214C3F711F81055E"
+			progression_mode: "linear"
+			rewards: [{
+				id: "7982C19F7BD29E57"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:crudeoil_bucket"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "immersivepetroleum:main/root"
+				criterion: ""
+				id: "20EDF5CDD904DEB3"
+				type: "advancement"
+			}]
+			x: 8.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["66347F4471AF0AD5"]
+			id: "4011B3F40BE5AC43"
+			progression_mode: "linear"
+			tasks: [{
+				id: "02CE1549C1E27545"
+				item: { count: 1, id: "immersiveengineering:concrete_bucket" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"7D29A71120419FE4"
+				"06EF7D03DE0768F5"
+			]
+			dependency_requirement: "one_completed"
+			id: "0C32FC3CA332DD0C"
+			progression_mode: "linear"
+			rewards: [{
+				id: "59F469E3CE8E7B73"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:crudeoil_bucket"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1415945686031B8F"
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:naphtha_bucket" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0C32FC3CA332DD0C"]
+			id: "27C1BD1983456DB1"
+			progression_mode: "linear"
+			rewards: [{
+				id: "2CAA148F2C6D7A7C"
+				item: {
+					count: 1
+					id: "minecraft:water_bucket"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "006FE5CE89C764B4"
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:naphtha_cracked_bucket" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["27C1BD1983456DB1"]
+			id: "79DB78FF202EFC39"
+			progression_mode: "linear"
+			rewards: [{
+				id: "77E8280509671C4E"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:naphtha_cracked_bucket"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3840993A222F03D7"
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:ethylene_bucket" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["27C1BD1983456DB1"]
+			id: "4F92684663C4744D"
+			progression_mode: "linear"
+			rewards: [{
+				id: "1AF4F7E1AD285A9C"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:naphtha_cracked_bucket"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "17A73E9486A55832"
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:propylene_bucket" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["30DD32A41789F621"]
+			id: "10A67665617B85EE"
+			progression_mode: "linear"
+			rewards: [{
+				id: "43273237E2D42AAF"
+				item: {
+					components: {
+						"ftbquests:missing_item": "immersivepetroleum:flarestack"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2E7C6BEFEF2B167C"
+				item: { components: { "ftbquests:missing_item": "immersivepetroleum:flarestack" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"1D87E5535012EEDF"
+				"4AB6C074F8B0FB9E"
+			]
+			dependency_requirement: "one_completed"
+			id: "658E201139B88C53"
+			progression_mode: "linear"
+			rewards: [{
+				count: 15
+				id: "4A57D8E863DBBAAC"
+				item: {
+					components: {
+						"ftbquests:missing_item": "contenttweaker:rubber"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "36FAA47FDF8CC00A"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["30DD32A41789F621"]
+			id: "4E85AA0234D340E3"
+			progression_mode: "linear"
+			rewards: [{
+				id: "11AA4774035979DA"
+				item: {
+					components: {
+						"ftbquests:missing_item": "railways:white_conductor_cap"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2E3E3C7CA7EA3F1F"
+				type: "checkmark"
+			}]
+			x: 13.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["658E201139B88C53"]
+			id: "454EC0800E7827FF"
+			progression_mode: "linear"
+			rewards: [{
+				id: "44620B6357B7574B"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "577A40FBF926E34F"
+				item: { count: 1, id: "pipez:wrench" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"7EE0809A9B220503"
+				"7C8D13E68A50DE51"
+				"7BFFB4EF2D6D77DC"
+			]
+			id: "257A2559BF92F7A7"
+			progression_mode: "linear"
+			rewards: [{
+				count: 16
+				id: "5172B8D3CCFD1AC0"
+				item: {
+					count: 1
+					id: "immersiveengineering:ingot_silver"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F2FB727B74255F3"
+				item: { count: 1, id: "immersiveengineering:acetaldehyde_bucket" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4A1A36DD335F7F72"]
+			hide_dependency_lines: true
+			id: "7C8D13E68A50DE51"
+			progression_mode: "linear"
+			rewards: [{
+				id: "46C7BEF2BA8B7CCB"
+				type: "xp"
+				xp: 1000
+			}]
+			tasks: [{
+				id: "67F281244AF084DD"
+				item: { count: 1, id: "immersiveengineering:ethanol_bucket" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"7EE0809A9B220503"
+				"257A2559BF92F7A7"
+				"2FC4D860C8175089"
+			]
+			id: "105D66E818989F4D"
+			progression_mode: "linear"
+			tasks: [{
+				id: "729C28573D55A842"
+				item: { count: 1, id: "immersiveengineering:phenolic_resin_bucket" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4A1A36DD335F7F72"]
+			hide_dependency_lines: true
+			id: "7BFFB4EF2D6D77DC"
+			progression_mode: "linear"
+			rewards: [{
+				id: "48380F3143349EFD"
+				item: {
+					count: 1
+					id: "minecraft:cookie"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "35A507352655A33C"
+				item: { count: 1, id: "immersiveengineering:plate_silver" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4A1A36DD335F7F72"]
+			hide_dependency_lines: true
+			id: "63E59FB8B226160E"
+			progression_mode: "linear"
+			tasks: [{
+				id: "38ED472E1C70960C"
+				item: { count: 1, id: "immersiveengineering:mold_plate" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -0.5d
+		}
+		{
+			id: "0D681DE0753C6B5D"
+			tasks: [{
+				id: "0B4887E7C89CD8F4"
+				item: { count: 1, id: "immersiveengineering:graphite_electrode" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -10.5d
+		}
+		{
+			id: "2EE4E140E1D16325"
+			tasks: [{
+				id: "5A5889A31BEB60DF"
+				item: { count: 1, id: "immersiveengineering:blueprint" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -10.5d
+		}
+	]
+}

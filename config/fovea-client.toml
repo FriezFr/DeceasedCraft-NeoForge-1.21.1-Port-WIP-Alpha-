@@ -1,0 +1,200 @@
+#Foveated render scaling - the world renders at reduced resolution and is upscaled to the
+#screen; a configurable center slice keeps true full resolution. HUD/menus always stay native.
+[resolution]
+	#Master switch for the render-scale pipeline (offscreen world target + foveated upscale).
+	#Auto-suspends under Fabulous graphics (unsupported; Iris blocks Fabulous anyway).
+	enabled = true
+	#Horizontal render resolution, as a percent of the screen width. 70% on a 5120x1440 screen
+	#renders 3584x1440 world pixels (~30% fewer). This is the main performance dial: horizontal-only
+	#reduction is by far the least noticeable on an ultrawide. Under Iris the whole shaderpack
+	#pipeline (gbuffers, composites) runs at this reduced size, so the savings apply to shaders too.
+	# Default: 70
+	# Range: 25 ~ 100
+	horizontalScalePercent = 70
+	#Vertical render resolution, as a percent of the screen height. Usually left at 100% on an
+	#ultrawide (you have few vertical pixels to spare); lower for extra savings.
+	# Default: 100
+	# Range: 25 ~ 100
+	verticalScalePercent = 100
+	#Center-priority (foveated) distribution. ON: the center slice of the screen (below) renders at
+	#TRUE 1:1 full resolution; beyond it the periphery's resolution eases down CONTINUOUSLY toward
+	#the screen edge (one smooth ramp - the horizontal magnification peaks only at the very edge and
+	#is capped by the Max Edge Stretch limit below). Tradeoffs: the outermost, most-stretched degrees
+	#of HORIZONTAL FOV are trimmed (vertical framing and the center's zoom/proportions stay exactly
+	#vanilla; raise your FOV setting if you want the width back), and edge content is horizontally
+	#magnified up to the stretch limit. OFF: uniform anamorphic mode - the reduction is spread evenly,
+	#NO geometry change at all and no FOV change, center slightly soft like any resolution scale.
+	centerPriority = true
+	#How much of the screen width (centered) stays at full quality, in percent. In center-priority
+	#mode this slice is pixel-for-pixel native; in uniform mode it gets the premium upscale filter
+	#(Catmull-Rom + adaptive sharpen) while the periphery uses a cheaper one. Must leave room:
+	#center% + falloff% should stay below horizontal scale%, else the effective center shrinks.
+	# Default: 40
+	# Range: 10 ~ 90
+	centerPercent = 40
+	#Width of the FILTER falloff band just outside the center, in percent of the screen width: where
+	#the premium upscale filter (Catmull-Rom + sharpen) blends into the cheap bilinear one. Purely a
+	#quality/cost blend - the geometry ramp always spans the whole periphery smoothly, so there is
+	#never a visible seam either way.
+	# Default: 15
+	# Range: 0 ~ 40
+	falloffPercent = 15
+	#HARD LIMIT on how much the periphery may be horizontally magnified at the very screen edge, in
+	#percent (200 = at most 2x wide). This is the anti-smear guarantee of center-priority mode: if
+	#the horizontal scale you asked for would need more stretch than this, Fovea simply renders wider
+	#(the effective scale rises above your request - the debug overlay shows it). Lower = cleaner
+	#edges but smaller savings; 100 = no visible warp at all (and almost no savings). Ignored in
+	#uniform mode, which never warps.
+	# Default: 200
+	# Range: 100 ~ 400
+	maxEdgeStretchPercent = 200
+	#Adaptive sharpening applied to the upscaled image inside the full-quality region (CAS-style).
+	#Counteracts upscale softness in uniform mode and crispens the falloff band in center-priority
+	#mode. 0 = off.
+	# Default: 40
+	# Range: 0 ~ 100
+	sharpenPercent = 40
+	#Simple Clouds only: keep its distant rain (storm fog) buffers at FULL WINDOW resolution
+	#instead of following the reduced render scale. The far rain then renders at exactly vanilla
+	#sharpness whatever the render scale, and its buffers stop reallocating (and its blur width
+	#stops breathing) on motion-adaptation / dynamic-resolution steps. Off = the rain follows the
+	#reduced resolution (quarter of the SCALED size - visibly soft).
+	simpleCloudsFullResRain = true
+
+#Motion adaptation - make the render-scaling effect STRONGER while you move and WEAKER while you
+#stand still. Motion masks reduced resolution, so it can be pushed harder for free while walking;
+#when you stop to look at something, resolution eases back toward native. Scales whatever
+#horizontal/vertical reduction you set above (an axis left at 100% is never touched). Only
+#SHARPNESS (pixel density) follows your speed - the image geometry (center-priority warp / FOV
+#trim) never does: it simply switches off while you stand still and on (at exactly your configured
+#scale) while you move, crossfaded in a quick sprint-FOV-style zoom. So nothing on screen slides
+#or morphs as you speed up; the periphery only gets a little softer. The render size steps
+#through a few coarse levels (not every frame) so it doesn't thrash Iris/Simple Clouds buffer
+#reallocation.
+[motionAdaptation]
+	#Enable motion-adaptive scaling. Off = the horizontal/vertical resolution above are used as-is
+	#regardless of movement.
+	enabled = true
+	#How much WEAKER the effect gets while standing still, as a percent. 0 = no change (the base
+	#resolution above is used even when still). 100 = fully native/sharp when still (the reduction
+	#is removed entirely - stand still and you get a crisp 1:1 image). This is the 'reward for
+	#holding still' dial.
+	# Default: 100
+	# Range: 0 ~ 100
+	stillWeakenPercent = 100
+	#How much STRONGER the effect gets based on movement, as a percent. 0 = movement adds nothing
+	#(only the still-weaken side is active). 100 = at full speed the resolution reduction is pushed
+	#up to ~3x the base (clamped at the 25% floor), for maximum FPS while running/flying. Driven by
+	#the greater of how fast you MOVE (up to ~sprint speed) and how fast you SWING THE CAMERA (a
+	#quick look-around counts as full motion), each ramped in smoothly. Only sharpness scales with
+	#speed - the geometry stays put (see above). The 'the faster I go or look around, the more I
+	#trade' dial.
+	# Default: 40
+	# Range: 0 ~ 100
+	strengthPercent = 40
+
+#Dynamic resolution - automatically trades horizontal render scale against a target FPS.
+[dynamicResolution]
+	#Adjust the horizontal render scale automatically (between the minimum below and your configured
+	#scale) to hold the target FPS. Steps are quantized and rate-limited; note that with an Iris
+	#shaderpack each step reallocates the pack's buffers, which can cause a brief hitch - the
+	#controller therefore moves at most once a second.
+	enabled = false
+	#The FPS the controller tries to hold. Set a few FPS below your refresh/framecap so the
+	#controller isn't fighting the cap. Ignored while the FPS cap in vanilla settings is lower.
+	# Default: 90
+	# Range: 30 ~ 240
+	targetFps = 90
+	#The lowest horizontal scale (percent) dynamic resolution may reach. The controller never goes
+	#above your configured horizontal scale, only below it.
+	# Default: 50
+	# Range: 25 ~ 100
+	minHorizontalScalePercent = 50
+
+#Menu render throttle - stop re-rendering the world at full rate behind menus.
+[menuThrottle]
+	#While the pause menu or an options screen is open, the world re-renders at only a few FPS (the
+	#last frame is re-presented in between; the menu itself stays at full FPS). Big savings while
+	#tabbing around settings, especially with shaders. Requires the render-scale pipeline (uses its
+	#cached world frame). The chat screen is never throttled.
+	enabled = true
+	#World re-render rate behind menus, in FPS. 0 freezes the world image entirely while the menu
+	#is open.
+	# Default: 10
+	# Range: 0 ~ 60
+	worldFps = 10
+	#Also throttle behind ALL other screens (inventory, crafting, books, ...) - not just the pause
+	#and options menus. The chat screen is always excluded. Off by default: the inventory shows the
+	#world right behind the player model, where 10 FPS updates are more noticeable.
+	allScreens = false
+
+#Azimuth-weighted culling - full render distance in the center of your view, progressively less
+#toward the screen edges. On an ultrawide most of the frustum (and frame time) is periphery, so
+#this is where a 32:9 monitor wins the most.
+[culling]
+	#Master switch for all azimuth-weighted culling. Automatically suspended during Iris's shadow
+	#pass (shadows always render complete) and never applied to Sable sub-level content.
+	enabled = true
+	#Apply azimuth culling to chunk sections (needs Sodium). OFF by default: distant terrain
+	#appearing/disappearing at the falloff boundary is visible when you turn quickly (there is no
+	#per-direction fog to hide it). Turn on for maximum FPS if the pop-in doesn't bother you.
+	terrain = false
+	#Apply azimuth culling to entities: toward the screen edges, entities are skipped at a fraction
+	#of their normal per-type render distance (the entity's own distance rules are respected and
+	#scaled, so e.g. dragons still render further than bats). Glowing entities and anything ridden
+	#by/riding the player are never culled.
+	entities = true
+	#Apply azimuth culling to block entities (chests, signs, banners, ...): their per-renderer view
+	#distance (usually 64 blocks) is scaled down toward the screen edges. Big win in villages and
+	#storage rooms on ultrawide.
+	blockEntities = true
+	#Apply azimuth + distance culling to particles: beyond the base particle distance (below), and
+	#earlier toward the screen edges, particles are skipped. Weather/near-camera particles are
+	#unaffected (see the minimum distance).
+	particles = true
+	#The center cone with FULL render distance, as a percent of your half horizontal FOV. 60% means
+	#the middle ~60% of your view keeps everything; culling ramps in beyond it. The cone follows FOV
+	#changes (sprinting, spyglass) automatically.
+	# Default: 60
+	# Range: 10 ~ 100
+	centerConePercent = 60
+	#Allowed render distance AT THE SCREEN EDGE, as a percent of normal. 60% = things at the far
+	#left/right edges of an ultrawide render to 60% of their usual distance. 100% disables the
+	#gradient (nothing culled).
+	# Default: 60
+	# Range: 20 ~ 100
+	edgeDistancePercent = 60
+	#Falloff curve exponent between the center cone and the screen edge. 1 = linear; higher keeps
+	#more distance for longer and drops it faster right at the edges.
+	# Default: 2
+	# Range: 1 ~ 4
+	falloffExponent = 2
+	#Nothing within this many blocks is EVER azimuth-culled, no matter the angle. Keeps nearby
+	#action (and near rain/particle effects) fully intact.
+	# Default: 32
+	# Range: 8 ~ 128
+	minCullDistanceBlocks = 32
+	#Base particle render distance in blocks (before the azimuth falloff scales it down toward the
+	#edges). Vanilla renders particles at any distance; most are invisible beyond ~100 blocks.
+	# Default: 96
+	# Range: 16 ~ 256
+	particleDistanceBlocks = 96
+	#Optional hard cap on entities RENDERED per frame (0 = off). When over budget, only entities
+	#within the minimum cull distance still render. Entities keep ticking; this only skips their
+	#rendering. Use for armor-stand/item-frame-heavy bases; order is not distance-sorted, so
+	#distant entities may flicker when the cap is hit - prefer the azimuth culling above.
+	# Default: 0
+	# Range: 0 ~ 2048
+	entityBudget = 0
+	#Optional hard cap on particles RENDERED per frame (0 = off). When over budget, only particles
+	#within the minimum cull distance still render.
+	# Default: 0
+	# Range: 0 ~ 16384
+	particleBudget = 0
+
+#Debug
+[debug]
+	#Show a small top-left overlay with the live pipeline state: render target size vs screen,
+	#effective center/falloff/periphery split, dynamic-resolution state, culling counters and
+	#which hooks armed. Also toggleable with the keybind (Options -> Controls -> Fovea).
+	overlay = false

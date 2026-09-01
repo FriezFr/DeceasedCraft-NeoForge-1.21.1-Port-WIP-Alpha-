@@ -1,0 +1,28 @@
+[Server]
+	#Configures a comma separated list of additional (to all registered shaped) recipe types for heuristic analysis. Examples:
+	#    ["minecraft:crafting_"] - only recipe types prefixed with "crafting_" like: crafting_shapeless, etc.;
+	#Defaults: ["minecraft:"] - vanilla recipe types
+	recipeTypeIds = ["minecraft:"]
+	#Configures a comma separated list of allowed recipe ids. Examples:
+	#    ["minecraft:"] - vanilla recipes only;
+	#    ["minecraft:", "nice_mod:item_"] - vanilla plus all recipes from the nice_mod leading 'item_' prefix.
+	#Defaults: [] - allow all recipes
+	recipeIds = []
+	#Limit item tags to particular size. 
+	#It prevents a huge Cartesian multiplication for recipes consist of several long tags. 
+	#Zero means no limitation. 
+	#Default: 1
+	# Default: 1
+	# Range: 0 ~ 5
+	tag_limit = 1
+	#Allows recipes that haven't explored yet. 
+	#Default: false
+	allow_unexplored_recipes = false
+	#Allows shared access to the same table. 
+	#Default: false
+	allow_shared_access = false
+	#Configures a comma separated list of disabled forward item tags.
+	#Examples:
+	#    ["c:seeds", "c:crops"] - disables seeds and crops only;
+	#Defaults - ["c:dyes", "c:ores"].
+	disableForward = ["c:dyes", "c:ores"]

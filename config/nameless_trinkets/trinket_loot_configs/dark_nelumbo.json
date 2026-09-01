@@ -1,0 +1,131 @@
+{
+  "item": "dark_nelumbo",
+  "chance": 0.01,
+  "loot_tables": [
+    {
+      "namespace": "minecraft",
+      "path": "chests/spawn_bonus_chest",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/end_city_treasure",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/simple_dungeon",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/village/village_weaponsmith",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/village/village_toolsmith",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/village/village_armorer",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/abandoned_mineshaft",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/nether_bridge",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/stronghold_library",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/stronghold_crossing",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/stronghold_corridor",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/desert_pyramid",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/jungle_temple",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/igloo_chest",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/woodland_mansion",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/underwater_ruin_big",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/buried_treasure",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/shipwreck_treasure",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/pillager_outpost",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/bastion_treasure",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/bastion_bridge",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/bastion_hoglin_stable",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/ancient_city",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "chests/ruined_portal",
+      "tacztweaks$mono": false
+    },
+    {
+      "namespace": "minecraft",
+      "path": "gameplay/cat_morning_gift",
+      "tacztweaks$mono": false
+    }
+  ]
+}

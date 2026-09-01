@@ -1,0 +1,586 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bullet_automation"
+	group: "06797646CDBF2AAC"
+	icon: {
+		id: "tacz:ammo"
+	}
+	id: "00ECEBAD70E0D42C"
+	images: [
+		{
+			height: 9.0d
+			id: "7EC6441D503A29C8"
+			image: "deceasedcraft:textures/custom/paper_bg.png"
+			rotation: 0.0d
+			width: 13.0d
+			x: -2.5d
+			y: -9.0d
+		}
+		{
+			height: 8.0d
+			id: "128C13A88E60F990"
+			image: "deceasedcraft:textures/custom/paper_bg.png"
+			rotation: 0.0d
+			width: 14.0d
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			height: 6.0d
+			id: "1E9D1A9978852DA9"
+			image: "deceasedcraft:textures/custom/paper_bg.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 8.0d
+			y: -5.5d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1AFE4EDF1E6EAC55"]
+			dependency_requirement: "one_started"
+			id: "6A146B82EDD36480"
+			progression_mode: "linear"
+			rewards: [{
+				id: "1D1B6EA0851F7E9E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "pentagon"
+			tasks: [{
+				id: "6899E3BB5288DA60"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"7F432CC747B372CA"
+				"3489C2D9EDEC651D"
+			]
+			dependency_requirement: "one_started"
+			id: "1AFE4EDF1E6EAC55"
+			progression_mode: "linear"
+			rewards: [{
+				id: "36A24DC500B6F694"
+				item: {
+					count: 1
+					id: "immersiveengineering:survey_tools"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_excavator"
+				criterion: ""
+				id: "7FA8FBFD29586B20"
+				type: "advancement"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "7F432CC747B372CA"
+			progression_mode: "linear"
+			rewards: [{
+				id: "4FF1312E99834CEB"
+				item: {
+					count: 1
+					id: "immersiveengineering:survey_tools"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "367E38A31DFBFFFD"
+				item: { count: 1, id: "immersiveengineering:survey_tools" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1AFE4EDF1E6EAC55"]
+			dependency_requirement: "one_started"
+			id: "57661E0767AF889C"
+			progression_mode: "linear"
+			rewards: [{
+				id: "5BD6EF7CC16D0510"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "pentagon"
+			tasks: [{
+				id: "7B4527480D3B5955"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "3489C2D9EDEC651D"
+			progression_mode: "linear"
+			rewards: [{
+				id: "23CF7199874397D4"
+				item: {
+					count: 1
+					id: "farmersdelight:apple_cider"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5AB39A62D2D6AD40"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6A146B82EDD36480"
+				"57661E0767AF889C"
+			]
+			id: "5CA0A7BB8088CC04"
+			progression_mode: "linear"
+			rewards: [{
+				id: "60E069A3DAADEC05"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "64B1EC482DDC3585"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5CA0A7BB8088CC04"]
+			dependency_requirement: "one_started"
+			id: "7A0D88FD05C79544"
+			progression_mode: "linear"
+			rewards: [{
+				id: "616F8CE968DB3485"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "5D6C7C5D83C5DCD1"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1B552AB170A166EA"
+				"4F204B23AAD4BA49"
+				"13E07BBCEEF7F142"
+			]
+			id: "25C6189E8ABA6FCA"
+			progression_mode: "linear"
+			rewards: [{
+				count: 3
+				id: "00843A09BA6F294A"
+				item: {
+					count: 1
+					id: "create:deployer"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "50A6D2EEE4AEF772"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"788649D1405AB54D"
+				"2A5165F4D020F832"
+			]
+			dependency_requirement: "one_started"
+			id: "6EE07F1F93C9C62F"
+			progression_mode: "linear"
+			rewards: [{
+				id: "30B2BCD3ACC7B97F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3C6062E3EC42491D"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: -6.25d
+			y: -6.5d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "2A5165F4D020F832"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "5EA9D8262CE98BA2"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "158D171DA7E7924C"
+				item: { count: 1, id: "minecraft:water_bucket" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -8.0d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "788649D1405AB54D"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "44DE44E5890778A6"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0D349D0B3927FF91"
+				item: { count: 1, id: "minecraft:lava_bucket" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0F5AF0C0223B7331"]
+			dependency_requirement: "one_started"
+			id: "07EC69DFF4EBD8DC"
+			progression_mode: "linear"
+			rewards: [{
+				id: "7778AC0D5B9A4F7E"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "257735349E8955CC"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: -6.5d
+		}
+		{
+			dependencies: ["07EC69DFF4EBD8DC"]
+			dependency_requirement: "one_started"
+			id: "55055E45DEEAC9D8"
+			progression_mode: "linear"
+			rewards: [{
+				id: "3EF752EAF732062C"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "32483EA58CD3B6D6"
+				item: { count: 1, id: "immersiveengineering:dust_saltpeter" }
+				type: "item"
+			}]
+			x: -0.25d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1BC7BCAF9B652406"]
+			dependency_requirement: "one_started"
+			id: "0059B1B5D5101AEB"
+			progression_mode: "linear"
+			rewards: [{
+				id: "5E640E2381B20553"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7331F36A1DF4F12F"
+				item: { count: 1, id: "minecraft:blaze_powder" }
+				type: "item"
+			}]
+			x: -0.25d
+			y: -11.5d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "1BC7BCAF9B652406"
+			progression_mode: "flexible"
+			rewards: [{
+				count: 6
+				id: "582DC0CA69636629"
+				item: {
+					count: 1
+					id: "minecraft:blaze_rod"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "024CCAD454DCC7A3"
+				item: { count: 1, id: "minecraft:blaze_rod" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: -10.25d
+		}
+		{
+			dependencies: ["0059B1B5D5101AEB"]
+			dependency_requirement: "one_started"
+			id: "6358C1DED08C744A"
+			progression_mode: "linear"
+			rewards: [{
+				id: "719364AA6761CEC1"
+				type: "xp"
+				xp: 1000
+			}]
+			tasks: [{
+				id: "3DD2089C41E5F687"
+				item: { count: 1, id: "immersiveengineering:mold_rod" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: -11.5d
+		}
+		{
+			dependencies: ["1BC7BCAF9B652406"]
+			dependency_requirement: "one_started"
+			id: "5285CFF062ADCC60"
+			progression_mode: "linear"
+			rewards: [{
+				count: 12
+				id: "5845C117D9257CFC"
+				item: {
+					count: 1
+					id: "immersiveengineering:dust_sulfur"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7F6F0165897856D1"
+				item: { count: 1, id: "immersiveengineering:dust_sulfur" }
+				type: "item"
+			}]
+			x: -0.25d
+			y: -9.5d
+		}
+		{
+			dependencies: ["6EE07F1F93C9C62F"]
+			dependency_requirement: "one_started"
+			id: "0327652F32B66116"
+			progression_mode: "linear"
+			rewards: [{
+				id: "4E478872F591F600"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "05D4D48D9C15E430"
+				item: { count: 1, id: "minecraft:gravel" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0327652F32B66116"]
+			dependency_requirement: "one_started"
+			id: "0F5AF0C0223B7331"
+			progression_mode: "linear"
+			rewards: [{
+				id: "60741AE9D8B7516C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "19FB5F85A3BC0881"
+				item: { count: 1, id: "minecraft:sand" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"55055E45DEEAC9D8"
+				"5285CFF062ADCC60"
+				"7E3D9766C0095559"
+			]
+			id: "1B552AB170A166EA"
+			progression_mode: "linear"
+			rewards: [{
+				id: "13A17B6532BB71E0"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "4F92521F2CF43B47"
+				item: { count: 1, id: "minecraft:gunpowder" }
+				type: "item"
+			}]
+			x: 1.75d
+			y: -8.0d
+		}
+		{
+			dependencies: ["25C6189E8ABA6FCA"]
+			dependency_requirement: "one_started"
+			icon: {
+				id: "tacz:ammo"
+			}
+			id: "6AB224557AE83C52"
+			progression_mode: "linear"
+			rewards: [{
+				id: "0A51BE97F333BF28"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "square"
+			size: 3.0d
+			tasks: [
+				{
+					id: "17F6C9A208D48276"
+					type: "checkmark"
+				}
+				{
+					id: "7EEF55F3BF048C2A"
+					item: { count: 1, id: "tacz:ammo" }
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["7A0D88FD05C79544"]
+			dependency_requirement: "one_started"
+			id: "4F204B23AAD4BA49"
+			progression_mode: "linear"
+			rewards: [{
+				id: "2CDE6224B31F7179"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "7B58CB4B4B7F15FA"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6B1A5E3AC216D89C"]
+			dependency_requirement: "one_started"
+			id: "7E3D9766C0095559"
+			progression_mode: "linear"
+			rewards: [{
+				id: "673B48CDCD7096B3"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7BF2B328C08362FF"
+				item: { count: 1, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			x: -0.25d
+			y: -8.0d
+		}
+		{
+			dependencies: ["48C6750F3C42F884"]
+			dependency_requirement: "one_started"
+			id: "13E07BBCEEF7F142"
+			progression_mode: "linear"
+			rewards: [{
+				id: "55950C45DEB2E3C1"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "7F3DE0BCCDF62E95"
+				item: { count: 1, id: "immersiveengineering:nugget_lead" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["65A783F254EA6F95"]
+			dependency_requirement: "one_started"
+			id: "6B1A5E3AC216D89C"
+			progression_mode: "linear"
+			rewards: [{
+				id: "257CABF6318C51E8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "2ED3E2DB0B4FB4BA"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.75d
+			y: -8.0d
+		}
+		{
+			dependency_requirement: "one_started"
+			id: "65A783F254EA6F95"
+			progression_mode: "flexible"
+			rewards: [{
+				id: "1BCEE20867419E14"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "29760A1BED2C8A07"
+				item: { components: { "ftbquests:missing_item": "itemfilters:tag" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -3.25d
+			y: -8.0d
+		}
+		{
+			dependencies: ["1AFE4EDF1E6EAC55"]
+			dependency_requirement: "one_started"
+			id: "48C6750F3C42F884"
+			progression_mode: "linear"
+			rewards: [{
+				id: "4411CB5C56780A04"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "pentagon"
+			tasks: [{
+				id: "79A25FE6726BAFE1"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+	]
+}

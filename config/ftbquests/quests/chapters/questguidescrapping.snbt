@@ -1,0 +1,67 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "questguidescrapping"
+	group: "4DDD3BC5FBA9AF8E"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "item_scrapper:scrapping_hammer"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "1C6FE12FF582E416"
+	images: [
+		{
+			height: 5.0d
+			id: "553F2E87FD4C911E"
+			image: "deceasedcraft:textures/custom/headers/header_scrapping.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			height: 5.0d
+			id: "68E4061FDF5026E1"
+			image: "deceasedcraft:textures/custom/scrapping/scrapping_image1.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			height: 5.0d
+			id: "74A5662C0959D0B3"
+			image: "deceasedcraft:textures/custom/scrapping/scrapping_image2.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 2.5d
+			y: 1.0d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [{
+		id: "683448515C8B0700"
+		rewards: [{
+			id: "7F826664A96FDC25"
+			item: {
+				components: {
+					"ftbquests:missing_item": "item_scrapper:scrapping_hammer"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			type: "item"
+		}]
+		shape: "square"
+		size: 2.0d
+		tasks: [{
+			id: "330BD888827DDE16"
+			item: { components: { "ftbquests:missing_item": "item_scrapper:scrapper_block" }, count: 1, id: "ftbquests:missing_item" }
+			type: "item"
+		}]
+		x: -1.0d
+		y: -1.0d
+	}]
+}

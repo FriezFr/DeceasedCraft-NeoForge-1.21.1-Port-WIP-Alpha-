@@ -1,0 +1,56 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "questintro"
+	group: "4DDD3BC5FBA9AF8E"
+	id: "707E49588E0C1D27"
+	images: [
+		{
+			height: 8.0d
+			id: "3243847AA94ECA93"
+			image: "deceasedcraft:textures/custom/headers/header_intro.png"
+			rotation: 0.0d
+			width: 32.0d
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			height: 33.0d
+			id: "4B01C8ACC33B2137"
+			image: "deceasedcraft:textures/custom/info/info_1.png"
+			rotation: 0.0d
+			width: 51.0d
+			x: -21.0d
+			y: 8.0d
+		}
+		{
+			height: 33.0d
+			id: "420D0D68FCA5124C"
+			image: "deceasedcraft:textures/custom/info/info_2.png"
+			rotation: 0.0d
+			width: 51.0d
+			x: 21.0d
+			y: 8.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		id: "2BCF94B7693E4A8A"
+		rewards: [{
+			id: "195726CC3DB6A842"
+			item: {
+				count: 1
+				id: "minecraft:apple"
+			}
+			type: "item"
+		}]
+		size: 2.0d
+		tasks: [{
+			id: "3A322087879D2C36"
+			type: "checkmark"
+		}]
+		x: 0.0d
+		y: -4.0d
+	}]
+}

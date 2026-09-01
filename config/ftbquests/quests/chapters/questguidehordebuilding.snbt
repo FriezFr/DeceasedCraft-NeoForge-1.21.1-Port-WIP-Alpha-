@@ -1,0 +1,215 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "questguidehordebuilding"
+	group: "4DDD3BC5FBA9AF8E"
+	id: "6DCED470C09501A0"
+	images: [
+		{
+			height: 24.0d
+			id: "5FC6592E22C7ACAD"
+			image: "deceasedcraft:textures/custom/horde_building/hordebuilding_image.png"
+			rotation: 0.0d
+			width: 24.0d
+			x: -14.5d
+			y: 4.5d
+		}
+		{
+			height: 4.0d
+			id: "1BEC453A9F1D7592"
+			image: "deceasedcraft:textures/custom/horde_building/hordebuilding_desc1.png"
+			order: 1
+			rotation: 0.0d
+			width: 24.0d
+			x: 7.0d
+			y: -4.5d
+		}
+		{
+			height: 4.0d
+			id: "45F9EAA98679A759"
+			image: "deceasedcraft:textures/custom/horde_building/hordebuilding_desc2.png"
+			rotation: 0.0d
+			width: 24.0d
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			height: 4.0d
+			id: "20C11F42F588C22A"
+			image: "deceasedcraft:textures/custom/horde_building/hordebuilding_desc3.png"
+			rotation: 0.0d
+			width: 24.0d
+			x: 7.0d
+			y: 9.0d
+		}
+		{
+			height: 16.0d
+			id: "443BAAAEA286BF5D"
+			image: "deceasedcraft:textures/custom/horde_building/hordebuilding_polaroid1.png"
+			order: 1
+			rotation: 0.0d
+			width: 16.0d
+			x: 27.5d
+			y: 0.0d
+		}
+		{
+			height: 12.0d
+			id: "1163AD693E5C03B4"
+			image: "deceasedcraft:textures/custom/horde_building/hordebuilding_polaroid2.png"
+			order: 2
+			rotation: 2.0d
+			width: 12.0d
+			x: 38.0d
+			y: 10.0d
+		}
+		{
+			height: 14.0d
+			id: "70DFB6FAD9965F9E"
+			image: "deceasedcraft:textures/custom/horde_building/hordebuilding_polaroid3.png"
+			order: 5
+			rotation: -2.0d
+			width: 14.0d
+			x: 27.5d
+			y: 12.0d
+		}
+		{
+			height: 4.0d
+			id: "4C4C1B432962C971"
+			image: "deceasedcraft:textures/custom/horde_building/hordebuilding_text1.png"
+			rotation: 0.0d
+			width: 16.0d
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			height: 4.0d
+			id: "7E35D9B1C691C512"
+			image: "deceasedcraft:textures/custom/horde_building/hordebuilding_text2.png"
+			rotation: 0.0d
+			width: 16.0d
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			height: 4.0d
+			id: "0F118ADDC4C5F6F7"
+			image: "deceasedcraft:textures/custom/horde_building/hordebuilding_text3.png"
+			rotation: 0.0d
+			width: 16.0d
+			x: 7.5d
+			y: 12.5d
+		}
+		{
+			height: 10.0d
+			id: "5C92038B0B47319B"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			height: 10.0d
+			id: "1AFDAAA117563AE0"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: 7.0d
+			y: 14.0d
+		}
+		{
+			height: 10.0d
+			id: "13693C8DAEBC8778"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			order: -1
+			rotation: -90.0d
+			width: 10.0d
+			x: 15.5d
+			y: 14.0d
+		}
+		{
+			height: 10.0d
+			id: "6D464CE25B17C435"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			order: -1
+			rotation: 90.0d
+			width: 10.0d
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			height: 10.0d
+			id: "67465D1EAC4BA7FD"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			order: -1
+			rotation: 90.0d
+			width: 10.0d
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			height: 10.0d
+			id: "6CF35D451B6C6299"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			order: -1
+			rotation: -90.0d
+			width: 10.0d
+			x: 15.5d
+			y: 5.5d
+		}
+		{
+			height: 10.0d
+			id: "5862D339EE998986"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_corner.png"
+			order: -1
+			rotation: 180.0d
+			width: 10.0d
+			x: 15.5d
+			y: -3.0d
+		}
+		{
+			height: 10.0d
+			id: "3D014FD8D35FFD36"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_straight.png"
+			order: -1
+			rotation: 180.0d
+			width: 10.0d
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			height: 10.0d
+			id: "4050080122EBC757"
+			image: "deceasedcraft:textures/custom/frames/paper_frame/paper_frame_center.png"
+			order: -1
+			rotation: 0.0d
+			width: 10.0d
+			x: 8.0d
+			y: 5.5d
+		}
+		{
+			height: 10.0d
+			id: "14B5E5EFF56E0C68"
+			image: "deceasedcraft:textures/custom/headers/header_hordebuildings.png"
+			rotation: 0.0d
+			width: 40.0d
+			x: 8.0d
+			y: -9.5d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [{
+		id: "6ED7ABE9E5318365"
+		shape: "square"
+		size: 4.0d
+		tasks: [{
+			id: "70866555AAF14A93"
+			type: "checkmark"
+		}]
+		x: 8.0d
+		y: 18.0d
+	}]
+}
