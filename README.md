@@ -3,7 +3,7 @@
 An open-source community port of the popular zombie apocalypse modpack **DeceasedCraft** to **Minecraft 1.21.1 (NeoForge)**. Everyone is welcome to test, contribute, adjust configs, and submit pull requests.
 
 > ⚠️ **Current State: Alpha / Work In Progress**  
-> This port is actively under heavy development. Key systems including Lost Cities generation, combat animations, horde balancing, and quest progression are being ported and fine-tuned. Play at your own risk!
+> This port is actively under heavy development. Key systems including Lost Cities generation, hostile NPC behaviors, menu cleanup, and loot tables are being adjusted. Play at your own risk!
 
 ---
 
@@ -14,32 +14,41 @@ This is an **unofficial, fan-made community port** created independently for the
 
 ---
 
-### 🛠️ What Needs Work:
-- [ ] **Lost Cities Spawning & World Gen**: Fine-tuning city generation, building spawn rates, highway connections, and custom palette placement.
-- [ ] **Apocalypse Horde Spawns**: Balancing infection progression, wave timings, and horde density in InControl / Hordes config.
-- [ ] **Camera & Animations**: Smoothing first-person and third-person camera transitions, weapon aim-down-sight (ADS) offsets, and ParCool animations.
-- [ ] **Quests & Loot Tables**: Porting FTB Quests, chapter progression, reward tables, and Lost Cities loot drops to 1.21.1 item components.
-- [ ] **Server & LAN Stabilization**: Multiplayer sync testing, packet optimization, and dedicated server configurations.
-- [ ] **Mod Compatibility & Bugfixes**: Addressing minor rendering artifacts, sound occlusion glitches, and recipe conflicts.
+### 📥 How to Install & Play:
+Because GitHub cannot host all the heavy `.jar` mod files directly, you can install the full modpack instance directly via CurseForge:
+
+- **Direct Install Link:** [CurseForge Share Link](https://www.curseforge.com/minecraft/share/g9iKn7sX)
+- **CurseForge Import Code:** `g9iKn7sX`
+
+**Installation Steps:**
+1. Open the **CurseForge App**.
+2. Click **Create Custom Profile** / **Import**.
+3. Paste the code `g9iKn7sX` to download and install all mods automatically.
 
 ---
 
-### 🚀 Recent Progress & Implemented Features:
-- [x] **Custom Hostile NPCs Overhaul**: Fully reconstructed 1.21.1 native CustomNPCs archetypes:
-  - **Rogue (Scavenger)**: Fast melee skirmisher in residential suburbs.
-  - **Bandit (Enforcer)**: Tactical 9mm pistol shooter in high-rise towers.
-  - **Raider (Marauder)**: High-damage shotgun breacher in retail/hotel districts.
-  - **Plunderer (Mercenary)**: Automatic rifleman in wasteland zones.
-- [x] **Performance Optimization**: Configured ModernFix, FerriteCore, C2ME, Entity Culling, ImmediatelyFast, and AI Improvements for maximum FPS and reduced tick lag.
-- [x] **Repository Cleanup**: Configured clean `.gitignore` to prevent bloated commits and keep the codebase fast and lightweight.
-- [x] **KubeJS & InControl Integration**: Updated spawn tags, entity attributes, and custom crafting recipes for NeoForge 1.21.1.
+### 🛠️ Known Issues & What Needs Work:
+- [ ] **Lost Cities Generation**: Cities spawn, but some buildings generate with cut-off walls or missing floor pieces.
+- [ ] **Hostile NPCs (Bandit, Rogue, etc.)**: Still throw console warnings and need AI/compatibility fixes.
+- [ ] **Main Menu UI**: Some extra buttons appear on the main menu that need cleanup.
+- [ ] **World Creation Load Times**: Initial world generation takes some time to load.
+- [ ] **Loot Tables**: Some chests populate properly while others spawn empty.
+- [ ] **Performance & FPS**: FPS is not constant high yet due to console warnings (aiming for steady 200+ FPS once warnings are cleaned up).
+- [ ] **Apocalypse Horde Spawns & Quests**: Progression balancing and FTB Quest rewards.
+
+---
+
+### 🚀 Working Features:
+- [x] Modern gun mechanics (TaCZ) and shooting system.
+- [x] Basic survival combat, weapons, and movement.
+- [x] Core modpack configs and KubeJS integration.
+- [x] Initial performance stack (ModernFix, C2ME, FerriteCore, Entity Culling).
 
 ---
 
 ### 📦 Recommended Specs:
 - **Minecraft Version:** 1.21.1
-- **Modloader:** NeoForge (Recommended: `21.1.70+`)
-- **Java:** Java 21
+- **Modloader:** NeoForge
 - **Allocated RAM:** 6 GB to 8 GB recommended
 
 ---
@@ -47,7 +56,7 @@ This is an **unofficial, fan-made community port** created independently for the
 ### 🤝 How to Contribute:
 1. **Fork** this repository.
 2. Clone your fork locally and make your changes (configs, KubeJS scripts, asset fixes, InControl rules).
-3. Test your changes in-game to verify stability, spawn rates, and gameplay feel.
+3. Test your changes in-game to verify stability and gameplay feel.
 4. Submit a **Pull Request (PR)** with a clear description of what you resolved or balanced.
 
 ---
